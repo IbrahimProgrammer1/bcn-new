@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   images: {
     remotePatterns: [
+      { protocol: "https", hostname: "**.up.railway.app" },
       { protocol: "https", hostname: "**.onrender.com" },
       { protocol: "http", hostname: "127.0.0.1" },
       { protocol: "http", hostname: "localhost" },
