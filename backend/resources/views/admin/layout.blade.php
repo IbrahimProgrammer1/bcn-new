@@ -1245,6 +1245,30 @@
 
         .row-del-btn:hover { background: var(--danger-soft); color: var(--danger); }
 
+        .item-summary-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            min-width: 0;
+        }
+
+        .row-edit-btn {
+            width: 26px;
+            height: 26px;
+            flex: 0 0 auto;
+            border: 1px solid transparent;
+            border-radius: 6px;
+            background: transparent;
+            color: var(--accent);
+            display: inline-grid;
+            place-items: center;
+            padding: 0;
+            cursor: pointer;
+        }
+
+        .row-edit-btn:hover,
+        .row-edit-btn:focus-visible { background: var(--accent-soft); }
+
         /* Compact Image Field Control */
         .image-field {
             display: flex;

@@ -183,6 +183,84 @@ class AdminContentTest extends TestCase
             ->assertJsonPath('data.custom_pages', []);
     }
 
+    public function test_courses_navigation_editor_renders_inline_course_name_and_url_fields(): void
+    {
+        $admin = User::factory()->create(['is_admin' => true]);
+        $menu = ContentItem::query()->create([
+            'section' => 'navigation',
+            'slug' => 'courses',
+            'title' => 'Courses',
+            'data' => [
+                'key' => 'courses',
+                'label' => 'Courses',
+                'groups' => [
+                    [
+                        'title' => 'Short Courses',
+                        'href' => '/#courses',
+                        'items' => [],
+                        'sections' => [
+                            [
+                                'title' => 'One Year Technician Certification',
+                                'items' => [
+                                    ['label' => 'Lab Technician'],
+                                ],
+                            ],
+                        ],
+                    ],
+                ],
+            ],
+            'is_published' => true,
+            'sort_order' => 0,
+        ]);
+
+        $this->actingAs($admin)
+            ->get(route('admin.content.edit', ['section' => 'navigation', 'item' => $menu->id]))
+            ->assertOk()
+            ->assertSee('Edit course name')
+            ->assertSee('Course name')
+            ->assertSee('Page URL')
+            ->assertDontSee('Short-course page links')
+            ->assertDontSee('Short Courses menu URL')
+            ->assertSee('/#courses');
+
+        $this->put(route('admin.content.update', ['section' => 'navigation', 'item' => $menu->id]), [
+            'slug' => 'courses',
+            'title' => 'Courses',
+            'content_json' => json_encode([
+                'key' => 'courses',
+                'label' => 'Courses',
+                'groups' => [
+                    [
+                        'key' => 'shortCourses',
+                        'title' => 'Short Courses & Certificates',
+                        'href' => '/short-courses',
+                        'items' => [],
+                        'sections' => [
+                            [
+                                'title' => 'One Year Technician Certification',
+                                'items' => [
+                                    [
+                                        'label' => 'Laboratory Technician',
+                                        'href' => '/pages/laboratory-technician',
+                                    ],
+                                ],
+                            ],
+                        ],
+                    ],
+                ],
+            ], JSON_THROW_ON_ERROR),
+            'is_published' => '1',
+            'sort_order' => '0',
+        ])->assertRedirect(route('admin.content.index', 'navigation'));
+
+        $this->getJson(route('api.content.index'))
+            ->assertOk()
+            ->assertJsonPath('data.navigation.0.content.groups.0.title', 'Short Courses & Certificates')
+            ->assertJsonPath('data.navigation.0.content.groups.0.href', '/short-courses')
+            ->assertJsonPath('data.navigation.0.content.groups.0.sections.0.items.0.label', 'Laboratory Technician')
+            ->assertJsonPath('data.navigation.0.content.groups.0.sections.0.items.0.href', '/pages/laboratory-technician');
+    }
+
     public function test_administrator_can_create_update_publish_and_delete_content(): void
     {
         $admin = User::factory()->create(['is_admin' => true]);

@@ -5,6 +5,7 @@
 @section('content')
 @php($isSystemSettings = $item && in_array($item->slug, ['settings', 'main'], true))
 @php($isCustomPage = $section === 'custom_pages')
+@php($isCoursesNavigationItem = $section === 'navigation' && $item?->slug === 'courses')
 @php($openAdvanced = $errors->has('slug') || $errors->has('content_json'))
 @php($embedMode = !empty($isEmbedded))
 
@@ -185,6 +186,7 @@
         const sectionName = @json($section);
         const isSystemSettings = @json($isSystemSettings);
         const isCustomPage = @json($isCustomPage);
+        const isCoursesNavigationItem = @json($isCoursesNavigationItem);
         const frontendUrl = @json($frontendUrl);
         const pageTypeSelect = document.getElementById('page-type');
         const pageUrlPreview = document.getElementById('page-url-preview');
@@ -264,6 +266,24 @@
         } catch {
             content = {};
             rawMode = true;
+        }
+        const findShortCoursesGroup = () => Array.isArray(content.groups)
+            ? content.groups.find((group) => group && typeof group === 'object' && (
+                group.key === 'shortCourses' ||
+                String(group.title || '').toLowerCase().includes('short course') ||
+                (Array.isArray(group.sections) && group.sections.some((section) => /technician certification|ultrasound course/i.test(section?.title || '')))
+            ))
+            : null;
+        const isShortCourseItemsArray = (path) => {
+            if (!isCoursesNavigationItem || path[0] !== 'groups') return false;
+            const group = content.groups?.[Number(path[1])];
+            if (!group || (group.key !== 'shortCourses' && group !== findShortCoursesGroup())) return false;
+            return (path.length === 3 && path[2] === 'items') ||
+                (path.length === 5 && path[2] === 'sections' && path[4] === 'items');
+        };
+        if (isCoursesNavigationItem) {
+            const shortCoursesGroup = findShortCoursesGroup();
+            if (shortCoursesGroup) shortCoursesGroup.key = 'shortCourses';
         }
         if (isCustomPage && pageTypeSelect) {
             content.pageType = pageTypeSelect.value;
@@ -472,6 +492,27 @@
             return `Item ${idx + 1}`;
         };
 
+        const createShortCourseField = (fieldLabel, value, path, placeholder, onInput = null) => {
+            const field = document.createElement('div');
+            field.className = 'field';
+            const label = document.createElement('label');
+            const fieldId = `short-course-${path.join('-')}-${fieldLabel.toLowerCase().replace(/\s+/g, '-')}`;
+            label.htmlFor = fieldId;
+            label.textContent = fieldLabel;
+            const input = document.createElement('input');
+            input.id = fieldId;
+            input.className = 'input';
+            input.type = 'text';
+            input.value = typeof value === 'string' ? value : '';
+            input.placeholder = placeholder;
+            input.addEventListener('input', () => {
+                setAtPath(path, input.value);
+                if (onInput) onInput(input.value);
+            });
+            field.append(label, input);
+            return { field, input };
+        };
+
         const renderNode = (value, key, path, isNested = false) => {
             // Arrays / Lists
             if (Array.isArray(value)) {
@@ -537,6 +578,40 @@
                     const summary = document.createElement('summary');
                     const nameSpan = document.createElement('span');
                     nameSpan.textContent = summaryLabelFor(entry, idx);
+                    const isShortCourseItem = isShortCourseItemsArray(path);
+                    let courseNameInput = null;
+
+                    const summaryLabel = document.createElement('span');
+                    summaryLabel.className = 'item-summary-label';
+                    summaryLabel.append(nameSpan);
+
+                    if (isShortCourseItem) {
+                        const editName = document.createElement('button');
+                        editName.type = 'button';
+                        editName.className = 'row-edit-btn';
+                        editName.title = 'Edit course name';
+                        editName.setAttribute('aria-label', `Edit ${nameSpan.textContent}`);
+                        const editIcon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+                        editIcon.setAttribute('viewBox', '0 0 24 24');
+                        editIcon.setAttribute('width', '15');
+                        editIcon.setAttribute('height', '15');
+                        editIcon.setAttribute('fill', 'none');
+                        editIcon.setAttribute('stroke', 'currentColor');
+                        editIcon.setAttribute('stroke-width', '1.8');
+                        editIcon.setAttribute('stroke-linecap', 'round');
+                        editIcon.setAttribute('stroke-linejoin', 'round');
+                        const editPath = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+                        editPath.setAttribute('d', 'm14 5 5 5M4 20l4.2-.9L19 8.3 15.7 5 4.9 15.8 4 20Z');
+                        editIcon.append(editPath);
+                        editName.append(editIcon);
+                        editName.addEventListener('click', (event) => {
+                            event.preventDefault();
+                            event.stopPropagation();
+                            details.open = true;
+                            courseNameInput?.focus();
+                        });
+                        summaryLabel.append(editName);
+                    }
 
                     const del = document.createElement('button');
                     del.type = 'button';
@@ -550,13 +625,22 @@
                         renderTree();
                     });
 
-                    summary.append(nameSpan, del);
+                    summary.append(summaryLabel, del);
                     details.append(summary);
 
                     const body = document.createElement('div');
                     body.className = 'compact-item-body fields-grid';
+                    if (isShortCourseItem) {
+                        const courseItemPath = [...path, idx];
+                        const nameEditor = createShortCourseField('Course name', entry.label, [...courseItemPath, 'label'], 'Enter course name', (name) => {
+                            nameSpan.textContent = name.trim() || `Course ${idx + 1}`;
+                        });
+                        courseNameInput = nameEditor.input;
+                        const urlEditor = createShortCourseField('Page URL', entry.href, [...courseItemPath, 'href'], '/pages/course-page');
+                        body.append(nameEditor.field, urlEditor.field);
+                    }
                     Object.entries(entry).forEach(([ck, cv]) => {
-                        if (hiddenKeys.has(ck)) return;
+                        if (hiddenKeys.has(ck) || (isShortCourseItem && ['label', 'href'].includes(ck))) return;
                         body.append(renderNode(cv, ck, [...path, idx, ck], true));
                     });
                     details.append(body);
