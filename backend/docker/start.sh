@@ -20,8 +20,8 @@ chmod -R 775 /app/storage /app/bootstrap/cache /app/database || true
 php artisan storage:link --force || true
 
 # Clear stale caches, run migrations, seed defaults, and bootstrap admin from env
-php artisan optimize:clear
 php artisan migrate --force
+php artisan optimize:clear
 php artisan db:seed --force || true
 php artisan admin:create --from-env || true
 
