@@ -25,6 +25,7 @@ const CONTENT_SECTIONS = [
   "location",
   "footer",
   "eligibility",
+  "custom_pages",
 ];
 
 const LOCAL_CONTENT_API_URL = "http://127.0.0.1:8000/api/v1/content";

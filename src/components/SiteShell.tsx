@@ -35,7 +35,15 @@ async function LiveSiteFrame({ children }: { children: React.ReactNode }) {
   );
 }
 
-export default function SiteShell({ children }: { children: React.ReactNode }) {
+export default function SiteShell({
+  children,
+  content,
+}: {
+  children: React.ReactNode;
+  content?: SiteContent;
+}) {
+  if (content) return <SiteFrame content={content}>{children}</SiteFrame>;
+
   return (
     <Suspense fallback={<SiteFrame content={{}}>{children}</SiteFrame>}>
       <LiveSiteFrame>{children}</LiveSiteFrame>

@@ -334,6 +334,29 @@ class ContentItemController extends Controller
 
     private function templateForSection(string $section): array
     {
+        if ($section === 'custom_pages') {
+            return [
+                'pageType' => 'standard',
+                'summary' => '',
+                'showInDirectory' => true,
+                'showInNavigation' => true,
+                'navigationLabel' => '',
+                'heroImage' => '',
+                'videoUrl' => '',
+                'blocks' => [
+                    [
+                        'type' => 'text',
+                        'heading' => '',
+                        'body' => '',
+                        'image' => '',
+                        'videoUrl' => '',
+                        'linkLabel' => '',
+                        'linkUrl' => '',
+                    ],
+                ],
+            ];
+        }
+
         $sample = ContentItem::query()
             ->where('section', $section)
             ->whereNotIn('slug', ['settings', 'main', 'collection-state'])

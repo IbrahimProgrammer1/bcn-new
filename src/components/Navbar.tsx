@@ -38,6 +38,13 @@ type MenuGroup = {
   items: MenuLink[];
   sections?: { title: string; items: MenuLink[] }[];
 };
+type CustomPageNavigationItem = {
+  slug: string;
+  title: string;
+  navigationLabel?: string;
+  showInNavigation?: boolean;
+  showInDirectory?: boolean;
+};
 
 function MenuItemLink({
   item,
@@ -214,7 +221,28 @@ export default function Navbar() {
       ],
     },
   ];
-  const dropdownMenus = useCmsItems("navigation", fallbackDropdownMenus);
+  const cmsDropdownMenus = useCmsItems("navigation", fallbackDropdownMenus);
+  const customPageRecords = useCmsItems<CustomPageNavigationItem>("custom_pages", []);
+  const customPageLinks: MenuLink[] = customPageRecords
+    .filter((page) => page.slug && page.showInNavigation === true)
+    .map((page) => ({
+      label: page.navigationLabel?.trim() || page.title,
+      href: `/pages/${page.slug}`,
+    }));
+  const hasDirectoryPages = customPageRecords.some(
+    (page) => page.slug && page.showInDirectory !== false
+  );
+  const dropdownMenus = cmsDropdownMenus.map((menu) => {
+    if (menu.key !== "more" || customPageLinks.length === 0) return menu;
+
+    return {
+      ...menu,
+      groups: [
+        ...menu.groups.filter((group) => group.title !== "Custom Pages"),
+        { title: "Custom Pages", href: "/pages", items: customPageLinks },
+      ],
+    };
+  });
   const fallbackDirectLinks: { label: string; href: string }[] = [
     { label: "Gallery", href: anchor("#events") },
     { label: "Articles Published", href: "/news" },
@@ -223,7 +251,12 @@ export default function Navbar() {
   const navigationSettings = useCmsSettings("navigation", {
     directLinks: fallbackDirectLinks,
   });
-  const directLinks = navigationSettings.directLinks;
+  const directLinks = [
+    ...navigationSettings.directLinks,
+    ...(hasDirectoryPages && !navigationSettings.directLinks.some((item) => item.href === "/pages")
+      ? [{ label: "All Pages", href: "/pages" }]
+      : []),
+  ];
 
   return (
     <header

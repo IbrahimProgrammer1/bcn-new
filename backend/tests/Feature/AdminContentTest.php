@@ -114,6 +114,75 @@ class AdminContentTest extends TestCase
         $this->assertDatabaseHas('content_items', ['id' => $settings->id]);
     }
 
+    public function test_administrator_can_create_publish_rename_and_delete_custom_video_pages(): void
+    {
+        $admin = User::factory()->create(['is_admin' => true]);
+        $this->actingAs($admin);
+
+        $this->get(route('admin.content.create', 'custom_pages'))
+            ->assertOk()
+            ->assertSee('Page address')
+            ->assertSee('Page type');
+
+        $this->post(route('admin.content.store', 'custom_pages'), [
+            'slug' => 'skills-lab-videos',
+            'title' => 'Skills Lab Videos',
+            'content_json' => json_encode([
+                'pageType' => 'video',
+                'showInDirectory' => true,
+                'showInNavigation' => true,
+                'blocks' => [
+                    ['type' => 'video', 'heading' => 'Injection skills', 'videoUrl' => 'https://youtu.be/abc123xyz00'],
+                ],
+            ], JSON_THROW_ON_ERROR),
+            'is_published' => '1',
+            'sort_order' => '1',
+        ])->assertRedirect(route('admin.content.index', 'custom_pages'));
+
+        $page = ContentItem::query()
+            ->where('section', 'custom_pages')
+            ->where('slug', 'skills-lab-videos')
+            ->firstOrFail();
+
+        $this->getJson(route('api.content.index'))
+            ->assertOk()
+            ->assertJsonPath('data.custom_pages.0.slug', 'skills-lab-videos')
+            ->assertJsonPath('data.custom_pages.0.content.pageType', 'video')
+            ->assertJsonPath('data.custom_pages.0.content.showInNavigation', true)
+            ->assertJsonPath('data.custom_pages.0.content.blocks.0.videoUrl', 'https://youtu.be/abc123xyz00');
+
+        $this->put(route('admin.content.update', ['section' => 'custom_pages', 'item' => $page->id]), [
+            'slug' => 'nursing-skills-videos',
+            'title' => 'Nursing Skills Videos',
+            'content_json' => json_encode([
+                'pageType' => 'video',
+                'showInDirectory' => true,
+                'showInNavigation' => false,
+                'blocks' => [],
+            ], JSON_THROW_ON_ERROR),
+            'is_published' => '1',
+            'sort_order' => '1',
+        ])->assertRedirect(route('admin.content.index', 'custom_pages'));
+
+        $this->assertDatabaseHas('content_items', [
+            'id' => $page->id,
+            'slug' => 'nursing-skills-videos',
+            'title' => 'Nursing Skills Videos',
+        ]);
+        $this->assertDatabaseMissing('content_items', [
+            'section' => 'custom_pages',
+            'slug' => 'skills-lab-videos',
+        ]);
+
+        $this->delete(route('admin.content.destroy', ['section' => 'custom_pages', 'item' => $page->id]))
+            ->assertRedirect(route('admin.content.index', 'custom_pages'));
+
+        $this->assertDatabaseMissing('content_items', ['id' => $page->id]);
+        $this->getJson(route('api.content.index'))
+            ->assertOk()
+            ->assertJsonPath('data.custom_pages', []);
+    }
+
     public function test_administrator_can_create_update_publish_and_delete_content(): void
     {
         $admin = User::factory()->create(['is_admin' => true]);

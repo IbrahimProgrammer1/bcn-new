@@ -20,6 +20,7 @@ return [
         'location' => 'Campus & Map',
         'footer' => 'Website Footer',
         'eligibility' => 'Eligibility Criteria',
+        'custom_pages' => 'Custom Pages',
     ],
     'section_descriptions' => [
         'site' => 'College name, phone, email, address, and intake dates.',
@@ -39,6 +40,7 @@ return [
         'location' => 'Campus map, directions, and nearby landmarks.',
         'footer' => 'Bottom-of-page links, badges, and contact details.',
         'eligibility' => 'Admission requirements for each nursing course.',
+        'custom_pages' => 'Create and publish articles, course pages, galleries, e-library resources, and video pages.',
     ],
     'section_groups' => [
         'navbar' => [
@@ -132,12 +134,18 @@ return [
             ],
         ],
         'pages' => [
-            'label' => 'Admissions & Eligibility Pages',
+            'label' => 'Website Pages',
             'icon' => 'check',
-            'description' => 'Dedicated eligibility pages linked from courses and the navbar.',
+            'description' => 'Course eligibility and custom pages for articles, courses, galleries, the e-library, and videos.',
             'default_open' => false,
             'numbered' => false,
             'items' => [
+                [
+                    'section' => 'custom_pages',
+                    'label' => 'Custom Pages',
+                    'description' => 'Create, edit, publish, and remove public pages.',
+                    'icon' => 'document',
+                ],
                 [
                     'section' => 'eligibility',
                     'label' => 'Course Eligibility Criteria',
@@ -186,5 +194,6 @@ return [
         'location' => 'map',
         'footer' => 'layout',
         'eligibility' => 'check',
+        'custom_pages' => 'document',
     ],
 ];

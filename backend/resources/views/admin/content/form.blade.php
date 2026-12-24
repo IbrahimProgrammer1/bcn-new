@@ -4,6 +4,7 @@
 
 @section('content')
 @php($isSystemSettings = $item && in_array($item->slug, ['settings', 'main'], true))
+@php($isCustomPage = $section === 'custom_pages')
 @php($openAdvanced = $errors->has('slug') || $errors->has('content_json'))
 @php($embedMode = !empty($isEmbedded))
 
@@ -51,7 +52,7 @@
                 <input type="hidden" name="is_published" value="0">
                 <label class="meta-inline" style="cursor:pointer">
                     <span class="switch">
-                        <input type="checkbox" name="is_published" value="1" @checked((string) old('is_published', $item ? ($item->is_published ? '1' : '0') : '1') === '1')>
+                        <input type="checkbox" name="is_published" value="1" @checked((string) old('is_published', $item ? ($item->is_published ? '1' : '0') : ($isCustomPage ? '0' : '1')) === '1')>
                         <span class="switch-track"></span>
                     </span>
                     <span>Show on website</span>
@@ -62,6 +63,34 @@
                     <input id="sort_order" class="meta-order-input" name="sort_order" type="number" min="0" max="1000000" value="{{ old('sort_order', $item?->sort_order ?? 1) }}" required>
                 </label>
             </div>
+        @endif
+
+        @if ($isCustomPage)
+            <section class="card" style="padding:18px 20px;margin-bottom:16px">
+                <div style="margin-bottom:16px">
+                    <strong style="font-size:15px;display:block">Page builder</strong>
+                    <p class="muted" style="font-size:13px;margin-top:4px">Create articles, course pages, galleries, e-library resources, or video pages. Pages start as drafts until you publish them.</p>
+                    <p class="muted" style="font-size:12px;margin-top:5px">Use content blocks for headings, text, photos, videos, links, quotes, lists, and downloads. Add or remove fields and blocks as needed.</p>
+                </div>
+                <div class="fields-grid">
+                    <div class="field">
+                        <label for="page-type">Page type</label>
+                        <select id="page-type" class="input" name="page_type">
+                            @foreach (['standard' => 'Standard page', 'article' => 'Article', 'course' => 'Course page', 'gallery' => 'Gallery', 'library' => 'E-library', 'video' => 'Video page'] as $value => $label)
+                                <option value="{{ $value }}" @selected(old('page_type', data_get($item?->data ?? [], 'pageType', 'standard')) === $value)>{{ $label }}</option>
+                            @endforeach
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="slug">Page address</label>
+                        <div style="display:flex;align-items:center;gap:8px">
+                            <span class="muted" style="font-size:12px;white-space:nowrap">{{ $frontendUrl }}/pages/</span>
+                            <input id="slug" class="input" name="slug" value="{{ old('slug', $item?->slug) }}" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" maxlength="120" placeholder="auto-generated" required>
+                        </div>
+                        <p class="muted" style="font-size:11.5px;margin-top:5px">Public link: <a id="page-url-preview" href="{{ $frontendUrl }}/pages/{{ $item?->slug ?: 'your-page' }}" target="_blank" rel="noreferrer">{{ $frontendUrl }}/pages/{{ $item?->slug ?: 'your-page' }}</a></p>
+                    </div>
+                </div>
+            </section>
         @endif
 
         <!-- Main Compact Form Card -->
@@ -84,10 +113,12 @@
                 @include('admin.partials.icon', ['name' => 'chevron-down', 'size' => 14])
             </summary>
             <div class="advanced-body">
-                <div class="field">
-                    <label for="slug">URL Key</label>
-                    <input id="slug" class="input" name="slug" value="{{ old('slug', $item?->slug) }}" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" maxlength="120" placeholder="auto-generated" @readonly($isSystemSettings) required>
-                </div>
+                @unless ($isCustomPage)
+                    <div class="field">
+                        <label for="slug">URL Key</label>
+                        <input id="slug" class="input" name="slug" value="{{ old('slug', $item?->slug) }}" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" maxlength="120" placeholder="auto-generated" @readonly($isSystemSettings) required>
+                    </div>
+                @endunless
                 <div class="field">
                     <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px">
                         <label for="content-json" style="margin:0">Raw JSON</label>
@@ -153,7 +184,10 @@
         const toggleRawBtn = document.getElementById('toggle-raw-btn');
         const sectionName = @json($section);
         const isSystemSettings = @json($isSystemSettings);
+        const isCustomPage = @json($isCustomPage);
         const frontendUrl = @json($frontendUrl);
+        const pageTypeSelect = document.getElementById('page-type');
+        const pageUrlPreview = document.getElementById('page-url-preview');
         const mediaUploadUrl = @json(route('admin.media.store'));
         const maxUploadBytes = @json($maxUploadBytes ?? (2 * 1024 * 1024));
         const csrfToken = document.querySelector('meta[name="csrf-token"]')?.content || '';
@@ -194,6 +228,7 @@
                 hiddenKeys.add('step');
             }
         }
+        if (isCustomPage) hiddenKeys.add('pageType');
 
         let slugTouched = !isNewItem || (slugInput.value.trim() !== '');
         const slugify = (str) => str.toLowerCase().trim()
@@ -201,12 +236,24 @@
             .replace(/^-+|-+$/g, '')
             .slice(0, 120);
 
-        slugInput.addEventListener('input', () => { slugTouched = true; });
+        const updatePageUrlPreview = () => {
+            if (!pageUrlPreview) return;
+            const url = `${frontendUrl}/pages/${slugInput.value || 'your-page'}`;
+            pageUrlPreview.href = url;
+            pageUrlPreview.textContent = url;
+        };
+
+        slugInput.addEventListener('input', () => {
+            slugTouched = true;
+            updatePageUrlPreview();
+        });
         titleInput.addEventListener('input', () => {
             if (!slugTouched && !slugInput.readOnly) {
                 slugInput.value = slugify(titleInput.value) || 'item';
+                updatePageUrlPreview();
             }
         });
+        updatePageUrlPreview();
 
         let content;
         let rawMode = false;
@@ -218,13 +265,20 @@
             content = {};
             rawMode = true;
         }
+        if (isCustomPage && pageTypeSelect) {
+            content.pageType = pageTypeSelect.value;
+            pageTypeSelect.addEventListener('change', () => {
+                content.pageType = pageTypeSelect.value;
+                if (!rawMode) rawInput.value = JSON.stringify(content, null, 2);
+            });
+        }
 
         const labelFor = (key) => String(key)
             .replace(/([a-z])([A-Z])/g, '$1 $2')
             .replace(/[_-]+/g, ' ')
             .replace(/\b\w/g, (c) => c.toUpperCase());
 
-        const isImageKey = (key) => /^(image|mainimage|secondaryimage|crest|logo|photo|thumbnail|avatar|banner|cover)$/i.test(String(key));
+        const isImageKey = (key) => /^(image|heroimage|mainimage|secondaryimage|crest|logo|photo|thumbnail|avatar|banner|cover|poster)$/i.test(String(key));
         const isLongKey = (key, val) => typeof val === 'string' && (
             val.length > 75 ||
             /description|summary|excerpt|quote|detail|caption|body|notes|address|overview/i.test(String(key))
@@ -245,6 +299,57 @@
                 const parent = atPath(path.slice(0, -1));
                 parent[path[path.length - 1]] = val;
             }
+        };
+
+        const deleteAtPath = (path) => {
+            if (!path.length) return;
+            const parent = atPath(path.slice(0, -1));
+            const key = path[path.length - 1];
+            if (Array.isArray(parent)) parent.splice(Number(key), 1);
+            else delete parent[key];
+            errorBox.hidden = true;
+            renderTree();
+        };
+
+        const createDeleteButton = (path, label) => {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'row-del-btn';
+            button.title = `Remove ${label}`;
+            button.setAttribute('aria-label', `Remove ${label}`);
+            button.textContent = '×';
+            button.addEventListener('click', (event) => {
+                event.preventDefault();
+                event.stopPropagation();
+                deleteAtPath(path);
+            });
+            return button;
+        };
+
+        const createAddFieldButton = (target) => {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'btn btn-secondary btn-sm';
+            button.textContent = '+ Add field';
+            button.addEventListener('click', () => {
+                const fieldName = window.prompt('Enter a field name (letters, numbers, and underscores):');
+                if (fieldName === null) return;
+                const key = fieldName.trim();
+                if (!/^[A-Za-z][A-Za-z0-9_]*$/.test(key)) {
+                    errorBox.textContent = 'Use a field name that starts with a letter and contains only letters, numbers, or underscores.';
+                    errorBox.hidden = false;
+                    return;
+                }
+                if (Object.prototype.hasOwnProperty.call(target, key)) {
+                    errorBox.textContent = 'That field already exists.';
+                    errorBox.hidden = false;
+                    return;
+                }
+                target[key] = '';
+                errorBox.hidden = true;
+                renderTree();
+            });
+            return button;
         };
 
         // Photo Picker Modal
@@ -389,12 +494,14 @@
                     const sample = value.length ? value[0] : '';
                     const blank = sample && typeof sample === 'object'
                         ? Object.fromEntries(Object.keys(sample).map((k) => [k, typeof sample[k] === 'boolean' ? false : (Array.isArray(sample[k]) ? [] : '')]))
-                        : '';
+                        : (sectionName === 'custom_pages' && key === 'blocks'
+                            ? { type: 'text', heading: '', body: '', image: '', videoUrl: '', linkLabel: '', linkUrl: '' }
+                            : '');
                     value.push(blank);
                     renderTree();
                 });
 
-                head.append(title, addBtn);
+                head.append(title, addBtn, createDeleteButton(path, labelFor(key)));
                 box.append(head);
 
                 const list = document.createElement('div');
@@ -467,11 +574,16 @@
                 details.open = !isNested;
 
                 const summary = document.createElement('summary');
-                summary.textContent = labelFor(key);
+                const summaryLabel = document.createElement('span');
+                summaryLabel.textContent = labelFor(key);
+                summary.append(summaryLabel, createDeleteButton(path, labelFor(key)));
                 details.append(summary);
 
                 const body = document.createElement('div');
                 body.className = 'compact-item-body fields-grid';
+                const addFieldButton = createAddFieldButton(value);
+                addFieldButton.style.gridColumn = '1 / -1';
+                body.append(addFieldButton);
                 Object.entries(value).forEach(([ck, cv]) => {
                     if (hiddenKeys.has(ck)) return;
                     body.append(renderNode(cv, ck, [...path, ck], true));
@@ -505,17 +617,56 @@
                 sw.append(cb, track);
 
                 label.append(copy, sw);
-                wrapper.append(label);
+                wrapper.style.display = 'flex';
+                wrapper.style.alignItems = 'center';
+                wrapper.style.justifyContent = 'space-between';
+                wrapper.append(label, createDeleteButton(path, labelFor(key)));
+                return wrapper;
+            }
+
+            if (sectionName === 'custom_pages' && key === 'type' && path.includes('blocks')) {
+                const labelRow = document.createElement('div');
+                labelRow.style.display = 'flex';
+                labelRow.style.alignItems = 'center';
+                labelRow.style.justifyContent = 'space-between';
+                const label = document.createElement('label');
+                label.textContent = labelFor(key);
+                const select = document.createElement('select');
+                select.className = 'input';
+                [
+                    ['heading', 'Heading'],
+                    ['text', 'Text'],
+                    ['image', 'Image'],
+                    ['video', 'Video'],
+                    ['link', 'Link'],
+                    ['quote', 'Quote'],
+                    ['list', 'List'],
+                    ['download', 'Download'],
+                ].forEach(([value, name]) => {
+                    const option = document.createElement('option');
+                    option.value = value;
+                    option.textContent = name;
+                    select.append(option);
+                });
+                select.value = value || 'text';
+                select.addEventListener('change', () => setAtPath(path, select.value));
+                labelRow.append(label, createDeleteButton(path, labelFor(key)));
+                wrapper.append(labelRow, select);
                 return wrapper;
             }
 
             const label = document.createElement('label');
             label.textContent = labelFor(key);
-            wrapper.append(label);
 
             // Compact Image Picker (no raw path clutter)
             if (isImageKey(key) && typeof value === 'string') {
                 wrapper.classList.add('field-full');
+                const labelRow = document.createElement('div');
+                labelRow.style.display = 'flex';
+                labelRow.style.alignItems = 'center';
+                labelRow.style.justifyContent = 'space-between';
+                labelRow.append(label, createDeleteButton(path, labelFor(key)));
+                wrapper.append(labelRow);
                 const imgBox = document.createElement('div');
                 imgBox.className = 'image-field';
 
@@ -582,6 +733,11 @@
             // Long text -> full-width compact textarea; short text/number -> half-width grid input
             const isLong = isLongKey(key, value);
             if (isLong) wrapper.classList.add('field-full');
+            const labelRow = document.createElement('div');
+            labelRow.style.display = 'flex';
+            labelRow.style.alignItems = 'center';
+            labelRow.style.justifyContent = 'space-between';
+            labelRow.append(label, createDeleteButton(path, labelFor(key)));
 
             const control = document.createElement(isLong ? 'textarea' : 'input');
             control.className = isLong ? 'textarea' : 'input';
@@ -596,7 +752,7 @@
                 setAtPath(path, next);
             });
 
-            wrapper.append(control);
+            wrapper.append(labelRow, control);
             return wrapper;
         };
 
@@ -606,6 +762,9 @@
                 if (hiddenKeys.has(key)) return;
                 tree.append(renderNode(val, key, [key]));
             });
+            const addFieldButton = createAddFieldButton(content);
+            addFieldButton.style.gridColumn = '1 / -1';
+            tree.append(addFieldButton);
             rawInput.value = JSON.stringify(content, null, 2);
         };
 
@@ -622,6 +781,9 @@
                         throw new Error('JSON must be an object.');
                     }
                     content = parsed;
+                    if (isCustomPage && pageTypeSelect) {
+                        pageTypeSelect.value = content.pageType || 'standard';
+                    }
                     errorBox.hidden = true;
                     rawEditor.hidden = true;
                     toggleRawBtn.textContent = 'Edit JSON';
@@ -639,6 +801,7 @@
                 slugInput.value = slugify(titleInput.value) || 'item-' + Date.now();
             }
             if (!rawMode) {
+                if (isCustomPage && pageTypeSelect) content.pageType = pageTypeSelect.value;
                 if (sectionName === 'events' && !isSystemSettings) {
                     if (typeof content.shortTitle === 'string' && titleInput.value.trim()) {
                         content.shortTitle = titleInput.value.trim();
