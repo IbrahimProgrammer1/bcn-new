@@ -1,0 +1,2113 @@
+[
+  {
+    "section": "site",
+    "slug": "settings",
+    "title": "College details",
+    "content": {
+      "name": "British College of Nursing",
+      "shortName": "British College",
+      "motto": "We Dare To Care",
+      "crest": "/brand/bcn-crest.png",
+      "address": "420 Nightingale Crescent, Medical District",
+      "coordinates": "51.5074° N, 0.1278° W",
+      "email": "admissions@britishnursing.edu",
+      "phone": "+1 (555) 234-8910",
+      "hours": "Mon–Fri, 8:30 AM – 4:30 PM",
+      "intake": "Fall 2027 Nursing Admissions Open",
+      "priorityDeadline": "January 15, 2027"
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "site",
+    "slug": "collection-state",
+    "title": "Managed collection",
+    "content": {
+      "managed": true
+    },
+    "is_published": true,
+    "sort_order": 1000000
+  },
+  {
+    "section": "hero",
+    "slug": "campus",
+    "title": "A Calm Sanctuary for Clinical Mastery",
+    "content": {
+      "id": "campus",
+      "tag": "Campus & Community",
+      "title": "A Calm Sanctuary for Clinical Mastery",
+      "description": "Sunlit academic wings connected directly to our regional teaching hospital.",
+      "image": "/stitch/british_college_of_nursing/images/image_1.png",
+      "metric": "Sunlit Academic Wings"
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "hero",
+    "slug": "simulation",
+    "title": "High-Fidelity Diagnostic Training",
+    "content": {
+      "id": "simulation",
+      "tag": "Simulation Suites",
+      "title": "High-Fidelity Diagnostic Training",
+      "description": "Practice acute-care scenarios safely with real-time faculty feedback.",
+      "image": "/stitch/british_college_of_nursing/images/image_2.png",
+      "metric": "400+ Simulation Hours"
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "hero",
+    "slug": "rotations",
+    "title": "1,600+ Supervised Hospital Hours",
+    "content": {
+      "id": "rotations",
+      "tag": "Bedside Rotations",
+      "title": "1,600+ Supervised Hospital Hours",
+      "description": "Collaborative patient rounds from your very first clinical semester.",
+      "image": "/stitch/british_college_of_nursing/images/image_3.png",
+      "metric": "14 Affiliated Hospitals"
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "hero",
+    "slug": "settings",
+    "title": "Hero content & actions",
+    "content": {
+      "heading": "Compassion Guided by",
+      "highlightedHeading": "Clinical Science.",
+      "description": "British College of Nursing prepares the next generation of registered nurses, midwives, and clinical educators through high-fidelity simulation and unhurried bedside mentorship.",
+      "applyLabel": "Apply for 2027 Intake",
+      "applyProgram": "GBSN",
+      "exploreLabel": "Explore 5 Programs",
+      "exploreHref": "#courses",
+      "proofPoints": [
+        "PNMC Approved",
+        "DUHS Affiliated",
+        "1,600+ Clinical Hours"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "hero_statistics",
+    "slug": "licensure-board-pass-rate",
+    "title": "Licensure & Board Pass Rate",
+    "content": {
+      "value": "98.4%",
+      "label": "Licensure & Board Pass Rate",
+      "detail": "First-attempt national benchmark"
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "hero_statistics",
+    "slug": "faculty-to-student-ratio",
+    "title": "Faculty-to-Student Ratio",
+    "content": {
+      "value": "12 : 1",
+      "label": "Faculty-to-Student Ratio",
+      "detail": "Unhurried bedside mentorship"
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "hero_statistics",
+    "slug": "affiliated-teaching-hospitals",
+    "title": "Affiliated Teaching Hospitals",
+    "content": {
+      "value": "14+",
+      "label": "Affiliated Teaching Hospitals",
+      "detail": "Direct tertiary care rotations"
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "hero_statistics",
+    "slug": "collection-state",
+    "title": "Managed collection",
+    "content": {
+      "managed": true
+    },
+    "is_published": true,
+    "sort_order": 1000000
+  },
+  {
+    "section": "about",
+    "slug": "settings",
+    "title": "About section copy & imagery",
+    "content": {
+      "badge": "About British College of Nursing",
+      "heading": "Where quiet rigor meets",
+      "highlightedHeading": "human care.",
+      "description": "Guided by our founding conviction that great healthcare begins with unhurried mentorship, British College of Nursing pairs diagnostic precision with steady, patient-centered empathy. In our sunlit simulation wards and teaching hospitals, we prepare the next generation of nursing leaders, clinical experts, and community caregivers.",
+      "mainImage": "/stitch/british_college_of_nursing/images/image_2.png",
+      "secondaryImage": "/stitch/british_college_of_nursing/images/image_1.png",
+      "heritageBadge": "EST. 1922",
+      "heritageText": "A century of nursing leadership",
+      "quote": "Great healthcare begins with unhurried mentorship.",
+      "quoteAttribution": "— BCN Founding Principle",
+      "primaryButton": "Explore Our Heritage",
+      "secondaryButton": "Meet Our Faculty"
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "about_principles",
+    "slug": "01",
+    "title": "Rigour & Precision",
+    "content": {
+      "number": "01",
+      "title": "Rigour & Precision",
+      "description": "High-fidelity simulation training, evidence-based practice."
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "about_principles",
+    "slug": "02",
+    "title": "Human Empathy",
+    "content": {
+      "number": "02",
+      "title": "Human Empathy",
+      "description": "Patient-first clinical care and bedside presence."
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "about_principles",
+    "slug": "03",
+    "title": "Lifelong Mentorship",
+    "content": {
+      "number": "03",
+      "title": "Lifelong Mentorship",
+      "description": "Small-cohort learning guided by active nurse practitioners."
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "about_principles",
+    "slug": "collection-state",
+    "title": "Managed collection",
+    "content": {
+      "managed": true
+    },
+    "is_published": true,
+    "sort_order": 1000000
+  },
+  {
+    "section": "about_badges",
+    "slug": "student-to-faculty-ratio",
+    "title": "Student-to-Faculty Ratio",
+    "content": {
+      "value": "12 : 1",
+      "label": "Student-to-Faculty Ratio",
+      "detail": "Personalized, unhurried bedside mentorship from day one."
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "about_badges",
+    "slug": "first-attempt-nclex-pass-rate",
+    "title": "First-Attempt NCLEX Pass Rate",
+    "content": {
+      "value": "98.4%",
+      "label": "First-Attempt NCLEX Pass Rate",
+      "detail": "A proven standard of academic and clinical excellence."
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "about_badges",
+    "slug": "affiliated-teaching-hospitals",
+    "title": "Affiliated Teaching Hospitals",
+    "content": {
+      "value": "14+",
+      "label": "Affiliated Teaching Hospitals",
+      "detail": "Clinical rotations across leading healthcare networks."
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "about_badges",
+    "slug": "clinical-simulation-immersion",
+    "title": "Clinical Simulation Immersion",
+    "content": {
+      "value": "100%",
+      "label": "Clinical Simulation Immersion",
+      "detail": "High-fidelity simulation wards and community outreach clinics."
+    },
+    "is_published": true,
+    "sort_order": 4
+  },
+  {
+    "section": "about_badges",
+    "slug": "collection-state",
+    "title": "Managed collection",
+    "content": {
+      "managed": true
+    },
+    "is_published": true,
+    "sort_order": 1000000
+  },
+  {
+    "section": "programs",
+    "slug": "gbsn",
+    "title": "Bachelor of Science in Nursing",
+    "content": {
+      "id": "gbsn",
+      "code": "GBSN",
+      "name": "Bachelor of Science in Nursing",
+      "subtitle": "Comprehensive RN licensure & clinical leadership",
+      "duration": "4-Year BSN Degree",
+      "category": "Degree",
+      "tuition": "$4,800",
+      "tuitionUnit": "/ semester",
+      "flagship": true,
+      "clinicalHours": "1,600+ clinical hours",
+      "description": "Our flagship four-year undergraduate degree preparing registered nurses with deep clinical reasoning, acute-care proficiency, and bedside leadership.",
+      "highlights": [
+        "1,600+ clinical rotation hours across 14 hospital units",
+        "ICU, pediatric, surgical & community health tracks",
+        "Dedicated NCLEX & national board licensure prep"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "programs",
+    "slug": "cna",
+    "title": "Certified Nursing Assistant",
+    "content": {
+      "id": "cna",
+      "code": "CNA",
+      "name": "Certified Nursing Assistant",
+      "subtitle": "Essential bedside & patient care foundation",
+      "duration": "6-Month Certificate",
+      "category": "Certificate & Fellowship",
+      "tuition": "$1,450",
+      "tuitionUnit": "/ full program",
+      "clinicalHours": "240 ward hours",
+      "description": "An accelerated, hands-on clinical foundation designed for rapid entry into hospital wards and assisted care environments.",
+      "highlights": [
+        "240 supervised clinical ward hours",
+        "Vital signs, mobility & patient hygiene labs",
+        "Direct hospital placement assistance"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "programs",
+    "slug": "cmw",
+    "title": "Community Midwifery",
+    "content": {
+      "id": "cmw",
+      "code": "CMW",
+      "name": "Community Midwifery",
+      "subtitle": "Maternal, newborn & family wellness",
+      "duration": "2-Year Diploma",
+      "category": "Diploma",
+      "tuition": "$2,600",
+      "tuitionUnit": "/ semester",
+      "clinicalHours": "960 maternity hours",
+      "description": "Specialized maternal-fetal and neonatal training empowering compassionate midwives to lead urban and rural family wellness clinics.",
+      "highlights": [
+        "Antenatal, delivery & neonatal care mastery",
+        "Rural & urban maternity clinic rotations",
+        "Merit scholarships available for qualifying cohorts"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "programs",
+    "slug": "post-rn",
+    "title": "Post-RN BSN Completion",
+    "content": {
+      "id": "post-rn",
+      "code": "POST RN",
+      "name": "Post-RN BSN Completion",
+      "subtitle": "Advancing licensed diploma nurses to BSN leadership",
+      "duration": "2-Year Degree",
+      "category": "Degree",
+      "tuition": "$3,900",
+      "tuitionUnit": "/ semester",
+      "clinicalHours": "800 leadership hours",
+      "description": "Degree completion track for licensed diploma nurses advancing into clinical leadership, nursing management, and evidence-based research.",
+      "highlights": [
+        "Flexible clinical schedules for practicing nurses",
+        "Evidence-based bedside research & capstone",
+        "Eligible for £2.4M Merit Scholarship Fund"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 4
+  },
+  {
+    "section": "programs",
+    "slug": "lhv",
+    "title": "Lady Health Visitor",
+    "content": {
+      "id": "lhv",
+      "code": "LHV",
+      "name": "Lady Health Visitor",
+      "subtitle": "Preventive maternal, child & community healthcare",
+      "duration": "2-Year Diploma",
+      "category": "Diploma",
+      "tuition": "$2,100",
+      "tuitionUnit": "/ semester",
+      "clinicalHours": "720 community hours",
+      "description": "Lady Health Visitor program focused on maternal, child, immunization, and preventive community healthcare across regional clinics.",
+      "highlights": [
+        "Preventive & primary care clinic immersion",
+        "Maternal nutrition & pediatric wellness modules",
+        "Community health outreach placements"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 5
+  },
+  {
+    "section": "programs",
+    "slug": "settings",
+    "title": "Program section copy & filters",
+    "content": {
+      "eyebrow": "Academic Programs · 5 Accredited Tracks",
+      "heading": "Offered Nursing",
+      "highlightedHeading": "Courses",
+      "description": "Transparent semester tuition, accredited clinical hours, and clear pathways from foundational bedside care to advanced nursing leadership.",
+      "categories": [
+        "All Programs",
+        "Degree",
+        "Diploma",
+        "Certificate & Fellowship"
+      ],
+      "applyButtonPrefix": "Apply for",
+      "eligibilityLinkLabel": "View PNMC eligibility criteria"
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "accreditations",
+    "slug": "pnmc",
+    "title": "Pakistan Nursing & Midwifery Council",
+    "content": {
+      "id": "pnmc",
+      "badge": "Approved · PNMC",
+      "name": "Pakistan Nursing & Midwifery Council",
+      "role": "National Nursing & Midwifery Regulator",
+      "logo": "/brand/pnmc-seal.png",
+      "type": "Regulator"
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "accreditations",
+    "slug": "duhs",
+    "title": "Dow University of Health Sciences",
+    "content": {
+      "id": "duhs",
+      "badge": "Affiliated · DUHS",
+      "name": "Dow University of Health Sciences",
+      "role": "Degree-Awarding University Affiliation",
+      "logo": "/brand/duhs-crest.png",
+      "type": "University"
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "accreditations",
+    "slug": "sneb",
+    "title": "Sindh Nurses Examination Board",
+    "content": {
+      "id": "sneb",
+      "badge": "Recognized · SNEB",
+      "name": "Sindh Nurses Examination Board",
+      "role": "Provincial Nursing Examination Authority",
+      "logo": "/stitch/british_college_of_nursing/images/image_4.png",
+      "type": "Regulator"
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "accreditations",
+    "slug": "gov-sindh",
+    "title": "Health Care Department Sindh",
+    "content": {
+      "id": "gov-sindh",
+      "badge": "Recognized · Gov. Sindh",
+      "name": "Health Care Department Sindh",
+      "role": "Provincial Health & Regulatory Authority",
+      "logo": "/stitch/british_college_of_nursing/images/image_5.png",
+      "type": "Regulator"
+    },
+    "is_published": true,
+    "sort_order": 4
+  },
+  {
+    "section": "accreditations",
+    "slug": "smf",
+    "title": "Sindh Medical Faculty",
+    "content": {
+      "id": "smf",
+      "badge": "Approved · SMF",
+      "name": "Sindh Medical Faculty",
+      "role": "Allied Health & Clinical Accreditation",
+      "logo": "/stitch/british_college_of_nursing/images/image_6.png",
+      "type": "Regulator"
+    },
+    "is_published": true,
+    "sort_order": 5
+  },
+  {
+    "section": "accreditations",
+    "slug": "sbte",
+    "title": "Sindh Board of Technical Education",
+    "content": {
+      "id": "sbte",
+      "badge": "Registered · SBTE",
+      "name": "Sindh Board of Technical Education",
+      "role": "Technical & Vocational Diploma Board",
+      "logo": "/stitch/british_college_of_nursing/images/image_7.png",
+      "type": "Regulator"
+    },
+    "is_published": true,
+    "sort_order": 6
+  },
+  {
+    "section": "accreditations",
+    "slug": "chk",
+    "title": "Dr. Ruth K.M. Pfau Civil Hospital Karachi",
+    "content": {
+      "id": "chk",
+      "badge": "Clinical Partner · CHK",
+      "name": "Dr. Ruth K.M. Pfau Civil Hospital Karachi",
+      "role": "Teaching Hospital & Ward Rotations",
+      "logo": "/stitch/british_college_of_nursing/images/image_8.png",
+      "type": "Clinical Partner"
+    },
+    "is_published": true,
+    "sort_order": 7
+  },
+  {
+    "section": "accreditations",
+    "slug": "jpgmc",
+    "title": "Jinnah Post Graduate Medical Centre",
+    "content": {
+      "id": "jpgmc",
+      "badge": "Clinical Partner · JPGMC",
+      "name": "Jinnah Post Graduate Medical Centre",
+      "role": "Tertiary Care Clinical Training Centre",
+      "logo": "/stitch/british_college_of_nursing/images/image_9.png",
+      "type": "Clinical Partner"
+    },
+    "is_published": true,
+    "sort_order": 8
+  },
+  {
+    "section": "accreditations",
+    "slug": "settings",
+    "title": "Accreditation section copy",
+    "content": {
+      "eyebrow": "Official Accreditations & Affiliations",
+      "heading": "Recognized, Affiliated, and",
+      "highlightedHeading": "Approved By",
+      "description": "Every degree, diploma, and clinical certification at British College of Nursing is officially approved and recognized by leading nursing, medical, and technical regulatory bodies.",
+      "filters": [
+        "All",
+        "Regulator",
+        "University",
+        "Clinical Partner"
+      ],
+      "trustMessage": "100% Nationally Recognized Credentials",
+      "licensingMessage": "Eligible for Hospital & International Licensing"
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "clinical_pathway",
+    "slug": "01",
+    "title": "Foundational Sciences & Empathy",
+    "content": {
+      "step": "01",
+      "phase": "Semester 1–2",
+      "title": "Foundational Sciences & Empathy",
+      "description": "Master anatomy, physiology, microbiology, and patient-centered communication inside sunlit seminar studios with a 12:1 mentor ratio.",
+      "hours": "280 Lab Hours",
+      "image": "/stitch/british_college_of_nursing/images/image_1.png"
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "clinical_pathway",
+    "slug": "02",
+    "title": "Nightingale Simulation Annex",
+    "content": {
+      "step": "02",
+      "phase": "Semester 3–4",
+      "title": "Nightingale Simulation Annex",
+      "description": "Rehearse neonatal resuscitation, ICU arrhythmia triage, and maternal emergencies on wireless telemetry mannequins before entering live wards.",
+      "hours": "400+ Sim Hours",
+      "image": "/stitch/british_college_of_nursing/images/image_2.png"
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "clinical_pathway",
+    "slug": "03",
+    "title": "Affiliated Hospital Rotations",
+    "content": {
+      "step": "03",
+      "phase": "Semester 5–7",
+      "title": "Affiliated Hospital Rotations",
+      "description": "Rotate through ICU, surgical, pediatric, and community maternity units across 14+ partner hospitals alongside dedicated preceptors.",
+      "hours": "1,600+ Ward Hours",
+      "image": "/stitch/british_college_of_nursing/images/image_3.png"
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "clinical_pathway",
+    "slug": "04",
+    "title": "Licensure & Clinical Leadership",
+    "content": {
+      "step": "04",
+      "phase": "Semester 8 & Beyond",
+      "title": "Licensure & Clinical Leadership",
+      "description": "Graduate prepared for national board exams and international licensing with a 98.4% first-attempt pass rate and 94% 30-day placement.",
+      "hours": "98.4% Pass Rate",
+      "image": "/stitch/british_college_of_nursing_events/images/image_5.png"
+    },
+    "is_published": true,
+    "sort_order": 4
+  },
+  {
+    "section": "clinical_pathway",
+    "slug": "settings",
+    "title": "Clinical pathway section copy",
+    "content": {
+      "eyebrow": "The BCN Clinical Pathway",
+      "heading": "From First Lecture to",
+      "highlightedHeading": "Bedside Leadership",
+      "description": "Every student follows a structured four-stage clinical progression that bridges foundational sciences, high-fidelity simulation, and live hospital rotations.",
+      "actionLabel": "Download Curriculum"
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "admissions",
+    "slug": "gbsn",
+    "title": "Bachelor of Science in Nursing",
+    "content": {
+      "code": "GBSN",
+      "name": "Bachelor of Science in Nursing",
+      "openSeats": 40,
+      "totalSeats": 180
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "admissions",
+    "slug": "cmw",
+    "title": "Community Midwifery",
+    "content": {
+      "code": "CMW",
+      "name": "Community Midwifery",
+      "openSeats": 31,
+      "totalSeats": 110
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "admissions",
+    "slug": "cna",
+    "title": "Certified Nursing Assistant",
+    "content": {
+      "code": "CNA",
+      "name": "Certified Nursing Assistant",
+      "openSeats": 29,
+      "totalSeats": 90
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "admissions",
+    "slug": "post-rn",
+    "title": "Post-RN BSN Completion",
+    "content": {
+      "code": "POST RN",
+      "name": "Post-RN BSN Completion",
+      "openSeats": 25,
+      "totalSeats": 70
+    },
+    "is_published": true,
+    "sort_order": 4
+  },
+  {
+    "section": "admissions",
+    "slug": "settings",
+    "title": "Admissions section copy",
+    "content": {
+      "eyebrow": "Spring 2027 Admissions",
+      "heading": "Seats Are Filling Fast",
+      "description": "Explore our four nursing and midwifery programs, compare available places, and apply for the path that suits you.",
+      "availablePlacesLabel": "places available",
+      "openPlacesLabel": "places still open",
+      "enrollmentLabel": "Enrollment open",
+      "applyButtonLabel": "Apply for this program",
+      "deadlinePrefix": "Apply by",
+      "deadlineDescription": "for priority scheduling and scholarship review."
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "events",
+    "slug": "white-coat-ceremony",
+    "title": "Spring 2027 White Coat & Pinning Ceremony",
+    "content": {
+      "id": "1",
+      "slug": "white-coat-ceremony",
+      "number": "01",
+      "date": "January 22, 2027",
+      "shortDate": "Jan 22 · Ceremony",
+      "time": "10:00 AM – 1:30 PM",
+      "category": "Ceremony",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "title": "Spring 2027 White Coat & Pinning Ceremony",
+      "shortTitle": "White Coat & Pinning",
+      "summary": "Incoming GBSN and CMW cohorts receive their clinical coats and nursing pins in the presence of hospital preceptors, faculty mentors, and families.",
+      "venue": "BCN Main Auditorium",
+      "audience": "Open to Students, Faculty & Families",
+      "host": "Dr. Eleanor Vance, PhD, RN",
+      "image": "/stitch/british_college_of_nursing/images/image_10.png",
+      "gallery": [
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_10.png",
+          "caption": "Dean of Clinical Studies presenting clinical coats to incoming nursing students.",
+          "label": "1. Main Stage"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_1.png",
+          "caption": "Incoming GBSN and CMW cohorts gathering in the sunlit campus courtyard.",
+          "label": "2. Incoming Cohort"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing_events/images/image_5.png",
+          "caption": "Hospital preceptors, faculty mentors, and families celebrating clinical milestones.",
+          "label": "3. Faculty & Guests"
+        }
+      ],
+      "overview": [
+        "The Spring 2027 White Coat & Pinning Ceremony marks the formal transition of incoming GBSN and Community Midwifery students from foundational classroom theory into supervised clinical practice.",
+        "Each student is robed by their assigned hospital preceptor before reciting the Nightingale Pledge alongside Dean Dr. Eleanor Vance and Chair of Critical Care Prof. Tariq Al-Mansoor."
+      ],
+      "schedule": [
+        {
+          "time": "10:00 AM",
+          "title": "Academic Procession & Opening Address",
+          "detail": "Welcome remarks by Dr. Eleanor Vance on clinical empathy and bedside rigor."
+        },
+        {
+          "time": "10:45 AM",
+          "title": "White Coat Robing & Pinning",
+          "detail": "Hospital preceptors present coats and nursing pins to each student on stage."
+        },
+        {
+          "time": "12:15 PM",
+          "title": "Nightingale Pledge & Family Reception",
+          "detail": "Cohort recitation followed by guided tours of the Nightingale Simulation Annex."
+        }
+      ],
+      "highlights": [
+        "Keynote by Dr. Eleanor Vance, PhD, RN",
+        "Live Simulation Wing tours for families",
+        "Complimentary visitor parking at Gate B"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "events",
+    "slug": "icu-triage-workshop",
+    "title": "Critical Care & ICU Triage Simulation Workshop",
+    "content": {
+      "id": "2",
+      "slug": "icu-triage-workshop",
+      "number": "02",
+      "date": "December 17, 2026",
+      "shortDate": "Dec 17 · Live Lab",
+      "time": "9:00 AM – 4:00 PM",
+      "category": "Workshop",
+      "status": "present",
+      "statusLabel": "Present · Happening Today",
+      "title": "Critical Care & ICU Triage Simulation Workshop",
+      "shortTitle": "Critical Care & ICU Triage Lab",
+      "summary": "Live intensive emergency response drills underway in Simulation Wing B with high-fidelity telemetry monitors, rapid-assessment protocols, and faculty debriefing.",
+      "venue": "Simulation Wing B",
+      "audience": "Senior GBSN, Post-RN & Clinical Preceptors",
+      "host": "Prof. Tariq Al-Mansoor",
+      "image": "/stitch/british_college_of_nursing_events/images/image_1.png",
+      "gallery": [
+        {
+          "image": "/stitch/british_college_of_nursing_events/images/image_1.png",
+          "caption": "Live ICU airway and telemetry response simulation inside Simulation Wing B.",
+          "label": "1. ICU Bay"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_2.png",
+          "caption": "Real-time vital-sign debriefing led by critical care faculty.",
+          "label": "2. Telemetry Console"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_3.png",
+          "caption": "Team handoff drills preparing cohorts for tertiary trauma rotations.",
+          "label": "3. Team Handoff"
+        }
+      ],
+      "overview": [
+        "This full-day clinical intensive immerses senior nursing cohorts in high-acuity emergency triage, arrhythmia recognition, and rapid-response airway management.",
+        "Led by Prof. Tariq Al-Mansoor and ICU preceptors from our affiliated teaching hospitals, every drill concludes with structured video-assisted debriefing."
+      ],
+      "schedule": [
+        {
+          "time": "09:00 AM",
+          "title": "Rapid Assessment & Telemetry Briefing",
+          "detail": "Review of acute respiratory and cardiac deterioration triggers."
+        },
+        {
+          "time": "11:00 AM",
+          "title": "Multi-Bed Code Blue Simulations",
+          "detail": "Rotating 4-student clinical teams respond to live mannequin telemetry shifts."
+        },
+        {
+          "time": "02:30 PM",
+          "title": "Structured Faculty Debrief & Certification",
+          "detail": "Individual competency feedback and acute-care readiness sign-off."
+        }
+      ],
+      "highlights": [
+        "16 live hospital-grade ICU telemetry monitors",
+        "Direct coaching from Prof. Tariq Al-Mansoor",
+        "Counts toward 8 acute-care simulation credit hours"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "events",
+    "slug": "community-health-camp",
+    "title": "Community Wellness & Health Screening Camp",
+    "content": {
+      "id": "3",
+      "slug": "community-health-camp",
+      "number": "03",
+      "date": "February 06, 2027",
+      "shortDate": "Feb 06 · Outreach",
+      "time": "8:30 AM – 3:00 PM",
+      "category": "Outreach",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "title": "Community Wellness & Health Screening Camp",
+      "shortTitle": "Community Wellness & Health Camp",
+      "summary": "120 senior nursing and LHV volunteers partner with regional physicians to provide free maternal health, blood-pressure, and glucose screenings.",
+      "venue": "Civic Pavilion",
+      "audience": "Open to Local Community & Volunteers",
+      "host": "Dr. Hannah Sterling, DNP, CNM",
+      "image": "/stitch/british_college_of_nursing_events/images/image_3.png",
+      "gallery": [
+        {
+          "image": "/stitch/british_college_of_nursing_events/images/image_3.png",
+          "caption": "Nursing and LHV volunteers conducting community preventive wellness checks.",
+          "label": "1. Screening Pavilion"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_1.png",
+          "caption": "Volunteer cohort departure from the Medical District campus.",
+          "label": "2. Student Volunteers"
+        }
+      ],
+      "overview": [
+        "Bringing preventive care directly to underserved neighborhoods, our annual Community Wellness Camp pairs 120 senior GBSN, CMW, and LHV students with community physicians.",
+        "Families receive complimentary maternal consultations, blood-pressure and diabetes screenings, pediatric nutrition counseling, and hospital referral pathways."
+      ],
+      "schedule": [
+        {
+          "time": "08:30 AM",
+          "title": "Clinical Station Setup & Volunteer Briefing",
+          "detail": "Triage, maternal wellness, and vitals booths open at Civic Pavilion."
+        },
+        {
+          "time": "10:00 AM",
+          "title": "Public Health Screenings & Maternal Consults",
+          "detail": "Supervised student consultations with on-site clinical faculty."
+        },
+        {
+          "time": "02:00 PM",
+          "title": "Community Health Education Forum",
+          "detail": "Preventive hygiene, nutrition, and early-warning maternal care talks."
+        }
+      ],
+      "highlights": [
+        "Free blood pressure, glucose & antenatal checks",
+        "120+ supervised BCN student volunteers",
+        "Partnership with 4 regional community clinics"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "events",
+    "slug": "simulation-open-house",
+    "title": "Nightingale Simulation Annex Open House",
+    "content": {
+      "id": "4",
+      "slug": "simulation-open-house",
+      "number": "04",
+      "date": "February 18, 2027",
+      "shortDate": "Feb 18 · Open House",
+      "time": "1:00 PM – 5:00 PM",
+      "category": "Open House",
+      "status": "upcoming",
+      "statusLabel": "Upcoming",
+      "title": "Nightingale Simulation Annex Open House",
+      "shortTitle": "Simulation Annex Open House",
+      "summary": "Guided tours of our new three-story maternal and neonatal delivery suites, plus live Q&A with admissions advisors and faculty mentors.",
+      "venue": "Nightingale Simulation Annex",
+      "audience": "Prospective 2027 Applicants & Families",
+      "host": "Office of Admissions",
+      "image": "/stitch/british_college_of_nursing/images/image_2.png",
+      "gallery": [
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_2.png",
+          "caption": "Inside the sunlit maternal and neonatal simulation wing.",
+          "label": "1. Delivery Suites"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_1.png",
+          "caption": "Campus courtyard and main Health Sciences entrance.",
+          "label": "2. Main Campus"
+        }
+      ],
+      "overview": [
+        "Experience the newest clinical training facility in the region firsthand. Prospective students and families can walk through twelve high-fidelity delivery suites, pediatric triage bays, and glass-walled faculty control rooms.",
+        "Admissions advisors will be available on-site to review transcripts, discuss merit scholarships, and assist with Spring/Fall 2027 applications."
+      ],
+      "schedule": [
+        {
+          "time": "01:00 PM",
+          "title": "Welcome & Campus Overview",
+          "detail": "Meet current GBSN and CMW student ambassadors in the Atrium."
+        },
+        {
+          "time": "02:00 PM",
+          "title": "Live Simulation Demonstrations",
+          "detail": "Watch faculty demonstrate wireless neonatal & acute-care mannequins."
+        },
+        {
+          "time": "03:30 PM",
+          "title": "Admissions & Scholarship Q&A",
+          "detail": "One-on-one consultations on tuition, aid, and clinical pathways."
+        }
+      ],
+      "highlights": [
+        "Tour all 12 new maternal & neonatal suites",
+        "On-site admissions & scholarship counseling",
+        "Meet faculty mentors and student ambassadors"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 4
+  },
+  {
+    "section": "events",
+    "slug": "convocation-gala-2026",
+    "title": "Annual Convocation & Nursing Gala 2026",
+    "content": {
+      "id": "5",
+      "slug": "convocation-gala-2026",
+      "number": "05",
+      "date": "December 14, 2026",
+      "shortDate": "Dec 14 · Convocation",
+      "time": "4:00 PM – 8:30 PM",
+      "category": "Convocation",
+      "status": "past",
+      "statusLabel": "Past · Completed",
+      "title": "Annual Convocation & Nursing Gala 2026",
+      "shortTitle": "Annual Convocation & Gala",
+      "summary": "310 graduating nurses, midwives, and faculty fellows crossed the Heritage Courtyard stage and celebrated clinical honors.",
+      "venue": "Heritage Courtyard",
+      "audience": "Graduating Class of 2026, Alumni & Families",
+      "host": "Board of Trustees",
+      "image": "/stitch/british_college_of_nursing_events/images/image_5.png",
+      "gallery": [
+        {
+          "image": "/stitch/british_college_of_nursing_events/images/image_5.png",
+          "caption": "Class of 2026 graduates celebrating clinical distinction in Heritage Courtyard.",
+          "label": "1. Convocation Stage"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_10.png",
+          "caption": "Presentation of gold medals for clinical bedside excellence.",
+          "label": "2. Honors & Medals"
+        }
+      ],
+      "overview": [
+        "British College of Nursing proudly conferred degrees, diplomas, and fellowships upon 310 graduating healthcare professionals during the 2026 Annual Convocation.",
+        "Chief Nursing Officers from fourteen partner hospitals joined families in recognizing graduates who achieved a 98.4% board licensure pass rate."
+      ],
+      "schedule": [
+        {
+          "time": "04:00 PM",
+          "title": "Academic Procession & Conferral of Degrees",
+          "detail": "Presentation of GBSN, Post-RN, CMW, and Faculty Fellowship honors."
+        },
+        {
+          "time": "06:00 PM",
+          "title": "Nightingale Clinical Excellence Awards",
+          "detail": "Gold medals awarded for highest clinical preceptorship distinction."
+        },
+        {
+          "time": "07:00 PM",
+          "title": "Alumni & Family Courtyard Gala",
+          "detail": "Evening reception welcoming graduates into the BCN Alumni Network."
+        }
+      ],
+      "highlights": [
+        "310 newly graduated nurses & midwives",
+        "94% hospital placement within 30 days",
+        "18 Clinical Distinction gold medals conferred"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 5
+  },
+  {
+    "section": "events",
+    "slug": "research-symposium-2026",
+    "title": "Clinical Nursing Research Symposium",
+    "content": {
+      "id": "6",
+      "slug": "research-symposium-2026",
+      "number": "06",
+      "date": "November 19, 2026",
+      "shortDate": "Nov 19 · Symposium",
+      "time": "9:30 AM – 4:00 PM",
+      "category": "Symposium",
+      "status": "past",
+      "statusLabel": "Past · Completed",
+      "title": "Clinical Nursing Research Symposium",
+      "shortTitle": "Clinical Research Symposium",
+      "summary": "24 Post-RN and GBSN scholars presented evidence-based bedside care studies evaluated by regional chief nursing officers.",
+      "venue": "Innovation Hall",
+      "audience": "Faculty, Researchers & Clinical Partners",
+      "host": "Office of Clinical Research",
+      "image": "/stitch/british_college_of_nursing_events/images/image_6.png",
+      "gallery": [
+        {
+          "image": "/stitch/british_college_of_nursing_events/images/image_6.png",
+          "caption": "Student scholars presenting neonatal and acute-care research posters.",
+          "label": "1. Research Hall"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_3.png",
+          "caption": "Bedside protocol validation findings shared with hospital leaders.",
+          "label": "2. Panel Review"
+        }
+      ],
+      "overview": [
+        "Twenty-four undergraduate and Post-RN scholars showcased original clinical research spanning neonatal sepsis triage, ICU delirium prevention, and rural maternal continuity of care.",
+        "Three winning protocols were selected for pilot implementation across affiliated regional teaching hospitals in 2027."
+      ],
+      "schedule": [
+        {
+          "time": "09:30 AM",
+          "title": "Keynote: Evidence-Based Bedside Innovation",
+          "detail": "Opening lecture by regional Chief Nursing Officers."
+        },
+        {
+          "time": "11:00 AM",
+          "title": "Scholar Poster & Oral Presentations",
+          "detail": "24 peer-reviewed nursing studies across four clinical tracks."
+        },
+        {
+          "time": "03:00 PM",
+          "title": "Research Grant Awards",
+          "detail": "Announcement of funded 2027 hospital pilot studies."
+        }
+      ],
+      "highlights": [
+        "24 peer-reviewed student & faculty studies",
+        "Evaluated by regional Chief Nursing Officers",
+        "3 protocols adopted for 2027 hospital pilots"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 6
+  },
+  {
+    "section": "events",
+    "slug": "settings",
+    "title": "Events page introduction",
+    "content": {
+      "eyebrow": "Academic & Clinical Calendar · 2026–2027",
+      "heading": "Campus Events & Symposia",
+      "description": "Explore past milestone recaps, live present-day workshops, and upcoming clinical ceremonies across British College of Nursing.",
+      "homeEyebrow": "Academic & Clinical Playbill · 2026–2027",
+      "homeHeading": "Upcoming Campus",
+      "homeHighlightedHeading": "Events",
+      "homeActionLabel": "Full Calendar",
+      "homeInteractionHint": "Hover or tap a card to pull an event from the pocket",
+      "moreButtonLabel": "View More British College of Nursing Events",
+      "emptyMessage": "No campus events are currently published."
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "news",
+    "slug": "simulation-wing-2027",
+    "title": "New Maternal & Neonatal Simulation Wing Opens Ahead of 2027 Intake",
+    "content": {
+      "id": "1",
+      "slug": "simulation-wing-2027",
+      "category": "Infrastructure",
+      "date": "December 15, 2026",
+      "author": "Dr. Claire Vance",
+      "authorRole": "Dean of Clinical Studies",
+      "authorImage": "/stitch/british_college_of_nursing/images/image_11.png",
+      "readTime": "4 min read",
+      "title": "New Maternal & Neonatal Simulation Wing Opens Ahead of 2027 Intake",
+      "excerpt": "British College of Nursing has officially commissioned its three-story Nightingale Simulation Annex, adding twelve high-fidelity delivery suites, pediatric triage bays, and telemetry debriefing rooms for GBSN and CMW cohorts.",
+      "leadStory": true,
+      "archiveGroup": "latest",
+      "image": "/stitch/british_college_of_nursing/images/image_2.png",
+      "photoCount": 4,
+      "gallery": [
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_2.png",
+          "caption": "Main clinical simulation bay inside the newly commissioned three-story Nightingale Annex.",
+          "label": "1. Simulation Suites"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_3.png",
+          "caption": "Dedicated maternal and neonatal care bays designed for realistic clinical handoffs.",
+          "label": "2. Maternal Care Bay"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing_events/images/image_1.png",
+          "caption": "Glass-walled telemetry debriefing rooms for real-time faculty coaching.",
+          "label": "3. Telemetry Debrief"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_1.png",
+          "caption": "Incoming GBSN and CMW cohorts outside the sunlit Health Sciences entrance.",
+          "label": "4. GBSN & CMW Cohort"
+        }
+      ],
+      "body": [
+        "British College of Nursing has officially commissioned its three-story Nightingale Simulation Annex, marking the largest clinical infrastructure expansion in the college's history. Designed in collaboration with senior obstetricians, neonatal intensive care specialists, and nursing preceptors, the wing adds twelve high-fidelity delivery suites, six pediatric triage bays, and dedicated telemetry debriefing rooms.",
+        "Built with natural daylighting, acoustic isolation, and hospital-grade central oxygen and suction lines, the facility mirrors the exact layout of our affiliated regional teaching hospitals. Every incoming GBSN, CMW, and Post-RN student will now complete more than 400 supervised simulation hours before stepping onto live inpatient wards.",
+        "Each simulation suite is equipped with wireless vital-sign mannequins capable of replicating postpartum hemorrhage, neonatal resuscitation, and acute respiratory distress in real time. Faculty instructors observe from adjacent glass-walled control rooms, pausing scenarios for structured bedside debriefings.",
+        "Tours of the Nightingale Simulation Annex are open to prospective Spring 2027 applicants every Tuesday and Thursday afternoon through the Admissions Desk."
+      ],
+      "pullQuote": "When students practice complex neonatal and maternal emergencies in a calm, realistic setting, they enter hospital wards with steady hands and unshakeable clinical judgment.",
+      "highlights": [
+        "12 high-fidelity maternal & neonatal delivery suites",
+        "400+ supervised simulation hours per student",
+        "Operational for Spring 2027 GBSN & CMW intake"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "news",
+    "slug": "rural-hospital-network",
+    "title": "College Expands Rural Teaching Hospital Network to 18 Partner Clinics",
+    "content": {
+      "id": "2",
+      "slug": "rural-hospital-network",
+      "category": "Clinical Network",
+      "date": "December 08, 2026",
+      "author": "Office of Clinical Placements",
+      "authorRole": "Hospital Partnerships Division",
+      "authorImage": "/stitch/british_college_of_nursing/images/image_13.png",
+      "readTime": "3 min read",
+      "title": "College Expands Rural Teaching Hospital Network to 18 Partner Clinics",
+      "excerpt": "Four regional community health centers have joined the college's clinical rotation roster, creating dedicated maternity, primary-care, and preventive outreach placements for LHV, CMW, and Nursing Diploma students.",
+      "archiveGroup": "latest",
+      "image": "/stitch/british_college_of_nursing/images/image_3.png",
+      "photoCount": 3,
+      "gallery": [
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_3.png",
+          "caption": "Bedside clinical rounds with hospital preceptors across partner clinics.",
+          "label": "1. Partner Rounds"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing_events/images/image_3.png",
+          "caption": "Community maternal and preventive outreach rotations.",
+          "label": "2. Community Outreach"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_1.png",
+          "caption": "Students preparing for regional teaching placements.",
+          "label": "3. Clinical Cohorts"
+        }
+      ],
+      "body": [
+        "British College of Nursing has signed formal clinical training memoranda with four additional regional community health centers, expanding its affiliated clinical network to 18 hospitals and teaching clinics.",
+        "The expansion creates dedicated semester placements in rural maternity care, immunization outreach, and family primary care for Community Midwifery (CMW), Lady Health Visitor (LHV), and General Nursing Diploma cohorts.",
+        "Students placed at rural partner clinics receive full transport support, on-site preceptor supervision, and structured clinical logbooks aligned with national regulatory competencies."
+      ],
+      "pullQuote": "True nursing excellence belongs in every community — not only in metropolitan tertiary centers, but in the regional clinics where families need skilled care most.",
+      "highlights": [
+        "18 total affiliated teaching hospitals & clinics",
+        "Dedicated maternal & preventive care placements",
+        "Full preceptor supervision & student transport"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "news",
+    "slug": "merit-scholarship-endowment",
+    "title": "£2.4M Merit Scholarship Fund Established for Post-RN & Faculty Fellows",
+    "content": {
+      "id": "3",
+      "slug": "merit-scholarship-endowment",
+      "category": "Endowment",
+      "date": "November 29, 2026",
+      "author": "Board of Trustees Dispatch",
+      "authorRole": "Institutional Advancement",
+      "authorImage": "/stitch/british_college_of_nursing/images/image_11.png",
+      "readTime": "3 min read",
+      "title": "£2.4M Merit Scholarship Fund Established for Post-RN & Faculty Fellows",
+      "excerpt": "Supported by alumni healthcare leaders, the new endowment will underwrite 60% of semester tuition for licensed nurses pursuing Post-RN degree completion or joining the one-year Nursing Faculty Fellowship.",
+      "archiveGroup": "latest",
+      "image": "/stitch/british_college_of_nursing_events/images/image_5.png",
+      "photoCount": 3,
+      "gallery": [
+        {
+          "image": "/stitch/british_college_of_nursing_events/images/image_5.png",
+          "caption": "Alumni leaders and graduating fellows celebrating the new scholarship endowment.",
+          "label": "1. Scholarship Launch"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_10.png",
+          "caption": "Merit awardees recognized during the annual academic ceremony.",
+          "label": "2. Academic Honors"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_1.png",
+          "caption": "BCN Health Sciences Center campus.",
+          "label": "3. BCN Campus"
+        }
+      ],
+      "body": [
+        "A coalition of alumni chief nursing officers and healthcare philanthropists has established a £2.4 million Merit Scholarship Endowment at British College of Nursing.",
+        "Beginning with the Spring 2027 intake, the fund will underwrite up to 60% of semester tuition for practicing diploma nurses enrolling in the Post-RN BSN track and experienced clinicians entering the one-year Nursing Faculty Fellowship.",
+        "By removing financial barriers for bedside nurses transitioning into leadership and teaching, the endowment directly strengthens the next decade of clinical instruction."
+      ],
+      "pullQuote": "Investing in nurse educators multiplies compassionate care across thousands of future patients.",
+      "highlights": [
+        "£2.4M permanent merit scholarship endowment",
+        "Covers up to 60% of Post-RN & Fellowship tuition",
+        "Automatic consideration for priority 2027 applicants"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "news",
+    "slug": "neonatal-sepsis-grant",
+    "title": "GBSN Scholars Awarded National Grant for Neonatal Sepsis Screening Protocol",
+    "content": {
+      "id": "4",
+      "slug": "neonatal-sepsis-grant",
+      "category": "Research",
+      "date": "September 14, 2026",
+      "author": "Dr. Hannah Sterling",
+      "authorRole": "Director of Midwifery",
+      "authorImage": "/stitch/british_college_of_nursing/images/image_13.png",
+      "readTime": "4 min read",
+      "title": "GBSN Scholars Awarded National Grant for Neonatal Sepsis Screening Protocol",
+      "excerpt": "A student-faculty research team published bedside triage guidelines now adopted across six regional maternity wards.",
+      "archiveGroup": "previous",
+      "image": "/stitch/british_college_of_nursing_events/images/image_6.png",
+      "photoCount": 3,
+      "gallery": [
+        {
+          "image": "/stitch/british_college_of_nursing_events/images/image_6.png",
+          "caption": "GBSN scholars presenting the neonatal triage protocol at Innovation Hall.",
+          "label": "1. Research Presentation"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_2.png",
+          "caption": "Simulation validation of early-warning neonatal checklists.",
+          "label": "2. Lab Validation"
+        }
+      ],
+      "body": [
+        "A collaborative team of fourth-year GBSN scholars and midwifery faculty has been awarded a national clinical research grant for their rapid bedside neonatal sepsis screening checklist.",
+        "Validated across more than 1,200 simulated and supervised maternity assessments, the protocol reduces early-warning recognition time by 38% and has already been adopted by six partner maternity wards."
+      ],
+      "pullQuote": "Undergraduate nurses who learn to question, measure, and refine bedside checklists save lives from their very first shift.",
+      "highlights": [
+        "38% faster early-warning neonatal recognition",
+        "Adopted across 6 regional maternity wards",
+        "Co-authored by 5 final-year GBSN scholars"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 4
+  },
+  {
+    "section": "news",
+    "slug": "icu-telemetry-upgrade",
+    "title": "Critical Care Telemetry Lab Upgraded with 16 Real-Time ICU Patient Monitors",
+    "content": {
+      "id": "5",
+      "slug": "icu-telemetry-upgrade",
+      "category": "Infrastructure",
+      "date": "June 22, 2026",
+      "author": "Prof. Tariq Al-Mansoor",
+      "authorRole": "Chair of Critical Care",
+      "authorImage": "/stitch/british_college_of_nursing/images/image_12.png",
+      "readTime": "3 min read",
+      "title": "Critical Care Telemetry Lab Upgraded with 16 Real-Time ICU Patient Monitors",
+      "excerpt": "Students in Post-RN and GBSN acute-care tracks now practice emergency arrhythmia response on live hospital-grade consoles.",
+      "archiveGroup": "previous",
+      "image": "/stitch/british_college_of_nursing_events/images/image_1.png",
+      "photoCount": 3,
+      "gallery": [
+        {
+          "image": "/stitch/british_college_of_nursing_events/images/image_1.png",
+          "caption": "Students training on newly installed hospital-grade ICU telemetry consoles.",
+          "label": "1. ICU Telemetry Bay"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_2.png",
+          "caption": "Faculty debriefing arrhythmia response drills.",
+          "label": "2. Faculty Coaching"
+        }
+      ],
+      "body": [
+        "Simulation Wing B has completed a major technology upgrade, installing sixteen hospital-grade multi-parameter ICU patient monitors synchronized with central nursing station displays.",
+        "Students in acute-care and Post-RN rotations now manage simultaneous patient alarms, waveform interpretation, and rapid escalation protocols identical to tertiary intensive care units."
+      ],
+      "pullQuote": "Familiarity with real ICU telemetry eliminates hesitation when seconds matter most at the bedside.",
+      "highlights": [
+        "16 synchronized hospital-grade ICU consoles",
+        "Central station alarm & waveform simulation",
+        "Integrated into GBSN Year 3–4 & Post-RN labs"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 5
+  },
+  {
+    "section": "news",
+    "slug": "licensure-pass-record",
+    "title": "Class of 2025 Achieves Record 98.4% First-Attempt Licensure Pass Rate",
+    "content": {
+      "id": "6",
+      "slug": "licensure-pass-record",
+      "category": "Campus Life",
+      "date": "February 11, 2026",
+      "author": "Office of the Registrar",
+      "authorRole": "Academic Outcomes",
+      "authorImage": "/stitch/british_college_of_nursing/images/image_11.png",
+      "readTime": "3 min read",
+      "title": "Class of 2025 Achieves Record 98.4% First-Attempt Licensure Pass Rate",
+      "excerpt": "Every graduating GBSN and CMW cohort surpassed national clinical benchmarks, with 94% placed in partner hospitals within 30 days.",
+      "archiveGroup": "previous",
+      "image": "/stitch/british_college_of_nursing/images/image_1.png",
+      "photoCount": 3,
+      "gallery": [
+        {
+          "image": "/stitch/british_college_of_nursing/images/image_1.png",
+          "caption": "Class of 2025 graduates walking outside the Health Sciences Center.",
+          "label": "1. Graduating Cohort"
+        },
+        {
+          "image": "/stitch/british_college_of_nursing_events/images/image_5.png",
+          "caption": "Celebrating record licensure outcomes at Convocation.",
+          "label": "2. Honors Ceremony"
+        }
+      ],
+      "body": [
+        "British College of Nursing has recorded an institutional milestone: 98.4% of Class of 2025 GBSN and CMW graduates passed their national nursing and midwifery licensure examinations on the first attempt.",
+        "Within 30 days of licensure, 94% of graduates accepted full-time clinical appointments across our affiliated tertiary hospitals, maternal health clinics, and international healthcare networks."
+      ],
+      "pullQuote": "Consistent clinical mentorship and early simulation mastery are the quiet engines behind every board exam success.",
+      "highlights": [
+        "98.4% first-attempt licensure pass rate",
+        "94% hospital placement within 30 days",
+        "Top decile across national clinical benchmarks"
+      ]
+    },
+    "is_published": true,
+    "sort_order": 6
+  },
+  {
+    "section": "news",
+    "slug": "settings",
+    "title": "News page introduction",
+    "content": {
+      "heading": "The BCN Chronicle",
+      "description": "Latest and archived dispatches covering campus infrastructure, hospital partnerships, merit scholarships, and clinical nursing milestones.",
+      "homeVolume": "Vol. XIV · Issue 08",
+      "homePublisher": "Campus Development Gazette",
+      "homeDate": "December 15, 2026",
+      "homeHeading": "The BCN",
+      "homeHighlightedHeading": "Chronicle",
+      "homeDescription": "Official dispatches on campus infrastructure, clinical partnerships, and nursing scholarships.",
+      "homeButtonLabel": "View All Dispatches",
+      "leadStoryLabel": "Lead Story",
+      "leadReadAction": "Read Full Story",
+      "secondaryReadAction": "Read Dispatch"
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "faculty",
+    "slug": "eleanor-vance",
+    "title": "Dr. Eleanor Vance",
+    "content": {
+      "id": "eleanor-vance",
+      "name": "Dr. Eleanor Vance",
+      "credentials": "PhD, RN",
+      "role": "Dean of Clinical Studies & Professor of Maternal Health",
+      "experience": "18+ Yrs Clinical Leadership",
+      "quote": "At British College of Nursing, we train nurses who never have to choose between clinical speed and human presence — every bedside decision is anchored in science and empathy.",
+      "focus": "Oversees GBSN curriculum accreditation, hospital preceptorships, and maternal-fetal clinical research.",
+      "image": "/stitch/british_college_of_nursing/images/image_11.png",
+      "specialties": [
+        "Maternal-Fetal Health",
+        "Curriculum Accreditation",
+        "Clinical Ethics"
+      ],
+      "accent": "#E7D7D1"
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "faculty",
+    "slug": "tariq-al-mansoor",
+    "title": "Prof. Tariq Al-Mansoor",
+    "content": {
+      "id": "tariq-al-mansoor",
+      "name": "Prof. Tariq Al-Mansoor",
+      "credentials": "MSN, CCRN",
+      "role": "Chair of Critical Care & Acute Simulation",
+      "experience": "15+ Yrs ICU & Trauma Practice",
+      "quote": "Calm under pressure is not a personality trait — it is built through hundreds of structured, debriefed simulation hours where every second counts.",
+      "focus": "Leads the Critical Care Telemetry Lab, ICU triage protocols, and Post-RN acute-care clinical residencies.",
+      "image": "/stitch/british_college_of_nursing/images/image_12.png",
+      "specialties": [
+        "Critical Care Triage",
+        "Telemetry Simulation",
+        "Acute Trauma"
+      ],
+      "accent": "#D8E4E4"
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "faculty",
+    "slug": "hannah-sterling",
+    "title": "Dr. Hannah Sterling",
+    "content": {
+      "id": "hannah-sterling",
+      "name": "Dr. Hannah Sterling",
+      "credentials": "DNP, CNM",
+      "role": "Director of Community Midwifery & Neonatal Care",
+      "experience": "14+ Yrs Maternal Outreach",
+      "quote": "A skilled midwife transforms an entire community. Our students learn to bring hospital-grade neonatal vigilance into every family clinic.",
+      "focus": "Directs the CMW and LHV pathways, rural teaching clinic partnerships, and neonatal sepsis screening research.",
+      "image": "/stitch/british_college_of_nursing/images/image_13.png",
+      "specialties": [
+        "Community Midwifery",
+        "Neonatal Resuscitation",
+        "Rural Outreach"
+      ],
+      "accent": "#E8E2D6"
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "faculty",
+    "slug": "faculty-placeholder",
+    "title": "Faculty Member 04",
+    "content": {
+      "id": "faculty-placeholder",
+      "name": "Faculty Member 04",
+      "role": "Temporary profile · Replace before launch",
+      "image": "/stitch/british_college_of_nursing/images/image_12.png",
+      "accent": "#DED7E8"
+    },
+    "is_published": true,
+    "sort_order": 4
+  },
+  {
+    "section": "faculty",
+    "slug": "settings",
+    "title": "Faculty section heading",
+    "content": {
+      "heading": "British College of Nursing Faculty"
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "location",
+    "slug": "metro",
+    "title": "Nightingale Metro",
+    "content": {
+      "id": "metro",
+      "name": "Nightingale Metro",
+      "distance": "5 min walk · Gate A",
+      "detail": "Direct rapid transit access via Medical District Line, Exit 2."
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "location",
+    "slug": "hospital",
+    "title": "City Teaching Hospital",
+    "content": {
+      "id": "hospital",
+      "name": "City Teaching Hospital",
+      "distance": "3 min walk · Skybridge",
+      "detail": "Climate-controlled clinical skybridge linking Simulation Wing B directly to inpatient wards."
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "location",
+    "slug": "parking",
+    "title": "Clinical Visitor Parking",
+    "content": {
+      "id": "parking",
+      "name": "Clinical Visitor Parking",
+      "distance": "240 bays · Gate B",
+      "detail": "Complimentary 3-hour parking for prospective applicants, families, and visiting preceptors."
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "location",
+    "slug": "settings",
+    "title": "Campus location details",
+    "content": {
+      "eyebrow": "Campus & Directions",
+      "heading": "Find Us in the",
+      "highlightedHeading": "Medical District",
+      "description": "Located in the heart of the Medical District, steps away from our affiliated teaching hospitals and Nightingale Metro Station.",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d226.15226795453003!2d66.9683985!3d24.917203!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb315eddc92fa4f%3A0xd3fc425a6db1a41f!2sBritish%20college%20of%20nursing%20official!5e0!3m2!1sen!2s!4v1797937839070!5m2!1sen!2s",
+      "mapTitle": "Map showing British College of Nursing",
+      "tourButtonLabel": "Book Campus Tour"
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "navigation",
+    "slug": "courses",
+    "title": "Courses",
+    "content": {
+      "key": "courses",
+      "label": "Courses",
+      "groups": [
+        {
+          "title": "Degree",
+          "href": "/#courses",
+          "items": [
+            {
+              "label": "GBSN 4 Years",
+              "href": "/admissions/eligibility/generic-bsn"
+            },
+            {
+              "label": "Post RN 2 Years",
+              "href": "/admissions/eligibility/post-rn-bsn"
+            }
+          ]
+        },
+        {
+          "title": "Diploma",
+          "href": "/#courses",
+          "items": [
+            {
+              "label": "Lady Health Visitors (LHV) 2 Years",
+              "href": "/admissions/eligibility/lhv"
+            },
+            {
+              "label": "Community Midwifery (CMW) 2 Years",
+              "href": "/admissions/eligibility/cmw"
+            },
+            {
+              "label": "Certified Nursing Assistant (CNA) 2 Years",
+              "href": "/admissions/eligibility/cna"
+            }
+          ]
+        },
+        {
+          "title": "Short Courses",
+          "href": "/#courses",
+          "items": [],
+          "sections": [
+            {
+              "title": "One Year Technician Certification",
+              "items": [
+                {
+                  "label": "Lab Technician"
+                },
+                {
+                  "label": "Dispenser"
+                },
+                {
+                  "label": "OT Technician"
+                },
+                {
+                  "label": "ICU Technician"
+                },
+                {
+                  "label": "Pediatric Technician"
+                },
+                {
+                  "label": "NICU Technician"
+                },
+                {
+                  "label": "Ultrasound Technician"
+                },
+                {
+                  "label": "Emergency Medical Technician"
+                },
+                {
+                  "label": "Health Technician (18 Months)"
+                }
+              ]
+            },
+            {
+              "title": "2 Years Technician Certification",
+              "items": [
+                {
+                  "label": "Imaging Radiology"
+                },
+                {
+                  "label": "Diploma in ICU & Anesthesia"
+                },
+                {
+                  "label": "Diploma in Dental Hygiene"
+                },
+                {
+                  "label": "Diploma in Lab"
+                }
+              ]
+            },
+            {
+              "title": "Ultrasound Courses",
+              "items": [
+                {
+                  "label": "Ultrasound Course 6 Months"
+                },
+                {
+                  "label": "Ultrasound Course 1 Years"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "navigation",
+    "slug": "studentaffairs",
+    "title": "Student Affairs",
+    "content": {
+      "key": "studentAffairs",
+      "label": "Student Affairs",
+      "groups": [
+        {
+          "title": "Student Support",
+          "items": [
+            {
+              "label": "Programs & Curricula",
+              "href": "/#courses"
+            },
+            {
+              "label": "Sponsor Student",
+              "href": "/#admissions-counter"
+            },
+            {
+              "label": "Student Counseling",
+              "href": "/#faculty"
+            },
+            {
+              "label": "What Is Student Affairs",
+              "href": "/#about"
+            }
+          ]
+        }
+      ]
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "navigation",
+    "slug": "qec",
+    "title": "QEC",
+    "content": {
+      "key": "qec",
+      "label": "QEC",
+      "groups": [
+        {
+          "title": "Quality Enhancement Cell",
+          "items": [
+            {
+              "label": "Committees",
+              "href": "/#accreditation"
+            },
+            {
+              "label": "QEC Mission Statement",
+              "href": "/#accreditation"
+            },
+            {
+              "label": "QEC Objectives",
+              "href": "/#accreditation"
+            },
+            {
+              "label": "QEC Quality Policy",
+              "href": "/#accreditation"
+            }
+          ]
+        }
+      ]
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "navigation",
+    "slug": "more",
+    "title": "More",
+    "content": {
+      "key": "more",
+      "label": "More",
+      "groups": [
+        {
+          "title": "College",
+          "items": [
+            {
+              "label": "About Our Mission",
+              "href": "/#about"
+            },
+            {
+              "label": "Accreditations",
+              "href": "/#accreditation"
+            },
+            {
+              "label": "Faculty Mentors",
+              "href": "/#faculty"
+            },
+            {
+              "label": "Campus & Directions",
+              "href": "/#location"
+            }
+          ]
+        },
+        {
+          "title": "News & Events",
+          "items": [
+            {
+              "label": "College News",
+              "href": "/news"
+            },
+            {
+              "label": "Campus Events",
+              "href": "/events"
+            }
+          ]
+        },
+        {
+          "title": "Admissions",
+          "items": [
+            {
+              "label": "View Admissions",
+              "href": "/#admissions-counter"
+            },
+            {
+              "label": "Admission Eligibility",
+              "href": "/admissions/eligibility"
+            }
+          ]
+        }
+      ]
+    },
+    "is_published": true,
+    "sort_order": 4
+  },
+  {
+    "section": "navigation",
+    "slug": "settings",
+    "title": "Navbar direct links",
+    "content": {
+      "directLinks": [
+        {
+          "label": "Gallery",
+          "href": "/#events"
+        },
+        {
+          "label": "Articles Published",
+          "href": "/news"
+        },
+        {
+          "label": "E-Library",
+          "href": "/#courses"
+        }
+      ]
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "footer",
+    "slug": "settings",
+    "title": "Footer copy & links",
+    "content": {
+      "admissionsLabel": "Admissions Desk · 2027 Academic Year",
+      "headline": "Ready to step into clinical excellence?",
+      "primaryAction": "Start Application",
+      "secondaryAction": "Visit Open House",
+      "description": "Accredited nursing, midwifery, and clinical faculty education dedicated to compassionate bedside care and medical excellence.",
+      "approvalBadge": "PNMC Approved & DUHS Affiliated",
+      "academicHeading": "Academic Tracks",
+      "academicLinks": [
+        {
+          "label": "GBSN (4-Year Degree) & Post-RN",
+          "href": "/#courses"
+        },
+        {
+          "label": "CNA & Community Midwifery (CMW)",
+          "href": "/#courses"
+        },
+        {
+          "label": "LHV & Nursing Programs",
+          "href": "/#courses"
+        }
+      ],
+      "collegeHeading": "College",
+      "collegeLinks": [
+        {
+          "label": "Our Mission",
+          "href": "/#about"
+        },
+        {
+          "label": "Accreditations",
+          "href": "/#accreditation"
+        },
+        {
+          "label": "The BCN Chronicle",
+          "href": "/news"
+        },
+        {
+          "label": "Academic Calendar",
+          "href": "/events"
+        }
+      ],
+      "campusHeading": "Admissions & Campus",
+      "bottomLinks": [
+        {
+          "label": "Accreditation",
+          "href": "/#accreditation"
+        },
+        {
+          "label": "News Archive",
+          "href": "/news"
+        },
+        {
+          "label": "Events Calendar",
+          "href": "/events"
+        }
+      ]
+    },
+    "is_published": true,
+    "sort_order": 0
+  },
+  {
+    "section": "eligibility",
+    "slug": "generic-bsn",
+    "title": "Generic Bachelor of Science in Nursing",
+    "content": {
+      "slug": "generic-bsn",
+      "code": "GBSN",
+      "title": "Generic Bachelor of Science in Nursing",
+      "officialDuration": "4-year degree program",
+      "summary": "PNMC’s published entry requirements for the Generic BSN degree offered by the college.",
+      "rules": [
+        {
+          "heading": "Academic qualification",
+          "details": [
+            "FSc (Pre-Medical) or equivalent with at least 50% marks, including Biology."
+          ]
+        },
+        {
+          "heading": "Age limit",
+          "details": [
+            "14–35 years."
+          ]
+        },
+        {
+          "heading": "Merit",
+          "details": [
+            "Open merit."
+          ]
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "PNMC Admission Criteria",
+          "href": "https://pnmc.gov.pk/admission-criteria/"
+        },
+        {
+          "label": "PNMC BSN/BSM eligibility PDF",
+          "href": "https://pnmc.gov.pk/wp-content/uploads/2024/03/Eligibility-Criteria-for-Admission-in-BSN-BSM-Degree-Programs.pdf"
+        }
+      ]
+    },
+    "is_published": true,
+    "sort_order": 1
+  },
+  {
+    "section": "eligibility",
+    "slug": "post-rn-bsn",
+    "title": "Post RN BSN",
+    "content": {
+      "slug": "post-rn-bsn",
+      "code": "POST RN",
+      "title": "Post RN BSN",
+      "officialDuration": "2-year degree program",
+      "summary": "PNMC’s published academic prerequisites for the Post RN BSN degree.",
+      "rules": [
+        {
+          "heading": "Previous education",
+          "details": [
+            "Matric with Science, with Biology, Chemistry, and Physics as compulsory subjects; or Matric Arts under HEC Notification No. 8(61)/A&A/2018/HEC/5998 dated April 6, 2018.",
+            "Diploma in Nursing.",
+            "Diploma in Midwifery. For male applicants, any Post Basic Specialty diploma may be submitted in lieu of Midwifery."
+          ]
+        }
+      ],
+      "notes": [
+        "The PNMC admission-criteria page does not specify an age limit or a separate registration requirement for this program."
+      ]
+    },
+    "is_published": true,
+    "sort_order": 2
+  },
+  {
+    "section": "eligibility",
+    "slug": "lhv",
+    "title": "Lady Health Visitors",
+    "content": {
+      "slug": "lhv",
+      "code": "LHV",
+      "title": "Lady Health Visitors",
+      "officialDuration": "2-year diploma program",
+      "summary": "Applicants must meet either of the academic qualification options published by PNMC.",
+      "rules": [
+        {
+          "heading": "Academic qualification — either option",
+          "details": [
+            "FSc (Pre-Medical) with at least 45% marks, with Physics, Chemistry, and Biology as compulsory subjects; or",
+            "Matric (Science) with at least 45% marks, with Physics, Chemistry, and Biology as compulsory subjects."
+          ]
+        },
+        {
+          "heading": "Age limit",
+          "details": [
+            "14–35 years."
+          ]
+        }
+      ]
+    },
+    "is_published": true,
+    "sort_order": 3
+  },
+  {
+    "section": "eligibility",
+    "slug": "cmw",
+    "title": "Community Midwife",
+    "content": {
+      "slug": "cmw",
+      "code": "CMW",
+      "title": "Community Midwife",
+      "officialDuration": "18-month diploma program",
+      "summary": "PNMC’s Community Midwife diploma entry requirements and age range.",
+      "rules": [
+        {
+          "heading": "Academic qualification",
+          "details": [
+            "Matric (Arts or Science) with at least 40% marks."
+          ]
+        },
+        {
+          "heading": "Age limit",
+          "details": [
+            "14–40 years."
+          ]
+        }
+      ],
+      "notes": [
+        "PNMC lists this diploma as 18 months; the college course catalog currently advertises it as 2 years. Confirm the duration for your intake with the admissions office."
+      ]
+    },
+    "is_published": true,
+    "sort_order": 4
+  },
+  {
+    "section": "eligibility",
+    "slug": "cna",
+    "title": "Certified Nursing Assistant",
+    "content": {
+      "slug": "cna",
+      "code": "CNA",
+      "title": "Certified Nursing Assistant",
+      "officialDuration": "2-year diploma program",
+      "summary": "PNMC’s published academic options and applicant restrictions for the CNA diploma.",
+      "rules": [
+        {
+          "heading": "Academic qualification — one of the following",
+          "details": [
+            "FSc (Pre-Medical) with at least 45% marks, with Physics, Chemistry, and Biology as compulsory subjects;",
+            "Matric (Science) with at least 45% marks, with Physics, Chemistry, and Biology as compulsory subjects; or",
+            "Matric (Arts) with at least 50% marks, or FA with at least 50% marks."
+          ]
+        },
+        {
+          "heading": "Age limit",
+          "details": [
+            "14–35 years."
+          ]
+        },
+        {
+          "heading": "Applicant eligibility",
+          "details": [
+            "This program is for female applicants only."
+          ]
+        }
+      ],
+      "notes": [
+        "PNMC lists CNA as a 2-year diploma and notes that it was formerly titled Licensed Practical Nurse (LPN). The college course card currently shows a 6-month certificate; confirm which course and duration apply to your intake with the admissions office."
+      ]
+    },
+    "is_published": true,
+    "sort_order": 5
+  },
+  {
+    "section": "eligibility",
+    "slug": "settings",
+    "title": "Eligibility overview and source details",
+    "content": {
+      "eyebrow": "Admissions · Official Criteria",
+      "heading": "Find your",
+      "highlightedHeading": "entry path",
+      "description": "These summaries are based on the programs and requirements published by the Pakistan Nursing and Midwifery Council (PNMC). Choose a program to review its criteria, or check the list below for college courses not covered on PNMC’s admission-criteria page.",
+      "sourceChecked": "December 22, 2026",
+      "sourceLabel": "Visit PNMC source",
+      "sourceUrl": "https://pnmc.gov.pk/admission-criteria/",
+      "remainingEyebrow": "Follow-up list",
+      "remainingHeading": "Courses without PNMC-published criteria here",
+      "remainingDescription": "These requested navbar courses are not listed on the PNMC admission-criteria page checked above, so they do not have eligibility pages yet. Share verified admission requirements for them and separate course pages can be created without assuming any criteria.",
+      "preRegistrationHeading": "PNMC pre-registration",
+      "preRegistrationDescription": "PNMC states that online pre-registration through PNMC-MIS is mandatory for all inducted students in the professional educational programs listed on its admission-criteria page.",
+      "officialSourcesHeading": "Official sources",
+      "officialSourcesDescription": "This page summarizes PNMC-published criteria; it is not a substitute for the current regulator notice or any additional college admission steps.",
+      "remainingOfferings": [
+        {
+          "heading": "One Year Technician Certification",
+          "courses": [
+            "Lab Technician",
+            "Dispenser",
+            "OT Technician",
+            "ICU Technician",
+            "Pediatric Technician",
+            "NICU Technician",
+            "Ultrasound Technician",
+            "Emergency Medical Technician",
+            "Health Technician (18 Months)"
+          ]
+        },
+        {
+          "heading": "2 Years Technician Certification",
+          "courses": [
+            "Imaging Radiology",
+            "Diploma in ICU & Anesthesia",
+            "Diploma in Dental Hygiene",
+            "Diploma in Lab"
+          ]
+        },
+        {
+          "heading": "Ultrasound Courses",
+          "courses": [
+            "Ultrasound Course 6 Months",
+            "Ultrasound Course 1 Years"
+          ]
+        }
+      ]
+    },
+    "is_published": true,
+    "sort_order": 0
+  }
+]

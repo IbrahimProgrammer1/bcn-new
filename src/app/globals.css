@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-mono-code), ui-monospace, SFMono-Regular, monospace;
+
+  /* BCN Logo-Derived Premium Palette */
+  --color-alabaster: #FAF9FC;
+  --color-parchment: #F2EFF8;
+  --color-stone-warm: #E4DFEF;
+  --color-obsidian: #151126;
+  --color-obsidian-soft: #1F1936;
+  --color-plum: #5B3391;
+  --color-plum-deep: #3E1F6B;
+  --color-plum-soft: #EDE7F7;
+  --color-plum-glow: #C9AEF5;
+  --color-cerulean: #1D82C6;
+  --color-cerulean-soft: #E5F3FC;
+  --color-cerulean-glow: #6BC3F5;
+  --color-emerald-bcn: #13854E;
+  --color-emerald-soft: #E4F5EC;
+  --color-emerald-glow: #5EE0A0;
+  --color-crimson: #D63B2F;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #FAF9FC;
+    color: #151126;
+    overflow-x: hidden;
+  }
+}
+
+/* Subtle architectural grid overlays */
+.bg-editorial-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.bg-editorial-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(91, 51, 145, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(29, 130, 198, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF9FC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CFC7E0;
+  border-radius: 9999px;
+  border: 2px solid #FAF9FC;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5B3391;
+}
