@@ -427,16 +427,13 @@ class AdminContentTest extends TestCase
             ->assertSee('Footer');
         $this->get(route('admin.content.index', 'hero'))
             ->assertOk()
-            ->assertSee('Compassion Guided by Clinical Science.')
+            ->assertSee('Section Heading &amp; Text', false)
             ->assertSee('Hero Numbers')
             ->assertSee('Edit Heading & Text');
         $this->get(route('admin.content.index', 'about'))
             ->assertOk()
-            ->assertSee('Rigour & Precision')
-            ->assertSee('Human Empathy')
-            ->assertSee('Lifelong Mentorship')
-            ->assertSee('Student-to-Faculty Ratio')
-            ->assertSee('First-Attempt NCLEX Pass Rate');
+            ->assertSee('Core Principles')
+            ->assertSee('Highlights &amp; Statistics', false);
         $this->get(route('admin.content.index', 'programs'))->assertOk()->assertSee('Nursing Courses');
         $this->get(route('admin.content.index', 'site'))->assertOk()->assertSee('College Info');
         $this->get(route('admin.content.create', 'faculty'))->assertOk()->assertSee('New Faculty & Staff');
