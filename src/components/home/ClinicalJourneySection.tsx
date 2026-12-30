@@ -17,7 +17,7 @@ export default function ClinicalJourneySection() {
     highlightedHeading: "Bedside Leadership",
     description:
       "Every student follows a structured four-stage clinical progression that bridges foundational sciences, high-fidelity simulation, and live hospital rotations.",
-    actionLabel: "Download Curriculum",
+    actionLabel: "Ask About Clinical Training",
   });
   const current = stages.length > 0 ? stages[activeStep % stages.length] : null;
 
@@ -125,7 +125,7 @@ export default function ClinicalJourneySection() {
                   </div>
                   <button
                     type="button"
-                    onClick={() => openApplyModal("GBSN")}
+                    onClick={() => openApplyModal("Clinical training")}
                     className="inline-flex items-center gap-1.5 rounded-full bg-[#B4233B] px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-[#8F1D32]"
                   >
                     {settings.actionLabel}

@@ -24,9 +24,9 @@ export default function ProgramsSection() {
     heading: "Offered Nursing",
     highlightedHeading: "Courses",
     description:
-      "Transparent semester tuition, accredited clinical hours, and clear pathways from foundational bedside care to advanced nursing leadership.",
+      "Transparent course fees, accredited clinical hours, and clear pathways from foundational bedside care to advanced nursing leadership.",
     categories: DEFAULT_CATEGORIES,
-    applyButtonPrefix: "Apply for",
+    applyButtonPrefix: "Inquire about",
     eligibilityLinkLabel: "View PNMC eligibility criteria",
   });
   const categories = settings.categories;
@@ -158,7 +158,7 @@ export default function ProgramsSection() {
                 <div className="mt-8 space-y-3 pt-2">
                   <button
                     type="button"
-                    onClick={() => openApplyModal(program.code)}
+                    onClick={() => openApplyModal(`${program.code} — ${program.name}`)}
                     className="flex w-full items-center justify-center gap-2 rounded-full bg-[#B4233B] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#8F1D32]"
                   >
                     {settings.applyButtonPrefix} {program.code}

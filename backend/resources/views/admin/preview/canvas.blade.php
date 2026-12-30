@@ -611,7 +611,7 @@
                 <h2 style="font-size:26px;color:#fff;margin-top:6px">{{ $footer['headline'] ?? 'Ready to step into clinical excellence?' }}</h2>
             </div>
             <div style="display:flex;gap:10px;flex-wrap:wrap">
-                <span class="btn-primary">{{ $footer['primaryAction'] ?? 'Start Application' }}</span>
+                <span class="btn-primary">{{ $footer['primaryAction'] ?? 'WhatsApp Admissions' }}</span>
                 <span class="btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.28)">{{ $footer['secondaryAction'] ?? 'Visit Open House' }}</span>
             </div>
         </div>

@@ -11,13 +11,6 @@ const DEFAULT_FACULTY_CARDS = [
     ...member,
     accent: FACULTY_ACCENTS[index],
   })),
-  {
-    id: "faculty-placeholder",
-    name: "Faculty Member 04",
-    role: "Temporary profile · Replace before launch",
-    image: FACULTY[1].image,
-    accent: FACULTY_ACCENTS[3],
-  },
 ];
 
 export default function FacultySection() {

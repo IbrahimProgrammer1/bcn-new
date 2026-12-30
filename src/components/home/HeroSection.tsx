@@ -28,8 +28,8 @@ export default function HeroSection() {
     highlightedHeading: "Clinical Science.",
     description:
       "British College of Nursing prepares the next generation of registered nurses, midwives, and clinical educators through high-fidelity simulation and unhurried bedside mentorship.",
-    applyLabel: "Apply for 2027 Intake",
-    applyProgram: "GBSN",
+    applyLabel: "Ask About Courses",
+    applyProgram: "",
     exploreLabel: "Explore 5 Programs",
     exploreHref: "#courses",
     proofPoints: ["PNMC Approved", "DUHS Affiliated", "1,600+ Clinical Hours"],

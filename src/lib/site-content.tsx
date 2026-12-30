@@ -27,6 +27,38 @@ export function SiteContentProvider({
   );
 }
 
+function sanitizeCmsObject(
+  raw: Record<string, unknown>,
+  shapeSample?: Record<string, unknown>
+): Record<string, unknown> {
+  const cleaned: Record<string, unknown> = {};
+
+  // Ensure expected array/number structural keys have safe empty defaults (never demo copy)
+  if (shapeSample) {
+    for (const [k, sampleVal] of Object.entries(shapeSample)) {
+      if (Array.isArray(sampleVal)) {
+        cleaned[k] = [];
+      } else if (typeof sampleVal === "number") {
+        cleaned[k] = 0;
+      } else if (typeof sampleVal === "boolean") {
+        cleaned[k] = false;
+      } else if (typeof sampleVal === "string") {
+        cleaned[k] = "";
+      }
+    }
+  }
+
+  for (const [k, val] of Object.entries(raw)) {
+    if (val === null) {
+      cleaned[k] = Array.isArray(shapeSample?.[k]) ? [] : "";
+    } else {
+      cleaned[k] = val;
+    }
+  }
+
+  return cleaned;
+}
+
 export function useCmsItems<T extends object>(
   section: string,
   fallback: T[]
@@ -42,8 +74,12 @@ export function useCmsItems<T extends object>(
   if (!Object.prototype.hasOwnProperty.call(content, section)) return fallback;
   if (records.length === 0) return [];
 
+  const sampleShape = (fallback[0] ?? undefined) as
+    | Record<string, unknown>
+    | undefined;
+
   return records.map((record) => {
-    const data = record.content as Record<string, unknown>;
+    const rawData = (record.content ?? {}) as Record<string, unknown>;
     const existing = fallback.find((item) => {
       const candidate = item as Record<string, unknown>;
       return [candidate.id, candidate.slug, candidate.code, candidate.key].some(
@@ -51,17 +87,23 @@ export function useCmsItems<T extends object>(
       );
     }) as Record<string, unknown> | undefined;
 
+    const data = sanitizeCmsObject(rawData, existing ?? sampleShape);
+
     const nonEmpty = (value: unknown): string | undefined =>
       typeof value === "string" && value.trim() !== "" ? value : undefined;
 
     return {
-      ...existing,
       ...data,
-      id: nonEmpty(data.id) ?? nonEmpty(existing?.id) ?? record.slug,
+      id: nonEmpty(rawData.id) ?? record.slug,
       slug: record.slug,
-      title: nonEmpty(data.title) ?? record.title,
-      ...(typeof existing?.name === "string"
-        ? { name: nonEmpty(data.name) ?? nonEmpty(data.title) ?? record.title ?? existing.name }
+      title: nonEmpty(rawData.title) ?? record.title,
+      ...(typeof (existing ?? sampleShape)?.name === "string"
+        ? {
+            name:
+              nonEmpty(rawData.name) ??
+              nonEmpty(rawData.title) ??
+              record.title,
+          }
         : {}),
     } as T;
   });
@@ -76,7 +118,20 @@ export function useCmsSettings<T extends object>(
     (record) => record.slug === "settings" || record.slug === "main"
   );
 
-  return settings
-    ? ({ ...fallback, ...settings.content } as T)
-    : fallback;
+  if (!settings) return fallback;
+
+  const merged: Record<string, unknown> = {
+    ...(fallback as Record<string, unknown>),
+  };
+  const raw = (settings.content ?? {}) as Record<string, unknown>;
+
+  for (const [key, val] of Object.entries(raw)) {
+    if (val === null) {
+      merged[key] = Array.isArray(merged[key]) ? [] : "";
+    } else {
+      merged[key] = val;
+    }
+  }
+
+  return merged as T;
 }

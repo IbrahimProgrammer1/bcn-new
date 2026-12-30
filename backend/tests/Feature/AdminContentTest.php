@@ -37,6 +37,23 @@ class AdminContentTest extends TestCase
             'section' => 'programs',
             'slug' => 'gbsn',
         ]);
+        $this->assertDatabaseMissing('content_items', [
+            'section' => 'faculty',
+            'slug' => 'faculty-placeholder',
+        ]);
+
+        $programs = ContentItem::query()
+            ->where('section', 'programs')
+            ->where('slug', '!=', 'settings')
+            ->get();
+        $this->assertCount(5, $programs);
+        foreach ($programs as $program) {
+            $this->assertSame('Admission Fee', $program->data['tuitionUnit'] ?? null);
+        }
+
+        $siteInfo = ContentItem::query()->where('section', 'site')->where('slug', 'settings')->firstOrFail();
+        $this->assertSame('britishcon3@gmail.com', $siteInfo->data['email']);
+        $this->assertSame('+92-333-2112575', $siteInfo->data['phone']);
     }
 
     public function test_administrator_can_import_missing_site_defaults_without_overwriting_edits(): void
@@ -301,6 +318,69 @@ class AdminContentTest extends TestCase
         $this->getJson(route('api.content.index'))
             ->assertOk()
             ->assertJsonPath('data.hero', []);
+    }
+
+    public function test_administrator_can_publish_and_unpublish_homepage_popup_images(): void
+    {
+        $admin = User::factory()->create(['is_admin' => true]);
+        $this->actingAs($admin)
+            ->get(route('admin.content.create', 'homepage_popup'))
+            ->assertOk()
+            ->assertSee('New Homepage Popup');
+
+        $this->post(route('admin.content.store', 'homepage_popup'), [
+            'slug' => 'admissions-poster',
+            'title' => 'Admissions Poster',
+            'content_json' => json_encode([
+                'image' => 'media/admissions-poster.webp',
+                'headline' => 'Admissions are open',
+            ], JSON_THROW_ON_ERROR),
+            'is_published' => '1',
+            'sort_order' => '0',
+        ])->assertRedirect(route('admin.content.index', 'homepage_popup'));
+
+        $popup = ContentItem::query()
+            ->where('section', 'homepage_popup')
+            ->where('slug', 'admissions-poster')
+            ->firstOrFail();
+
+        $this->getJson(route('api.content.index'))
+            ->assertOk()
+            ->assertJsonPath('data.homepage_popup.0.content.image', 'media/admissions-poster.webp')
+            ->assertJsonPath('data.homepage_popup.0.content.headline', 'Admissions are open');
+
+        $this->put(route('admin.content.update', ['section' => 'homepage_popup', 'item' => $popup->id]), [
+            'slug' => 'admissions-poster',
+            'title' => 'Admissions Poster',
+            'content_json' => json_encode(['image' => 'media/admissions-poster.webp'], JSON_THROW_ON_ERROR),
+            'is_published' => '0',
+            'sort_order' => '0',
+        ])->assertRedirect(route('admin.content.index', 'homepage_popup'));
+
+        $this->getJson(route('api.content.index'))
+            ->assertOk()
+            ->assertJsonPath('data.homepage_popup', []);
+    }
+
+    public function test_program_editor_offers_admission_semester_and_monthly_fee_types(): void
+    {
+        $admin = User::factory()->create(['is_admin' => true]);
+        $program = ContentItem::query()->create([
+            'section' => 'programs',
+            'slug' => 'gbsn',
+            'title' => 'Bachelor of Science in Nursing',
+            'data' => ['name' => 'Bachelor of Science in Nursing', 'tuitionUnit' => 'Admission Fee'],
+            'is_published' => true,
+            'sort_order' => 0,
+        ]);
+
+        $this->actingAs($admin)
+            ->get(route('admin.content.edit', ['section' => 'programs', 'item' => $program->id]))
+            ->assertOk()
+            ->assertSee('Fee Type')
+            ->assertSee('Admission Fee')
+            ->assertSee('Semester Fee')
+            ->assertSee('Monthly Fee');
     }
 
     public function test_public_api_does_not_return_unpublished_items(): void

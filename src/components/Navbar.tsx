@@ -33,11 +33,27 @@ type DropdownKey =
 
 type MenuLink = { label: string; href?: string };
 type MenuGroup = {
+  key?: string;
   title: string;
   href?: string;
   items: MenuLink[];
   sections?: { title: string; items: MenuLink[] }[];
 };
+
+function normalizeMenuHref(href?: string): string | undefined {
+  if (!href) return undefined;
+  const trimmed = href.trim();
+  if (!trimmed) return undefined;
+  return trimmed.replace(/^https?:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?(?=\/|$)/i, "") || "/";
+}
+
+function isShortCoursesMenuGroup(group: MenuGroup): boolean {
+  return (
+    group.key === "shortCourses" ||
+    /short\s*courses?/i.test(group.title) ||
+    Boolean(group.sections && group.sections.length > 0)
+  );
+}
 type CustomPageNavigationItem = {
   slug: string;
   title: string;
@@ -55,11 +71,13 @@ function MenuItemLink({
   className: string;
   onClick?: () => void;
 }) {
-  if (!item.href) {
+  const normalizedHref = normalizeMenuHref(item.href);
+
+  if (!normalizedHref) {
     return (
       <span
         aria-disabled="true"
-        title="Eligibility page is not available yet"
+        title="Course page is not available yet"
         className={`${className} cursor-not-allowed opacity-50`}
       >
         {item.label}
@@ -68,7 +86,7 @@ function MenuItemLink({
   }
 
   return (
-    <Link href={item.href} onClick={onClick} className={className}>
+    <Link href={normalizedHref} onClick={onClick} className={className}>
       {item.label}
     </Link>
   );
@@ -183,7 +201,7 @@ export default function Navbar() {
         {
           title: "Quality Enhancement Cell",
           items: [
-            { label: "Committees", href: anchor("#accreditation") },
+            { label: "Committees", href: "/pages/committees" },
             { label: "QEC Mission Statement", href: anchor("#accreditation") },
             { label: "QEC Objectives", href: anchor("#accreditation") },
             { label: "QEC Quality Policy", href: anchor("#accreditation") },
@@ -250,11 +268,26 @@ export default function Navbar() {
   ];
   const navigationSettings = useCmsSettings("navigation", {
     directLinks: fallbackDirectLinks,
+    showAllPagesInNavbar: undefined as boolean | undefined,
+    allPagesLabel: "All Pages",
   });
+  const showAllPagesLink =
+    typeof navigationSettings.showAllPagesInNavbar === "boolean"
+      ? navigationSettings.showAllPagesInNavbar
+      : hasDirectoryPages;
+  const configuredDirectLinks = navigationSettings.directLinks.filter(
+    (item) => normalizeMenuHref(item.href) !== "/pages" || showAllPagesLink
+  );
   const directLinks = [
-    ...navigationSettings.directLinks,
-    ...(hasDirectoryPages && !navigationSettings.directLinks.some((item) => item.href === "/pages")
-      ? [{ label: "All Pages", href: "/pages" }]
+    ...configuredDirectLinks,
+    ...(showAllPagesLink &&
+    !configuredDirectLinks.some((item) => normalizeMenuHref(item.href) === "/pages")
+      ? [
+          {
+            label: navigationSettings.allPagesLabel?.trim() || "All Pages",
+            href: "/pages",
+          },
+        ]
       : []),
   ];
 
@@ -592,9 +625,9 @@ export default function Navbar() {
                     transition={{ duration: 0.18 }}
                     className={`absolute top-full mt-2 overflow-hidden rounded-2xl border border-[#14121D]/10 bg-white/95 p-2 shadow-2xl shadow-[#14121D]/10 backdrop-blur-xl ${
                       menu.key === "courses"
-                        ? "left-0 w-[820px]"
+                        ? "left-0 w-[880px] max-w-[calc(100vw-2rem)]"
                         : menu.key === "more"
-                          ? "right-0 w-[620px]"
+                          ? "right-0 w-[620px] max-w-[calc(100vw-2rem)]"
                           : "left-0 w-72"
                     }`}
                   >
@@ -603,78 +636,109 @@ export default function Navbar() {
                         menu.key === "courses"
                           ? "grid-cols-4"
                           : menu.key === "more"
-                          ? "grid-cols-3"
-                          : "grid-cols-1"
+                            ? "grid-cols-3"
+                            : "grid-cols-1"
                       }`}
                     >
-                      {menu.groups.map((group) => (
-                        <div
-                          key={group.title}
-                          className={`rounded-xl bg-[#FAF8F5]/70 p-2 ${
-                            menu.key === "courses" && group.title === "Short Courses"
-                              ? "col-span-2"
-                              : ""
-                          }`}
-                        >
-                          {group.href ? (
-                            <Link
-                              href={group.href}
-                              onClick={() => setActiveDropdown(null)}
-                              className="mb-1 block rounded-lg px-2 py-2 text-sm font-semibold text-[#5B3A9E] transition hover:bg-[#EDE7F8]/70"
-                            >
-                              {group.title}
-                            </Link>
-                          ) : (
-                            <p className="px-2 py-2 text-[10px] font-semibold tracking-[0.14em] text-[#14121D]/45 uppercase">
-                              {group.title}
-                            </p>
-                          )}
-                          <div className="space-y-0.5">
-                            {group.items.map((item) => (
-                              <MenuItemLink
-                                key={item.label}
-                                item={item}
+                      {menu.groups.map((group) => {
+                        const isShortGroup =
+                          menu.key === "courses" && isShortCoursesMenuGroup(group);
+                        const groupHref = normalizeMenuHref(group.href);
+                        const sections = group.sections ?? [];
+                        const splitTwoColumns =
+                          sections.length >= 2 && (sections[0]?.items.length ?? 0) >= 5;
+
+                        return (
+                          <div
+                            key={group.title}
+                            className={`rounded-xl bg-[#FAF8F5]/70 p-2.5 ${
+                              isShortGroup ? "col-span-2" : ""
+                            }`}
+                          >
+                            {groupHref ? (
+                              <Link
+                                href={groupHref}
                                 onClick={() => setActiveDropdown(null)}
-                                className="block rounded-lg px-2 py-2 text-xs leading-snug font-medium text-[#14121D]/80 transition hover:bg-white hover:text-[#5B3A9E]"
-                              />
-                            ))}
+                                className="mb-1 block rounded-lg px-2 py-2 text-sm font-semibold text-[#5B3A9E] transition hover:bg-[#EDE7F8]/70"
+                              >
+                                {group.title}
+                              </Link>
+                            ) : (
+                              <p className="px-2 py-2 text-[10px] font-semibold tracking-[0.14em] text-[#14121D]/45 uppercase">
+                                {group.title}
+                              </p>
+                            )}
+
+                            {group.items.length > 0 && (
+                              <div className="space-y-0.5">
+                                {group.items.map((item) => (
+                                  <MenuItemLink
+                                    key={item.label}
+                                    item={item}
+                                    onClick={() => setActiveDropdown(null)}
+                                    className="block rounded-lg px-2 py-2 text-xs leading-snug font-medium text-[#14121D]/80 transition hover:bg-white hover:text-[#5B3A9E]"
+                                  />
+                                ))}
+                              </div>
+                            )}
+
+                            {sections.length > 0 && (
+                              <div className="mt-1 grid grid-cols-2 gap-x-3 gap-y-2">
+                                {splitTwoColumns ? (
+                                  <>
+                                    <div className="space-y-0.5">
+                                      <p className="px-2 py-1 text-[10px] font-semibold tracking-wide text-[#14121D]/45 uppercase">
+                                        {sections[0].title}
+                                      </p>
+                                      {sections[0].items.map((item) => (
+                                        <MenuItemLink
+                                          key={item.label}
+                                          item={item}
+                                          onClick={() => setActiveDropdown(null)}
+                                          className="block rounded-lg px-2 py-1.5 text-xs leading-snug font-medium text-[#14121D]/80 transition hover:bg-white hover:text-[#5B3A9E]"
+                                        />
+                                      ))}
+                                    </div>
+                                    <div className="space-y-3">
+                                      {sections.slice(1).map((section) => (
+                                        <div key={section.title} className="space-y-0.5">
+                                          <p className="px-2 py-1 text-[10px] font-semibold tracking-wide text-[#14121D]/45 uppercase">
+                                            {section.title}
+                                          </p>
+                                          {section.items.map((item) => (
+                                            <MenuItemLink
+                                              key={item.label}
+                                              item={item}
+                                              onClick={() => setActiveDropdown(null)}
+                                              className="block rounded-lg px-2 py-1.5 text-xs leading-snug font-medium text-[#14121D]/80 transition hover:bg-white hover:text-[#5B3A9E]"
+                                            />
+                                          ))}
+                                        </div>
+                                      ))}
+                                    </div>
+                                  </>
+                                ) : (
+                                  sections.map((section) => (
+                                    <div key={section.title} className="space-y-0.5">
+                                      <p className="px-2 py-1 text-[10px] font-semibold tracking-wide text-[#14121D]/45 uppercase">
+                                        {section.title}
+                                      </p>
+                                      {section.items.map((item) => (
+                                        <MenuItemLink
+                                          key={item.label}
+                                          item={item}
+                                          onClick={() => setActiveDropdown(null)}
+                                          className="block rounded-lg px-2 py-1.5 text-xs leading-snug font-medium text-[#14121D]/80 transition hover:bg-white hover:text-[#5B3A9E]"
+                                        />
+                                      ))}
+                                    </div>
+                                  ))
+                                )}
+                              </div>
+                            )}
                           </div>
-                          {group.sections && (
-                            <div className="mt-1 grid grid-cols-2 gap-x-2 gap-y-1">
-                              {group.sections.map((section) => (
-                                <div
-                                  key={section.title}
-                                  className={
-                                    section.title === "One Year Technician Certification"
-                                      ? "col-span-2"
-                                      : ""
-                                  }
-                                >
-                                  <p className="px-2 py-1 text-[9px] font-semibold tracking-wide text-[#14121D]/50 uppercase">
-                                    {section.title}
-                                  </p>
-                                  <div
-                                    className={`grid gap-x-1 ${
-                                      section.title === "One Year Technician Certification"
-                                        ? "grid-cols-2"
-                                        : "grid-cols-1"
-                                    }`}
-                                  >
-                                    {section.items.map((item) => (
-                                      <MenuItemLink
-                                        key={item.label}
-                                        item={item}
-                                        onClick={() => setActiveDropdown(null)}
-                                        className="block rounded-lg px-2 py-1.5 text-[11px] leading-tight font-medium text-[#14121D]/80 transition hover:bg-white hover:text-[#5B3A9E]"
-                                      />
-                                    ))}
-                                  </div>
-                                </div>
-                              ))}
-                            </div>
-                          )}
-                        </div>
-                      ))}
+                        );
+                      })}
                     </div>
                   </motion.div>
                 )}
@@ -697,11 +761,11 @@ export default function Navbar() {
         <div className="flex items-center gap-3">
           <button
             type="button"
-            onClick={() => openApplyModal("GBSN")}
+            onClick={() => openApplyModal()}
             className="hidden items-center gap-2 rounded-full bg-[#B4233B] px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-[#B4233B]/20 transition-all hover:bg-[#8F1D32] hover:shadow-[#B4233B]/30 sm:inline-flex"
           >
             <GraduationCap className="h-4 w-4 text-white" />
-            Apply Now
+            Contact Admissions
           </button>
 
           <button
@@ -803,12 +867,12 @@ export default function Navbar() {
                   type="button"
                   onClick={() => {
                     setMobileOpen(false);
-                    openApplyModal("GBSN");
+                    openApplyModal();
                   }}
                   className="flex w-full items-center justify-center gap-2 rounded-full bg-[#B4233B] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#8F1D32]"
                 >
                   <GraduationCap className="h-4 w-4 text-white" />
-                  Apply for 2027 Intake
+                  Ask About Courses
                 </button>
               </div>
             </div>

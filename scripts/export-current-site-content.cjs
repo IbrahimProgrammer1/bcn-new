@@ -156,9 +156,9 @@ addSettings("programs", "Program section copy & filters", {
   heading: "Offered Nursing",
   highlightedHeading: "Courses",
   description:
-    "Transparent semester tuition, accredited clinical hours, and clear pathways from foundational bedside care to advanced nursing leadership.",
+    "Transparent course fees, accredited clinical hours, and clear pathways from foundational bedside care to advanced nursing leadership.",
   categories: ["All Programs", "Degree", "Diploma", "Certificate & Fellowship"],
-  applyButtonPrefix: "Apply for",
+  applyButtonPrefix: "Inquire about",
   eligibilityLinkLabel: "View PNMC eligibility criteria",
 });
 
@@ -194,11 +194,11 @@ addSettings("admissions", "Admissions section copy", {
   eyebrow: "Spring 2027 Admissions",
   heading: "Seats Are Filling Fast",
   description:
-    "Explore our four nursing and midwifery programs, compare available places, and apply for the path that suits you.",
+    "Explore our five nursing and midwifery programs, compare available places, and ask about the path that suits you.",
   availablePlacesLabel: "places available",
   openPlacesLabel: "places still open",
   enrollmentLabel: "Enrollment open",
-  applyButtonLabel: "Apply for this program",
+  applyButtonLabel: "Ask About This Program",
   deadlinePrefix: "Apply by",
   deadlineDescription: "for priority scheduling and scholarship review.",
 });
@@ -239,13 +239,6 @@ addSettings("news", "News page introduction", {
 const facultyAccents = ["#E7D7D1", "#D8E4E4", "#E8E2D6", "#DED7E8"];
 addItems("faculty", [
   ...FACULTY.slice(0, 3).map((member, index) => ({ ...member, accent: facultyAccents[index] })),
-  {
-    id: "faculty-placeholder",
-    name: "Faculty Member 04",
-    role: "Temporary profile · Replace before launch",
-    image: FACULTY[1].image,
-    accent: facultyAccents[3],
-  },
 ]);
 addSettings("faculty", "Faculty section heading", {
   heading: "British College of Nursing Faculty",
@@ -374,7 +367,7 @@ addSettings("navigation", "Navbar direct links", {
 addSettings("footer", "Footer copy & links", {
   admissionsLabel: "Admissions Desk · 2027 Academic Year",
   headline: "Ready to step into clinical excellence?",
-  primaryAction: "Start Application",
+  primaryAction: "WhatsApp Admissions",
   secondaryAction: "Visit Open House",
   description:
     "Accredited nursing, midwifery, and clinical faculty education dedicated to compassionate bedside care and medical excellence.",

@@ -85,6 +85,25 @@ class ContentItemController extends Controller
             return $group + ['items' => $groupItems];
         })->all();
 
+        $showAllPagesInNavbar = false;
+        if (in_array($section, ['custom_pages', 'navigation'], true)) {
+            $navSettings = ContentItem::query()
+                ->where('section', 'navigation')
+                ->where('slug', 'settings')
+                ->first();
+            $navData = $navSettings?->data ?? [];
+            if (array_key_exists('showAllPagesInNavbar', $navData)) {
+                $showAllPagesInNavbar = (bool) $navData['showAllPagesInNavbar'];
+            } else {
+                $showAllPagesInNavbar = ContentItem::query()
+                    ->where('section', 'custom_pages')
+                    ->whereNotIn('slug', ['settings', 'main', 'collection-state'])
+                    ->where('is_published', true)
+                    ->get()
+                    ->contains(fn (ContentItem $i) => (($i->data['showInDirectory'] ?? true) !== false));
+            }
+        }
+
         return view('admin.content.index', [
             'section' => $section,
             'sectionTitle' => config("content.sections.{$section}"),
@@ -93,7 +112,88 @@ class ContentItemController extends Controller
             'contentItems' => $items->reject(fn (ContentItem $i) => in_array($i->slug, ['settings', 'main'], true))->values(),
             'relatedGroups' => $relatedGroups,
             'items' => $items,
+            'showAllPagesInNavbar' => $showAllPagesInNavbar,
+            'frontendUrl' => rtrim(config('content.frontend_url'), '/'),
         ]);
+    }
+
+    public function toggleAllPagesNavbar(Request $request): RedirectResponse
+    {
+        $navSettings = ContentItem::query()
+            ->where('section', 'navigation')
+            ->where('slug', 'settings')
+            ->first();
+
+        if (! $navSettings) {
+            $navSettings = ContentItem::query()->create([
+                'section' => 'navigation',
+                'slug' => 'settings',
+                'title' => 'Navbar direct links',
+                'data' => [
+                    'directLinks' => [
+                        ['label' => 'Gallery', 'href' => '/#events'],
+                        ['label' => 'Articles Published', 'href' => '/news'],
+                        ['label' => 'E-Library', 'href' => '/#courses'],
+                    ],
+                    'showAllPagesInNavbar' => false,
+                ],
+                'is_published' => true,
+                'sort_order' => 0,
+                'created_by' => $request->user()?->id,
+            ]);
+
+            return back()
+                ->with('status', '"All Pages" is now hidden from the top navigation bar.');
+        }
+
+        $data = is_array($navSettings->data) ? $navSettings->data : [];
+        $current = array_key_exists('showAllPagesInNavbar', $data)
+            ? (bool) $data['showAllPagesInNavbar']
+            : true;
+        $next = ! $current;
+        $data['showAllPagesInNavbar'] = $next;
+        $navSettings->update(['data' => $data]);
+
+        return back()
+            ->with(
+                'status',
+                $next
+                    ? '"All Pages" is now visible in the top navigation bar.'
+                    : '"All Pages" is now hidden from the top navigation bar.'
+            );
+    }
+
+    public function toggleCustomPageVisibility(Request $request, string $item): RedirectResponse
+    {
+        $values = $request->validate([
+            'field' => ['required', 'string', Rule::in(['directory', 'navigation'])],
+        ]);
+
+        $contentItem = $this->findSectionItem('custom_pages', $item);
+        $this->ensureEditableItem($contentItem);
+
+        $data = is_array($contentItem->data) ? $contentItem->data : [];
+        if ($values['field'] === 'directory') {
+            $current = ($data['showInDirectory'] ?? true) !== false;
+            $next = ! $current;
+            $data['showInDirectory'] = $next;
+            $message = $next
+                ? "\"{$contentItem->title}\" will now appear under All Pages."
+                : "\"{$contentItem->title}\" is now hidden from All Pages (accessible via direct URL).";
+        } else {
+            $current = ($data['showInNavigation'] ?? false) === true;
+            $next = ! $current;
+            $data['showInNavigation'] = $next;
+            $message = $next
+                ? "\"{$contentItem->title}\" will now appear in the More → Custom Pages menu."
+                : "\"{$contentItem->title}\" is now hidden from the More → Custom Pages menu.";
+        }
+
+        $contentItem->update(['data' => $data]);
+
+        return redirect()
+            ->route('admin.content.index', 'custom_pages')
+            ->with('status', $message);
     }
 
     public function create(string $section): View
@@ -111,6 +211,7 @@ class ContentItemController extends Controller
                 JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE
             ),
             'mediaLibrary' => $this->mediaLibraryItems(),
+            'availableCourses' => $section === 'custom_pages' ? $this->availableCoursesForRelation() : [],
             'maxUploadBytes' => MediaController::maxUploadBytes(),
             'frontendUrl' => rtrim(config('content.frontend_url'), '/'),
         ]);
@@ -146,6 +247,7 @@ class ContentItemController extends Controller
                 JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE
             ),
             'mediaLibrary' => $this->mediaLibraryItems(),
+            'availableCourses' => $section === 'custom_pages' ? $this->availableCoursesForRelation($contentItem->slug) : [],
             'maxUploadBytes' => MediaController::maxUploadBytes(),
             'frontendUrl' => rtrim(config('content.frontend_url'), '/'),
             'isEmbedded' => $request->boolean('embed'),
@@ -332,30 +434,95 @@ class ContentItemController extends Controller
             ->all();
     }
 
+    private function availableCoursesForRelation(?string $excludeSlug = null): array
+    {
+        return ContentItem::query()
+            ->where('section', 'custom_pages')
+            ->whereNotIn('slug', ['settings', 'main', 'collection-state'])
+            ->when($excludeSlug, fn ($query) => $query->where('slug', '!=', $excludeSlug))
+            ->orderBy('sort_order')
+            ->orderBy('title')
+            ->get()
+            ->filter(fn (ContentItem $item): bool => (($item->data['pageType'] ?? 'standard') === 'course'))
+            ->map(fn (ContentItem $item): array => [
+                'slug' => $item->slug,
+                'title' => $item->title,
+                'duration' => is_string($item->data['duration'] ?? null) ? $item->data['duration'] : '',
+                'track' => is_string($item->data['track'] ?? null) ? $item->data['track'] : '',
+                'isPublished' => (bool) $item->is_published,
+            ])
+            ->values()
+            ->all();
+    }
+
     private function templateForSection(string $section): array
     {
+        if ($section === 'homepage_popup') {
+            return [
+                'image' => '',
+                'headline' => '',
+                'description' => '',
+                'buttonLabel' => '',
+                'buttonUrl' => '',
+            ];
+        }
+
         if ($section === 'custom_pages') {
             return [
                 'pageType' => 'standard',
+                'eyebrow' => '',
                 'summary' => '',
                 'showInDirectory' => true,
-                'showInNavigation' => true,
+                'showInNavigation' => false,
                 'navigationLabel' => '',
                 'heroImage' => '',
                 'videoUrl' => '',
-                'blocks' => [
-                    [
-                        'type' => 'text',
-                        'heading' => '',
-                        'body' => '',
-                        'image' => '',
-                        'videoUrl' => '',
-                        'linkLabel' => '',
-                        'linkUrl' => '',
-                    ],
-                ],
+                'code' => '',
+                'duration' => '',
+                'track' => '',
+                'clinicalFocus' => '',
+                'applyButtonLabel' => '',
+                'secondaryButtonLabel' => '',
+                'secondaryButtonUrl' => '',
+                'highlightsEyebrow' => '',
+                'highlightsHeading' => '',
+                'highlights' => [],
+                'showAdmissionsCallout' => true,
+                'admissionsHeading' => '',
+                'admissionsText' => '',
+                'admissionsButtonLabel' => '',
+                'showRelatedCourses' => true,
+                'relatedCourses' => [],
+                'blocks' => [],
             ];
         }
+
+        if ($section === 'news') {
+            return [
+                'category' => '',
+                'date' => '',
+                'author' => '',
+                'authorRole' => '',
+                'authorImage' => '',
+                'readTime' => '',
+                'excerpt' => '',
+                'externalUrl' => '',
+                'image' => '',
+                'gallery' => [
+                    [
+                        'image' => '',
+                        'label' => '',
+                        'caption' => '',
+                    ],
+                ],
+                'body' => [''],
+                'pullQuote' => '',
+                'highlights' => [''],
+                'blocks' => [],
+            ];
+        }
+
+        $seedSample = $this->seedSampleForSection($section);
 
         $sample = ContentItem::query()
             ->where('section', $section)
@@ -363,14 +530,57 @@ class ContentItemController extends Controller
             ->orderBy('sort_order')
             ->first();
 
+        $baseBlank = is_array($seedSample) && $seedSample !== []
+            ? $this->blankTemplate($seedSample)
+            : [];
+
         if ($sample && is_array($sample->data) && $sample->data !== []) {
-            return $this->blankTemplate($sample->data);
+            $blank = array_merge($baseBlank, $this->blankTemplate($sample->data));
+            if (in_array($section, ['news', 'events'], true) && ! array_key_exists('blocks', $blank)) {
+                $blank['blocks'] = [];
+            }
+
+            return $blank;
+        }
+
+        if ($baseBlank !== []) {
+            if (in_array($section, ['news', 'events'], true) && ! array_key_exists('blocks', $baseBlank)) {
+                $baseBlank['blocks'] = [];
+            }
+
+            return $baseBlank;
         }
 
         return [
             'title' => '',
             'description' => '',
         ];
+    }
+
+    private function seedSampleForSection(string $section): ?array
+    {
+        $seedPath = database_path('seeders/data/website-content.json');
+        if (! is_file($seedPath)) {
+            return null;
+        }
+
+        $decoded = json_decode((string) file_get_contents($seedPath), true);
+        if (! is_array($decoded)) {
+            return null;
+        }
+
+        foreach ($decoded as $entry) {
+            if (
+                is_array($entry)
+                && ($entry['section'] ?? null) === $section
+                && ! in_array($entry['slug'] ?? '', ['settings', 'main', 'collection-state'], true)
+                && is_array($entry['content'] ?? null)
+            ) {
+                return $entry['content'];
+            }
+        }
+
+        return null;
     }
 
     private function blankTemplate(array $data): array

@@ -272,7 +272,7 @@
         "content": {
             "eyebrow": "Spring 2027 Admissions",
             "heading": "Seats Are Filling Fast",
-            "description": "Explore our four nursing and midwifery programs, compare available places, and apply for the path that suits you."
+            "description": "Explore our five nursing and midwifery programs, compare available places, and ask about the path that suits you."
         },
         "is_published": true,
         "sort_order": 0
@@ -338,7 +338,7 @@
             "heading": "From First Lecture to",
             "highlightedHeading": "Bedside Leadership",
             "description": "Every student follows a structured four-stage clinical progression that bridges foundational sciences, high-fidelity simulation, and live hospital rotations.",
-            "actionLabel": "Download Curriculum"
+            "actionLabel": "Ask About Clinical Training"
         },
         "is_published": true,
         "sort_order": 0
@@ -1108,27 +1108,13 @@
         "sort_order": 3
     },
     {
-        "section": "faculty",
-        "slug": "faculty-placeholder",
-        "title": "Faculty Member 04",
-        "content": {
-            "id": "faculty-placeholder",
-            "name": "Faculty Member 04",
-            "role": "Temporary profile · Replace before launch",
-            "image": "/stitch/british_college_of_nursing/images/image_12.png",
-            "accent": "#DED7E8"
-        },
-        "is_published": true,
-        "sort_order": 4
-    },
-    {
         "section": "footer",
         "slug": "settings",
         "title": "Footer copy & links",
         "content": {
             "admissionsLabel": "Admissions Desk · 2027 Academic Year",
             "headline": "Ready to step into clinical excellence?",
-            "primaryAction": "Start Application",
+            "primaryAction": "WhatsApp Admissions",
             "secondaryAction": "Visit Open House",
             "description": "Accredited nursing, midwifery, and clinical faculty education dedicated to compassionate bedside care and medical excellence.",
             "approvalBadge": "PNMC Approved & DUHS Affiliated",
@@ -1193,8 +1179,8 @@
             "heading": "Top Ranked Nusring College in",
             "highlightedHeading": "the City of Lights.",
             "description": "British College of Nursing prepares the next generation of registered nurses, midwives, and clinical educators through high-fidelity simulation and unhurried bedside mentorship.",
-            "applyLabel": "Apply for 2027 Intake",
-            "applyProgram": "GBSN",
+            "applyLabel": "Ask About Courses",
+            "applyProgram": "",
             "exploreLabel": "Explore 5 Programs",
             "exploreHref": "#courses",
             "proofPoints": [
@@ -1338,7 +1324,7 @@
             "description": "Located in the heart of the Medical District, steps away from our affiliated teaching hospitals and Nightingale Metro Station.",
             "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d226.15226795453003!2d66.9683985!3d24.917203!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb315eddc92fa4f%3A0xd3fc425a6db1a41f!2sBritish%20college%20of%20nursing%20official!5e0!3m2!1sen!2s!4v1797937839070!5m2!1sen!2s",
             "mapTitle": "Map showing British College of Nursing",
-            "tourButtonLabel": "Book Campus Tour"
+            "tourButtonLabel": "Ask About a Campus Tour"
         },
         "is_published": true,
         "sort_order": 0
@@ -1953,14 +1939,14 @@
             "eyebrow": "Academic Programs · 5 Accredited Tracks",
             "heading": "Offered Nursing",
             "highlightedHeading": "Courses",
-            "description": "Transparent semester tuition, accredited clinical hours, and clear pathways from foundational bedside care to advanced nursing leadership.",
+            "description": "Transparent course fees, accredited clinical hours, and clear pathways from foundational bedside care to advanced nursing leadership.",
             "categories": [
                 "All Programs",
                 "Degree",
                 "Diploma",
                 "Certificate & Fellowship"
             ],
-            "applyButtonPrefix": "Apply for",
+            "applyButtonPrefix": "Inquire about",
             "eligibilityLinkLabel": "View PNMC eligibility criteria"
         },
         "is_published": true,
@@ -1978,7 +1964,7 @@
             "duration": "4-Year BSN Degree",
             "category": "Degree",
             "tuition": "PKR 80,000",
-            "tuitionUnit": "/ semester",
+            "tuitionUnit": "Admission Fee",
             "flagship": true,
             "clinicalHours": "1,600+ clinical hours",
             "description": "Our flagship four-year undergraduate degree preparing registered nurses with deep clinical reasoning, acute-care proficiency, and bedside leadership.",
@@ -2003,7 +1989,7 @@
             "duration": "2-Year Degree",
             "category": "Degree",
             "tuition": "$3,900",
-            "tuitionUnit": "/ semester",
+            "tuitionUnit": "Admission Fee",
             "clinicalHours": "800 leadership hours",
             "description": "Degree completion track for licensed diploma nurses advancing into clinical leadership, nursing management, and evidence-based research.",
             "highlights": [
@@ -2027,7 +2013,7 @@
             "duration": "6-Month Certificate",
             "category": "Certificate & Fellowship",
             "tuition": "$1,450",
-            "tuitionUnit": "/ full program",
+            "tuitionUnit": "Admission Fee",
             "clinicalHours": "240 ward hours",
             "description": "An accelerated, hands-on clinical foundation designed for rapid entry into hospital wards and assisted care environments.",
             "highlights": [
@@ -2051,7 +2037,7 @@
             "duration": "2-Year Diploma",
             "category": "Diploma",
             "tuition": "$2,600",
-            "tuitionUnit": "/ semester",
+            "tuitionUnit": "Admission Fee",
             "clinicalHours": "960 maternity hours",
             "description": "Specialized maternal-fetal and neonatal training empowering compassionate midwives to lead urban and rural family wellness clinics.",
             "highlights": [
@@ -2075,7 +2061,7 @@
             "duration": "2-Year Diploma",
             "category": "Diploma",
             "tuition": "$2,100",
-            "tuitionUnit": "/ semester",
+            "tuitionUnit": "Admission Fee",
             "clinicalHours": "720 community hours",
             "description": "Lady Health Visitor program focused on maternal, child, immunization, and preventive community healthcare across regional clinics.",
             "highlights": [
@@ -2098,8 +2084,10 @@
             "crest": "/brand/bcn-crest.png",
             "address": "Mursaleen Complex, Tipu Sultan Rd, A3 Sector 3 (Saeedabad, Baldia Town), Karachi, 75760",
             "coordinates": "51.5074° N, 0.1278° W",
-            "email": "admissions@britishnursing.edu",
-            "phone": "+1 (555) 234-8910",
+            "email": "britishcon3@gmail.com",
+            "phone": "+92-333-2112575",
+            "whatsappNumber2": "+92-342-1436177",
+            "whatsappNumber3": "+92-336-9338888",
             "hours": "Mon–Fri, 8:30 AM – 4:30 PM",
             "intake": "Fall 2027 Nursing Admissions Closed",
             "priorityDeadline": "January 15, 2027"

@@ -30,7 +30,7 @@
         @csrf
         <div class="field">
             <label for="email">Email address</label>
-            <input id="email" class="input" name="email" type="email" value="{{ old('email') }}" autocomplete="username" placeholder="admin@britishnursing.edu" required autofocus>
+            <input id="email" class="input" name="email" type="email" value="{{ old('email') }}" autocomplete="username" placeholder="britishcon3@gmail.com" required autofocus>
         </div>
 
         <div class="field">

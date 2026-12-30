@@ -18,6 +18,28 @@
     @endif
 </div>
 
+@if (in_array($section, ['custom_pages', 'navigation'], true))
+    <section class="card" style="padding:16px 20px;margin-bottom:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px">
+        <div style="min-width:240px;flex:1">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+                <strong style="font-size:14.5px;color:var(--ink)">“All Pages” Link in Top Navbar</strong>
+                <span class="badge {{ !empty($showAllPagesInNavbar) ? 'badge-live' : 'badge-draft' }}">
+                    {{ !empty($showAllPagesInNavbar) ? 'Visible in Navbar' : 'Hidden from Navbar' }}
+                </span>
+            </div>
+            <p class="muted" style="font-size:12.5px;margin-top:4px">
+                Choose whether the <strong>All Pages</strong> link (<a href="{{ ($frontendUrl ?? 'http://localhost:3000') . '/pages' }}" target="_blank" rel="noreferrer">{{ ($frontendUrl ?? 'http://localhost:3000') . '/pages' }}</a>) appears in the website’s top navigation bar.
+            </p>
+        </div>
+        <form method="POST" action="{{ route('admin.custom-pages.toggle-nav') }}" style="flex-shrink:0">
+            @csrf
+            <button type="submit" class="btn {{ !empty($showAllPagesInNavbar) ? 'btn-secondary' : '' }} btn-sm">
+                <span>{{ !empty($showAllPagesInNavbar) ? 'Hide "All Pages" from Navbar' : 'Show "All Pages" in Navbar' }}</span>
+            </button>
+        </form>
+    </section>
+@endif
+
 @foreach ($settingsItems as $settingsItem)
     <a class="settings-banner" href="{{ route('admin.content.edit', [$section, $settingsItem->id]) }}" aria-label="Edit section heading and text" style="text-decoration:none;transition:border-color .15s ease, box-shadow .15s ease">
         <div class="settings-banner-info" style="align-items:flex-start;flex:1">
@@ -79,13 +101,55 @@
                         </span>
                         <span class="item-copy">
                             <span class="item-title">{{ $item->title }}</span>
-                            @if ($item->preview_summary)
+                            @if ($section === 'custom_pages')
+                                <span class="item-desc" style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px">
+                                    Direct URL: /pages/{{ $item->slug }}
+                                </span>
+                            @elseif ($item->preview_summary)
                                 <span class="item-desc">{{ $item->preview_summary }}</span>
                             @endif
                         </span>
                     </a>
 
-                    <div class="item-meta">
+                    <div class="item-meta" style="flex-wrap:wrap;justify-content:flex-end">
+                        @if ($section === 'custom_pages')
+                            @php($inAllPages = (($item->data['showInDirectory'] ?? true) !== false))
+                            @php($inMoreNav = (($item->data['showInNavigation'] ?? false) === true))
+                            <form method="POST" action="{{ route('admin.custom-pages.toggle-visibility', $item->id) }}" style="display:inline">
+                                @csrf
+                                <input type="hidden" name="field" value="directory">
+                                <button
+                                    type="submit"
+                                    class="btn btn-sm {{ $inAllPages ? 'btn-secondary' : 'btn-ghost' }}"
+                                    style="height:28px;padding:0 10px;font-size:11.5px;{{ $inAllPages ? 'border-color:rgba(19,133,78,0.3);background:var(--success-soft);color:var(--success)' : 'border:1px dashed var(--border-strong);color:var(--ink-muted)' }}"
+                                    title="Click to {{ $inAllPages ? 'hide this page from All Pages (direct URL only)' : 'show this page under All Pages' }}"
+                                >
+                                    {{ $inAllPages ? 'In All Pages: Yes' : 'All Pages: Hidden (Direct URL)' }}
+                                </button>
+                            </form>
+                            <form method="POST" action="{{ route('admin.custom-pages.toggle-visibility', $item->id) }}" style="display:inline">
+                                @csrf
+                                <input type="hidden" name="field" value="navigation">
+                                <button
+                                    type="submit"
+                                    class="btn btn-sm {{ $inMoreNav ? 'btn-secondary' : 'btn-ghost' }}"
+                                    style="height:28px;padding:0 10px;font-size:11.5px;{{ $inMoreNav ? 'border-color:rgba(91,51,145,0.3);background:var(--accent-soft);color:var(--accent)' : 'border:1px dashed var(--border-strong);color:var(--ink-muted)' }}"
+                                    title="Click to {{ $inMoreNav ? 'remove from More → Custom Pages menu' : 'add to More → Custom Pages menu' }}"
+                                >
+                                    {{ $inMoreNav ? 'More Menu: Yes' : 'More Menu: Hidden' }}
+                                </button>
+                            </form>
+                            <a
+                                class="btn btn-ghost btn-sm"
+                                style="height:28px;padding:0 8px;font-size:11.5px"
+                                href="{{ ($frontendUrl ?? 'http://localhost:3000') . '/pages/' . $item->slug }}"
+                                target="_blank"
+                                rel="noreferrer"
+                                title="Open direct URL in new tab"
+                            >
+                                Open URL ↗
+                            </a>
+                        @endif
                         <span class="badge {{ $item->is_published ? 'badge-live' : 'badge-draft' }}">
                             {{ $item->is_published ? 'Live' : 'Draft' }}
                         </span>

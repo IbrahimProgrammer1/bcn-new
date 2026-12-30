@@ -10,7 +10,7 @@ import { useCmsSettings } from "@/lib/site-content";
 const DEFAULT_FOOTER_CONTENT = {
   admissionsLabel: "Admissions Desk · 2027 Academic Year",
   headline: "Ready to step into clinical excellence?",
-  primaryAction: "Start Application",
+  primaryAction: "WhatsApp Admissions",
   secondaryAction: "Visit Open House",
   description:
     "Accredited nursing, midwifery, and clinical faculty education dedicated to compassionate bedside care and medical excellence.",
@@ -40,6 +40,11 @@ export default function Footer() {
   const { openApplyModal } = useApplyModal();
   const content = useCmsSettings("footer", DEFAULT_FOOTER_CONTENT);
   const siteInfo = useCmsSettings("site", SITE_INFO);
+  const whatsappNumbers = [
+    SITE_INFO.phone,
+    SITE_INFO.whatsappNumber2,
+    SITE_INFO.whatsappNumber3,
+  ].filter((number): number is string => typeof number === "string" && number.trim() !== "");
 
   return (
     <footer
@@ -64,7 +69,7 @@ export default function Footer() {
           <div className="flex flex-wrap gap-3">
             <button
               type="button"
-              onClick={() => openApplyModal("GBSN")}
+              onClick={() => openApplyModal()}
               className="inline-flex items-center gap-2 rounded-full bg-[#B4233B] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-[#B4233B]/25 transition hover:bg-[#8F1D32]"
             >
               {content.primaryAction}
@@ -154,16 +159,30 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#6BC3F5]" />
                 <a
-                  href={`mailto:${siteInfo.email}`}
+                  href={`mailto:${SITE_INFO.email}`}
                   className="transition hover:text-white"
                 >
-                  {siteInfo.email}
+                  {SITE_INFO.email}
                 </a>
               </li>
               <li className="flex items-start gap-3">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#C9AEF5]" />
                 <span>
-                  {siteInfo.phone}
+                  {whatsappNumbers.map((number, index) => {
+                    const digits = number.replace(/\D/g, "");
+                    return (
+                      <a
+                        key={number}
+                        href={`https://wa.me/${digits}`}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="block transition hover:text-white"
+                        aria-label={`WhatsApp admissions number ${index + 1}: ${number}`}
+                      >
+                        {number}
+                      </a>
+                    );
+                  })}
                   <span className="block text-xs text-[#FAF8F5]/45">
                     {siteInfo.hours}
                   </span>
@@ -175,7 +194,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="mt-8 flex flex-col items-center justify-between gap-4 text-xs text-[#FAF8F5]/50 sm:flex-row">
-          <p>© 2026 {siteInfo.name}. All rights reserved.</p>
+          <p>© 2026 {siteInfo.name}. All rights reserved. Created By Ibrahim</p>
           <div className="flex items-center gap-6">
             {content.bottomLinks.map((item) => (
               <Link

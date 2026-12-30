@@ -103,12 +103,14 @@ export default function EventsListingClient() {
               className="mt-10 overflow-hidden rounded-[2rem] border border-[#13854E]/30 bg-[#151126] text-[#FAF9FC] shadow-2xl"
             >
               <div className="grid items-stretch lg:grid-cols-12">
-                <div className="relative aspect-[16/10] overflow-hidden lg:col-span-6 lg:aspect-auto">
-                  <img
-                    src={presentEvent.image}
-                    alt={presentEvent.title}
-                    className="h-full w-full object-cover"
-                  />
+                <div className="relative aspect-[16/10] overflow-hidden bg-[#151126] lg:col-span-6 lg:aspect-auto">
+                  {presentEvent.image?.trim() && (
+                    <img
+                      src={presentEvent.image}
+                      alt={presentEvent.title}
+                      className="h-full w-full object-cover"
+                    />
+                  )}
                   <span className="absolute top-5 left-5 inline-flex items-center gap-2 rounded-full bg-[#13854E] px-3.5 py-1.5 font-mono text-[11px] font-semibold text-white">
                     <span className="h-2 w-2 animate-ping rounded-full bg-white" />
                     {presentEvent.statusLabel}
@@ -169,11 +171,13 @@ export default function EventsListingClient() {
                     href={`/events/${event.slug}`}
                     className="relative aspect-[16/10] w-full overflow-hidden bg-[#151126]"
                   >
-                    <img
-                      src={event.image}
-                      alt={event.title}
-                      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
+                    {event.image?.trim() && (
+                      <img
+                        src={event.image}
+                        alt={event.title}
+                        className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      />
+                    )}
                     <span
                       className={`absolute top-4 left-4 rounded-full px-3 py-1 font-mono text-[10px] font-semibold uppercase backdrop-blur-md ${
                         event.status === "upcoming"

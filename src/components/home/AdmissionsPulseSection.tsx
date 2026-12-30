@@ -291,10 +291,10 @@ export default function AdmissionsPulseSection() {
 
           <button
             type="button"
-            onClick={() => openApplyModal(selectedTrack.code)}
+            onClick={() => openApplyModal(`${selectedTrack.code} — ${selectedTrack.name}`)}
             className="group inline-flex shrink-0 items-center gap-2.5 rounded-full bg-gradient-to-r from-[#5B3391] via-[#1D82C6] to-[#13854E] px-7 py-4 text-sm font-semibold text-white shadow-xl shadow-[#1D82C6]/25 transition hover:brightness-110"
           >
-            Claim Your {selectedTrack.code} Seat
+            Ask About {selectedTrack.code}
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </button>
         </div>
@@ -466,10 +466,10 @@ export default function AdmissionsPulseSection() {
           </div>
           <button
             type="button"
-            onClick={() => openApplyModal(selectedTrack.code)}
+            onClick={() => openApplyModal(`${selectedTrack.code} — ${selectedTrack.name}`)}
             className="shrink-0 font-semibold text-[#5EE0A0] transition hover:text-white"
           >
-            Reserve {selectedTrack.code} Interview Slot →
+            Ask About {selectedTrack.code} →
           </button>
         </div>
       </div>

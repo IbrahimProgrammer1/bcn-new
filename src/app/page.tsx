@@ -1,4 +1,5 @@
 import SiteShell from "@/components/SiteShell";
+import HomepagePopup from "@/components/home/HomepagePopup";
 import HeroSection from "@/components/home/HeroSection";
 import AccreditationSection from "@/components/home/AccreditationSection";
 import AboutSection from "@/components/home/AboutSection";
@@ -13,6 +14,7 @@ import LocationSection from "@/components/home/LocationSection";
 export default function Home() {
   return (
     <SiteShell>
+      <HomepagePopup />
       <HeroSection />
       <AccreditationSection />
       <AboutSection />

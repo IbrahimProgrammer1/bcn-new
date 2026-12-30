@@ -28,6 +28,8 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::post('/import-website-content', ImportWebsiteContentController::class)->name('content.import');
 
         Route::get('/content/{section}', [ContentItemController::class, 'index'])->name('content.index');
+        Route::post('/custom-pages/toggle-all-pages-nav', [ContentItemController::class, 'toggleAllPagesNavbar'])->name('custom-pages.toggle-nav');
+        Route::post('/custom-pages/{item}/toggle-visibility', [ContentItemController::class, 'toggleCustomPageVisibility'])->name('custom-pages.toggle-visibility');
         Route::get('/content/{section}/create', [ContentItemController::class, 'create'])->name('content.create');
         Route::post('/content/{section}', [ContentItemController::class, 'store'])->name('content.store');
         Route::get('/content/{section}/{item}/edit', [ContentItemController::class, 'edit'])->name('content.edit');

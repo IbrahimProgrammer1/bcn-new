@@ -90,13 +90,15 @@ export default function EventsShowcaseSection() {
         className={`relative isolate flex min-w-0 flex-col overflow-hidden rounded-2xl border border-white/30 bg-gradient-to-br ${CARD_GRADIENTS[index]} text-left text-white ${compact ? "h-[250px] p-3" : "-ml-5 h-[380px] flex-1 p-4 first:ml-0 sm:p-5"}`}
       >
         <div className="absolute inset-x-0 top-0 h-[48%]">
-          <Image
-            src={event.image}
-            alt=""
-            fill
-            sizes={compact ? "(max-width: 639px) 50vw" : "(max-width: 1279px) 25vw, 300px"}
-            className="object-cover object-center"
-          />
+          {event.image?.trim() && (
+            <Image
+              src={event.image}
+              alt=""
+              fill
+              sizes={compact ? "(max-width: 639px) 50vw" : "(max-width: 1279px) 25vw, 300px"}
+              className="object-cover object-center"
+            />
+          )}
           <div className="absolute inset-0 bg-gradient-to-b from-[#151126]/10 via-transparent to-[#151126]/55" />
         </div>
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-white/[0.08] via-transparent to-[#151126]/35" />

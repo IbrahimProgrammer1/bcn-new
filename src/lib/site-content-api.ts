@@ -11,6 +11,7 @@ const CONTENT_SECTIONS = [
   "site",
   "navigation",
   "hero",
+  "homepage_popup",
   "hero_statistics",
   "about",
   "about_principles",

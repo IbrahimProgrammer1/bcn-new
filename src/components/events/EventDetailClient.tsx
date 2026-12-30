@@ -14,6 +14,10 @@ import {
 } from "lucide-react";
 import { EVENTS } from "@/data/college";
 import { useCmsItems } from "@/lib/site-content";
+import FormattedText, {
+  renderInlineFormatting,
+} from "@/components/content/FormattedText";
+import ContentBlocksRenderer from "@/components/content/ContentBlocksRenderer";
 
 export default function EventDetailClient({
   eventParam,
@@ -40,10 +44,20 @@ export default function EventDetailClient({
   }
 
   const otherEvents = events.filter((e) => e.slug !== event.slug).slice(0, 3);
-  const gallery = event.gallery?.length
-    ? event.gallery
-    : [{ image: event.image, label: "Featured", caption: event.title }];
-  const currentPhoto = gallery[activePhoto] ?? gallery[0];
+  const validGallery = Array.isArray(event.gallery)
+    ? event.gallery.filter(
+        (g) => g && typeof g === "object" && typeof g.image === "string" && g.image.trim() !== ""
+      )
+    : [];
+  const gallery = validGallery.length
+    ? validGallery
+    : typeof event.image === "string" && event.image.trim() !== ""
+      ? [{ image: event.image, label: "Featured", caption: event.title }]
+      : [];
+  const currentPhoto = gallery[activePhoto] ?? gallery[0] ?? null;
+  const eventHighlights = Array.isArray(event.highlights)
+    ? event.highlights.filter((h): h is string => typeof h === "string" && h.trim() !== "")
+    : [];
 
   return (
     <div className="bg-[#FAF9FC]">
@@ -68,11 +82,15 @@ export default function EventDetailClient({
           </div>
 
           <h1 className="mt-6 max-w-4xl font-display text-4xl leading-tight font-medium sm:text-6xl">
-            {event.title}
+            {renderInlineFormatting(event.title)}
           </h1>
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-[#FAF9FC]/75 sm:text-lg">
-            {event.summary}
-          </p>
+          {event.summary && (
+            <FormattedText
+              text={event.summary}
+              dark
+              className="mt-5 max-w-3xl text-base leading-relaxed text-[#FAF9FC]/75 sm:text-lg"
+            />
+          )}
 
           <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-white/10 pt-6 text-sm text-[#FAF9FC]/80">
             <span className="inline-flex items-center gap-2">
@@ -95,6 +113,7 @@ export default function EventDetailClient({
       <section className="py-16 sm:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           {/* Interactive Gallery */}
+          {currentPhoto && (
           <div className="overflow-hidden rounded-3xl border border-[#151126]/10 bg-white shadow-xl">
             <div className="relative aspect-[16/9] w-full bg-[#151126]">
               <AnimatePresence mode="wait">
@@ -130,6 +149,7 @@ export default function EventDetailClient({
               </div>
             </div>
           </div>
+          )}
 
           {/* Two Column Body */}
           <div className="mt-14 grid gap-12 lg:grid-cols-12">
@@ -142,37 +162,53 @@ export default function EventDetailClient({
                     : "What Is Planned for This Event"}
                 </h2>
                 <div className="mt-5 space-y-4 text-base leading-relaxed text-[#151126]/78">
-                  {event.overview.map((paragraph) => (
-                    <p key={paragraph}>{paragraph}</p>
+                  {(event.overview ?? []).map((paragraph, idx) => (
+                    <FormattedText
+                      key={`ov-${idx}`}
+                      text={paragraph}
+                      className="text-base leading-relaxed text-[#151126]/78"
+                    />
                   ))}
                 </div>
               </div>
 
-              <div>
-                <h3 className="font-display text-2xl font-medium text-[#151126]">
-                  Event Schedule &amp; Program
-                </h3>
-                <div className="mt-6 space-y-4">
-                  {event.schedule.map((item) => (
-                    <div
-                      key={item.time + item.title}
-                      className="flex flex-col gap-3 rounded-2xl border border-[#151126]/10 bg-white p-6 sm:flex-row sm:items-start sm:gap-6"
-                    >
-                      <span className="shrink-0 rounded-full bg-[#EDE7F7] px-3.5 py-1 font-mono text-xs font-semibold text-[#5B3391]">
-                        {item.time}
-                      </span>
-                      <div>
-                        <h4 className="font-display text-lg font-semibold text-[#151126]">
-                          {item.title}
-                        </h4>
-                        <p className="mt-1 text-sm text-[#151126]/68">
-                          {item.detail}
-                        </p>
+              {Array.isArray(event.schedule) && event.schedule.length > 0 && (
+                <div>
+                  <h3 className="font-display text-2xl font-medium text-[#151126]">
+                    Event Schedule &amp; Program
+                  </h3>
+                  <div className="mt-6 space-y-4">
+                    {event.schedule.map((item, idx) => (
+                      <div
+                        key={`${idx}-${item.time}-${item.title}`}
+                        className="flex flex-col gap-3 rounded-2xl border border-[#151126]/10 bg-white p-6 sm:flex-row sm:items-start sm:gap-6"
+                      >
+                        {item.time && (
+                          <span className="shrink-0 self-start rounded-full bg-[#EDE7F7] px-3.5 py-1 font-mono text-xs font-semibold text-[#5B3391]">
+                            {item.time}
+                          </span>
+                        )}
+                        <div>
+                          <h4 className="font-display text-lg font-semibold text-[#151126]">
+                            {renderInlineFormatting(item.title)}
+                          </h4>
+                          {item.detail && (
+                            <p className="mt-1 text-sm text-[#151126]/68">
+                              {renderInlineFormatting(item.detail)}
+                            </p>
+                          )}
+                        </div>
                       </div>
-                    </div>
-                  ))}
+                    ))}
+                  </div>
                 </div>
-              </div>
+              )}
+
+              {Array.isArray(event.blocks) && event.blocks.length > 0 && (
+                <div>
+                  <ContentBlocksRenderer blocks={event.blocks} />
+                </div>
+              )}
             </div>
 
             {/* Right Sidebar */}
@@ -181,17 +217,19 @@ export default function EventDetailClient({
                 <h2 className="font-display text-xl font-semibold text-[#151126]">
                   Event Highlights
                 </h2>
-                <ul className="mt-5 space-y-3.5">
-                  {event.highlights.map((h) => (
-                    <li
-                      key={h}
-                      className="flex items-start gap-2.5 text-sm text-[#151126]/80"
-                    >
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#13854E]" />
-                      <span>{h}</span>
-                    </li>
-                  ))}
-                </ul>
+                {eventHighlights.length > 0 && (
+                  <ul className="mt-5 space-y-3.5">
+                    {eventHighlights.map((h) => (
+                      <li
+                        key={h}
+                        className="flex items-start gap-2.5 text-sm text-[#151126]/80"
+                      >
+                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#13854E]" />
+                        <span>{h}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
 
                 {event.status !== "past" && (
                   <button

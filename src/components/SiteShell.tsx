@@ -17,7 +17,9 @@ function SiteFrame({
     <SiteContentProvider content={content}>
       <ApplyModalProvider>
         <div id="top" className="flex min-h-screen flex-col">
-          <Navbar />
+          <Suspense fallback={null}>
+            <Navbar />
+          </Suspense>
           <main className="flex-1 pt-[74px]">{children}</main>
           <Footer />
         </div>

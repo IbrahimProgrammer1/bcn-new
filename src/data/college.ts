@@ -73,6 +73,7 @@ export interface CampusEvent {
   overview: string[];
   schedule: { time: string; title: string; detail: string }[];
   highlights: string[];
+  blocks?: Record<string, unknown>[];
 }
 
 export interface NewsArticle {
@@ -94,6 +95,9 @@ export interface NewsArticle {
   body: string[];
   pullQuote: string;
   highlights: string[];
+  externalUrl?: string;
+  description?: string;
+  blocks?: Record<string, unknown>[];
 }
 
 export const SITE_INFO = {
@@ -103,8 +107,10 @@ export const SITE_INFO = {
   crest: "/brand/bcn-crest.png",
   address: "420 Nightingale Crescent, Medical District",
   coordinates: "51.5074° N, 0.1278° W",
-  email: "admissions@britishnursing.edu",
-  phone: "+1 (555) 234-8910",
+  email: "britishcon3@gmail.com",
+  phone: "+92-333-2112575",
+  whatsappNumber2: "+92-342-1436177",
+  whatsappNumber3: "+92-336-9338888",
   hours: "Mon–Fri, 8:30 AM – 4:30 PM",
   intake: "Fall 2027 Nursing Admissions Open",
   priorityDeadline: "January 15, 2027",
@@ -155,7 +161,7 @@ export const PROGRAMS: Program[] = [
     duration: "4-Year BSN Degree",
     category: "Degree",
     tuition: "$4,800",
-    tuitionUnit: "/ semester",
+    tuitionUnit: "Admission Fee",
     flagship: true,
     clinicalHours: "1,600+ clinical hours",
     description:
@@ -174,7 +180,7 @@ export const PROGRAMS: Program[] = [
     duration: "6-Month Certificate",
     category: "Certificate & Fellowship",
     tuition: "$1,450",
-    tuitionUnit: "/ full program",
+    tuitionUnit: "Admission Fee",
     clinicalHours: "240 ward hours",
     description:
       "An accelerated, hands-on clinical foundation designed for rapid entry into hospital wards and assisted care environments.",
@@ -192,7 +198,7 @@ export const PROGRAMS: Program[] = [
     duration: "2-Year Diploma",
     category: "Diploma",
     tuition: "$2,600",
-    tuitionUnit: "/ semester",
+    tuitionUnit: "Admission Fee",
     clinicalHours: "960 maternity hours",
     description:
       "Specialized maternal-fetal and neonatal training empowering compassionate midwives to lead urban and rural family wellness clinics.",
@@ -210,7 +216,7 @@ export const PROGRAMS: Program[] = [
     duration: "2-Year Degree",
     category: "Degree",
     tuition: "$3,900",
-    tuitionUnit: "/ semester",
+    tuitionUnit: "Admission Fee",
     clinicalHours: "800 leadership hours",
     description:
       "Degree completion track for licensed diploma nurses advancing into clinical leadership, nursing management, and evidence-based research.",
@@ -228,7 +234,7 @@ export const PROGRAMS: Program[] = [
     duration: "2-Year Diploma",
     category: "Diploma",
     tuition: "$2,100",
-    tuitionUnit: "/ semester",
+    tuitionUnit: "Admission Fee",
     clinicalHours: "720 community hours",
     description:
       "Lady Health Visitor program focused on maternal, child, immunization, and preventive community healthcare across regional clinics.",

@@ -40,11 +40,11 @@ export default function AdmissionsOverviewSection() {
     eyebrow: "Spring 2027 Admissions",
     heading: "Seats Are Filling Fast",
     description:
-      "Explore our four nursing and midwifery programs, compare available places, and apply for the path that suits you.",
+      "Explore our five nursing and midwifery programs, compare available places, and ask about the path that suits you.",
     availablePlacesLabel: "places available",
     openPlacesLabel: "places still open",
     enrollmentLabel: "Enrollment open",
-    applyButtonLabel: "Apply for this program",
+    applyButtonLabel: "Ask About This Program",
     deadlinePrefix: "Apply by",
     deadlineDescription: "for priority scheduling and scholarship review.",
   });
@@ -135,7 +135,7 @@ export default function AdmissionsOverviewSection() {
 
                 <button
                   type="button"
-                  onClick={() => openApplyModal(program.code)}
+                  onClick={() => openApplyModal(`${program.code} — ${program.name}`)}
                   className="group mt-6 inline-flex items-center gap-2 self-start text-sm font-semibold text-[#B4233B] transition hover:text-[#8F1D32]"
                 >
                   {settings.applyButtonLabel}
