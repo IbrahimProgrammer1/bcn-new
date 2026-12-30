@@ -272,7 +272,7 @@
         "content": {
             "eyebrow": "Spring 2027 Admissions",
             "heading": "Seats Are Filling Fast",
-            "description": "Explore our five nursing and midwifery programs, compare available places, and ask about the path that suits you."
+            "description": "Explore our four nursing and midwifery programs, compare available places, and apply for the path that suits you."
         },
         "is_published": true,
         "sort_order": 0
@@ -284,8 +284,8 @@
         "content": {
             "code": "GBSN",
             "name": "Bachelor of Science in Nursing",
-            "openSeats": 40,
-            "totalSeats": 180
+            "openSeats": 120,
+            "totalSeats": 160
         },
         "is_published": true,
         "sort_order": 1
@@ -298,7 +298,7 @@
             "code": "CMW",
             "name": "Community Midwifery",
             "openSeats": 31,
-            "totalSeats": 110
+            "totalSeats": 50
         },
         "is_published": true,
         "sort_order": 2
@@ -310,8 +310,8 @@
         "content": {
             "code": "CNA",
             "name": "Certified Nursing Assistant",
-            "openSeats": 29,
-            "totalSeats": 90
+            "openSeats": 40,
+            "totalSeats": 50
         },
         "is_published": true,
         "sort_order": 3
@@ -323,8 +323,8 @@
         "content": {
             "code": "POST RN",
             "name": "Post-RN BSN Completion",
-            "openSeats": 25,
-            "totalSeats": 70
+            "openSeats": 35,
+            "totalSeats": 50
         },
         "is_published": true,
         "sort_order": 4
@@ -338,7 +338,7 @@
             "heading": "From First Lecture to",
             "highlightedHeading": "Bedside Leadership",
             "description": "Every student follows a structured four-stage clinical progression that bridges foundational sciences, high-fidelity simulation, and live hospital rotations.",
-            "actionLabel": "Ask About Clinical Training"
+            "actionLabel": "Download Curriculum"
         },
         "is_published": true,
         "sort_order": 0
@@ -353,7 +353,7 @@
             "title": "Foundational Sciences & Empathy",
             "description": "Master anatomy, physiology, microbiology, and patient-centered communication inside sunlit seminar studios with a 12:1 mentor ratio.",
             "hours": "280 Lab Hours",
-            "image": "/stitch/british_college_of_nursing/images/image_1.png"
+            "image": "media/gXTkzJhMeU24et6kyhNggSeHquGTfIB7qPDlpkv8.jpg"
         },
         "is_published": true,
         "sort_order": 1
@@ -361,14 +361,13 @@
     {
         "section": "clinical_pathway",
         "slug": "02",
-        "title": "Nightingale Simulation Annex",
+        "title": "Deep Technical Mastery of High Accuity Equipement",
         "content": {
             "step": "02",
             "phase": "Semester 3–4",
-            "title": "Nightingale Simulation Annex",
-            "description": "Rehearse neonatal resuscitation, ICU arrhythmia triage, and maternal emergencies on wireless telemetry mannequins before entering live wards.",
-            "hours": "400+ Sim Hours",
-            "image": "/stitch/british_college_of_nursing/images/image_2.png"
+            "title": "Deep Technical Mastery of High Accuity Equipement",
+            "description": "Tracking ECGs, arterial lines, capnography (EtCO₂), pulse oximetry, and preparing accurately dosed anesthetic, sedative, and emergency resuscitation drugs under supervision.",
+            "image": "media/g7jZCAobNH4Mpcg53FAUQs11x40I9SlsdTBVQJA3.jpg"
         },
         "is_published": true,
         "sort_order": 2
@@ -383,7 +382,7 @@
             "title": "Affiliated Hospital Rotations",
             "description": "Rotate through ICU, surgical, pediatric, and community maternity units across 14+ partner hospitals alongside dedicated preceptors.",
             "hours": "1,600+ Ward Hours",
-            "image": "/stitch/british_college_of_nursing/images/image_3.png"
+            "image": "media/6WHHO9ApYBgEwf89MBNgBqyAOJ2sSjW2p9MRiMJb.jpg"
         },
         "is_published": true,
         "sort_order": 3
@@ -398,10 +397,1383 @@
             "title": "Licensure & Clinical Leadership",
             "description": "Graduate prepared for national board exams and international licensing with a 98.4% first-attempt pass rate and 94% 30-day placement.",
             "hours": "98.4% Pass Rate",
-            "image": "/stitch/british_college_of_nursing_events/images/image_5.png"
+            "image": "media/Xwek0zsyJXFBZBjPvwbH9pb9ojFctwqMui2fDud7.jpg"
         },
         "is_published": true,
         "sort_order": 4
+    },
+    {
+        "section": "custom_pages",
+        "slug": "programs-curricula",
+        "title": "Programs & Curricula",
+        "content": {
+            "pageType": "standard",
+            "summary": "The students of **British College Nursing College** are provided with a stress less life at the campus. The total marks of each semester are divided into different modules, presentations and assignments so that the students may not get burdened under studies ",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "code": "",
+            "duration": "",
+            "track": "",
+            "clinicalFocus": "",
+            "applyButtonLabel": "",
+            "secondaryButtonLabel": "",
+            "secondaryButtonUrl": "",
+            "highlightsEyebrow": "",
+            "highlightsHeading": "",
+            "highlights": [],
+            "showAdmissionsCallout": true,
+            "admissionsHeading": "",
+            "admissionsText": "",
+            "admissionsButtonLabel": "",
+            "showRelatedCourses": true,
+            "relatedCourses": [],
+            "blocks": []
+        },
+        "is_published": true,
+        "sort_order": 1
+    },
+    {
+        "section": "custom_pages",
+        "slug": "sponsor-student",
+        "title": "Sponsor Student",
+        "content": {
+            "pageType": "standard",
+            "summary": "Sponsoring a student at the British College Nursing College is a rewarding commitment! It is a chance to lend moral and financial support to a young student whose life will be changed by this opportunity. In turn, as graduates of British College Nursing College, these young professionals will have an immeasurable impact on their country.\n\nSponsors are usually assigned a first year nursing student. British College Nursing College provides photos and student reports to sponsors during the training program. “Sponsored” students are actually representative of all British College Nursing College students who require financial aid. This means that if your student should leave British College Nursing College for any reason, your contributions will support another worthy recipient.\n\nIf your student leaves British College Nursing College) you will be given another student's name and photos, hopefully from the same class. We realize this can be disappointing if you or your organization has developed a bond with your student. In British College Nursing College there are even more obstacles to completing a 4-year degree, LHV, CMW and CNA. Of course you have the choice to discontinue your support at any time.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "code": "",
+            "duration": "",
+            "track": "",
+            "clinicalFocus": "",
+            "applyButtonLabel": "",
+            "secondaryButtonLabel": "",
+            "secondaryButtonUrl": "",
+            "highlightsEyebrow": "",
+            "highlightsHeading": "",
+            "highlights": [],
+            "showAdmissionsCallout": true,
+            "admissionsHeading": "",
+            "admissionsText": "",
+            "admissionsButtonLabel": "",
+            "showRelatedCourses": true,
+            "relatedCourses": [],
+            "blocks": []
+        },
+        "is_published": true,
+        "sort_order": 1
+    },
+    {
+        "section": "custom_pages",
+        "slug": "student-counseling",
+        "title": "STUDENT COUNSELING",
+        "content": {
+            "pageType": "standard",
+            "summary": "Student Counseling Services are provided at the departmental level regarding academics, personnel or group counseling, crisis assessment/ management, career exploration and professional training guidelines. Student counseling is also offered through the official mentoring program at the Departmental / Collegiate level. Student Counseling involves meeting with and seeking help from a trained professional who can help you identify your strengths, weaknesses and interests regarding academic/career matters and also offer emotional support and guidance. British College Nursing College wants all enrolled students to prosper in life and pursue the career of their interest. Thus, the students can count upon their Departmental Head or faculty members for guidance and mentorship.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "code": "",
+            "duration": "",
+            "track": "",
+            "clinicalFocus": "",
+            "applyButtonLabel": "",
+            "secondaryButtonLabel": "",
+            "secondaryButtonUrl": "",
+            "highlightsEyebrow": "",
+            "highlightsHeading": "",
+            "highlights": [],
+            "showAdmissionsCallout": true,
+            "admissionsHeading": "",
+            "admissionsText": "",
+            "admissionsButtonLabel": "",
+            "showRelatedCourses": true,
+            "relatedCourses": [],
+            "blocks": []
+        },
+        "is_published": true,
+        "sort_order": 1
+    },
+    {
+        "section": "custom_pages",
+        "slug": "student-affair-massage",
+        "title": "Student Affair Massage",
+        "content": {
+            "pageType": "standard",
+            "summary": "The field known as student affairs in higher education is made up of professionals dedicated to supporting the academic and personal development of individuals attending college or university.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "code": "",
+            "duration": "",
+            "track": "",
+            "clinicalFocus": "",
+            "applyButtonLabel": "",
+            "secondaryButtonLabel": "",
+            "secondaryButtonUrl": "",
+            "highlightsEyebrow": "",
+            "highlightsHeading": "",
+            "highlights": [],
+            "showAdmissionsCallout": true,
+            "admissionsHeading": "",
+            "admissionsText": "",
+            "admissionsButtonLabel": "",
+            "showRelatedCourses": true,
+            "relatedCourses": [],
+            "blocks": []
+        },
+        "is_published": true,
+        "sort_order": 1
+    },
+    {
+        "section": "custom_pages",
+        "slug": "mission-statement",
+        "title": "MISSION STATEMENT",
+        "content": {
+            "pageType": "standard",
+            "summary": "To develop a standardized benchmark for quality assurance in all the academic programs of the College, through continuous quality improvement, in order to develop and implement international practices of health education",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "code": "",
+            "duration": "",
+            "track": "",
+            "clinicalFocus": "",
+            "applyButtonLabel": "",
+            "secondaryButtonLabel": "",
+            "secondaryButtonUrl": "",
+            "highlightsEyebrow": "",
+            "highlightsHeading": "",
+            "highlights": [],
+            "showAdmissionsCallout": true,
+            "admissionsHeading": "",
+            "admissionsText": "",
+            "admissionsButtonLabel": "",
+            "showRelatedCourses": true,
+            "relatedCourses": [],
+            "blocks": []
+        },
+        "is_published": true,
+        "sort_order": 1
+    },
+    {
+        "section": "custom_pages",
+        "slug": "qec-objectives",
+        "title": "QEC Objectives",
+        "content": {
+            "pageType": "standard",
+            "summary": "Set up and maintain a system of quality assurance, objectively designed for all the stake holders of various programs at the college. Adhere to a “System of Self-Assessment”, as prescribed by Higher Education Commission of Pakistan, so as to bring uniformity in evaluation throughout the country. Develop standard procedures for academic audits, for the appraisal of the classrooms and teaching delivery. Safeguarding and upgrading educational standards to the international level. Promote the continual enhancement of the quality of teaching, learning opportunities, and related student support services. Seek collaboration in various fields of common interest with local and international bodies. Recommend measures for capacity building of faculty Implementation of Quality Management System (QMS) at various departmental levels of BIHS.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "code": "",
+            "duration": "",
+            "track": "",
+            "clinicalFocus": "",
+            "applyButtonLabel": "",
+            "secondaryButtonLabel": "",
+            "secondaryButtonUrl": "",
+            "highlightsEyebrow": "",
+            "highlightsHeading": "",
+            "highlights": [],
+            "showAdmissionsCallout": true,
+            "admissionsHeading": "",
+            "admissionsText": "",
+            "admissionsButtonLabel": "",
+            "showRelatedCourses": true,
+            "relatedCourses": [],
+            "blocks": []
+        },
+        "is_published": true,
+        "sort_order": 1
+    },
+    {
+        "section": "custom_pages",
+        "slug": "qec-quility-policy",
+        "title": "QEC Quility Policy",
+        "content": {
+            "pageType": "standard",
+            "summary": "The prime objectives of the Quality Enhancement Cell are to Set up and maintain a system of quality assurance, objectively designed for all the stake holders of various programs at the college. Adhere to a “System of Self-Assessment”, as prescribed by Higher Education Commission of Pakistan, so as to bring uniformity in evaluation throughout the country. Develop standard procedures for academic audits, for the appraisal of the classrooms and teaching delivery. Safeguarding and upgrading educational standards to the international level. Promote the continual enhancement of the quality of teaching, learning opportunities, and related student support services. Seek collaboration in various fields of common interest with local and international bodies. Recommend measures for capacity building of faculty and supporting staff, as appropriate with the Vice-Chancellor quality initiatives. Implementation of Quality Management System (QMS) at various departmental levels of BIHS.\n\n",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "code": "",
+            "duration": "",
+            "track": "",
+            "clinicalFocus": "",
+            "applyButtonLabel": "",
+            "secondaryButtonLabel": "",
+            "secondaryButtonUrl": "",
+            "highlightsEyebrow": "",
+            "highlightsHeading": "",
+            "highlights": [],
+            "showAdmissionsCallout": true,
+            "admissionsHeading": "",
+            "admissionsText": "",
+            "admissionsButtonLabel": "",
+            "showRelatedCourses": true,
+            "relatedCourses": [],
+            "blocks": []
+        },
+        "is_published": true,
+        "sort_order": 1
+    },
+    {
+        "section": "custom_pages",
+        "slug": "committees",
+        "title": "Committees",
+        "content": {
+            "pageType": "standard",
+            "eyebrow": "Quality Enhancement Cell · Governance",
+            "summary": "British College of Nursing maintains eight standing institutional committees under its governance and Quality Enhancement Cell (QEC) framework. Bringing together college leadership, program coordinators, nursing faculty, and administration, each three-member panel ensures accountability across academic standards, examination integrity, student welfare, and transparent admissions.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "Committees",
+            "heroImage": "",
+            "videoUrl": "",
+            "blocks": [
+                {
+                    "type": "stats_strip",
+                    "heading": "",
+                    "stats": [
+                        {
+                            "label": "Standing Bodies",
+                            "value": "8 Institutional Committees"
+                        },
+                        {
+                            "label": "Panel Structure",
+                            "value": "3-Member Oversight Panels"
+                        },
+                        {
+                            "label": "Representation",
+                            "value": "Leadership, Coordinators & Faculty"
+                        }
+                    ]
+                },
+                {
+                    "type": "committee",
+                    "eyebrow": "Committee 01 · Academic Standards",
+                    "icon": "academic",
+                    "heading": "Academic Committee",
+                    "body": "Oversees academic quality, curriculum implementation, instructional standards, and student progression across nursing degree and diploma programs.",
+                    "members": [
+                        {
+                            "designation": "Principal",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Program Coordinator (LHV & Midwifery)",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Program Coordinator (GBSN)",
+                            "role": "Member"
+                        }
+                    ]
+                },
+                {
+                    "type": "committee",
+                    "eyebrow": "Committee 02 · Campus Dignity & Safety",
+                    "icon": "shield",
+                    "heading": "Harassment Committee",
+                    "body": "Upholds a safe, respectful, and dignified learning environment with confidential reporting channels and fair grievance resolution.",
+                    "members": [
+                        {
+                            "designation": "Director",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Principal",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Program Coordinator (GBSN)",
+                            "role": "Member"
+                        }
+                    ]
+                },
+                {
+                    "type": "committee",
+                    "eyebrow": "Committee 03 · Student Athletics & Wellness",
+                    "icon": "sports",
+                    "heading": "Sports Committee",
+                    "body": "Coordinates student athletic events, physical wellness activities, and inter-cohort sports competitions on campus.",
+                    "members": [
+                        {
+                            "designation": "Principal",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Nursing Faculty",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Program Coordinator",
+                            "role": "Member"
+                        }
+                    ]
+                },
+                {
+                    "type": "committee",
+                    "eyebrow": "Committee 04 · Dining & Hygiene Oversight",
+                    "icon": "dining",
+                    "heading": "Mess Committee",
+                    "body": "Monitors campus dining hygiene, nutritional balance, food service quality, and regular student feedback.",
+                    "members": [
+                        {
+                            "designation": "Principal",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Nursing Faculty",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Program Coordinator (LHV & Midwifery)",
+                            "role": "Member"
+                        }
+                    ]
+                },
+                {
+                    "type": "committee",
+                    "eyebrow": "Committee 05 · Assessment & Examination Integrity",
+                    "icon": "exams",
+                    "heading": "Controller of Examinations",
+                    "body": "Supervises examination conduct, clinical practical evaluations, assessment scheduling, and transparent result administration.",
+                    "members": [
+                        {
+                            "designation": "Principal",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Vice Principal",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Nursing Faculty",
+                            "role": "Member"
+                        }
+                    ]
+                },
+                {
+                    "type": "committee",
+                    "eyebrow": "Committee 06 · Faculty & Staff Appointments",
+                    "icon": "recruitment",
+                    "heading": "Recruitment Committee",
+                    "body": "Conducts merit-based evaluation and selection of qualified nursing educators, clinical instructors, and administrative staff.",
+                    "members": [
+                        {
+                            "designation": "Principal",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Nursing Faculty",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Program Coordinator (LHV & Midwifery)",
+                            "role": "Member"
+                        }
+                    ]
+                },
+                {
+                    "type": "committee",
+                    "eyebrow": "Committee 07 · Campus Culture & Student Life",
+                    "icon": "social",
+                    "heading": "Recreational / Social Committee",
+                    "body": "Plans institutional celebrations, orientation welcomes, cultural events, and student social engagement activities.",
+                    "members": [
+                        {
+                            "designation": "Vice Principal",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Nursing Faculty",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Administrator",
+                            "role": "Member"
+                        }
+                    ]
+                },
+                {
+                    "type": "committee",
+                    "eyebrow": "Committee 08 · Admissions & Merit Review",
+                    "icon": "selection",
+                    "heading": "Selection Committee",
+                    "body": "Reviews applicant credentials, entrance interviews, and merit lists to ensure fair and transparent student admissions.",
+                    "members": [
+                        {
+                            "designation": "Principal",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Vice Principal",
+                            "role": "Member"
+                        },
+                        {
+                            "designation": "Program Coordinator (GBSN)",
+                            "role": "Member"
+                        }
+                    ]
+                },
+                {
+                    "type": "callout",
+                    "variant": "purple",
+                    "heading": "Quality Enhancement Cell (QEC) Coordination",
+                    "body": "All standing committees report periodic academic, welfare, and operational reviews through the British College of Nursing governance framework to support continuous institutional improvement.",
+                    "items": [],
+                    "linkLabel": "View Accreditations & Affiliations",
+                    "linkUrl": "/#accreditation"
+                }
+            ]
+        },
+        "is_published": true,
+        "sort_order": 5
+    },
+    {
+        "section": "custom_pages",
+        "slug": "one-year-lab-technician-certification",
+        "title": "One-Year Lab Technician Certification",
+        "content": {
+            "pageType": "course",
+            "code": "LAB · 1-YR",
+            "duration": "1-Year Certification",
+            "track": "One Year Technician Certification",
+            "clinicalFocus": "Diagnostic Pathology & Specimen Analysis",
+            "summary": "A career as a Medical Laboratory Technician is one of the fastest-growing and most stable pathways in allied health sciences. Working behind the scenes with microscopes, automated analyzers, and diagnostic specimens, laboratory technicians generate the accurate clinical data doctors rely on every day to diagnose, monitor, and treat patients.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Fast Entry into the Workforce",
+                    "description": "Complete practical laboratory training in twelve months and transition quickly into paid diagnostic roles across hospitals and pathology clinics."
+                },
+                {
+                    "title": "High Job Demand & Stability",
+                    "description": "Routine blood work, microbiology testing, and diagnostic screening remain essential services in every modern hospital and community clinic."
+                },
+                {
+                    "title": "Strong Career Growth & International Opportunities",
+                    "description": "Gain foundational laboratory competency that supports progression into senior technologist roles and allied health opportunities abroad."
+                },
+                {
+                    "title": "Opportunity for Entrepreneurship",
+                    "description": "Build the operational and quality-control knowledge needed to support or manage independent sample-collection points and diagnostic centers."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Laboratory Skills",
+                    "items": [
+                        "Safe phlebotomy, specimen collection, labeling, preservation, and pre-analytical sample preparation.",
+                        "Foundational hematology, clinical pathology, urinalysis, and routine biochemistry testing procedures.",
+                        "Microscope handling, slide staining, centrifugation, and daily calibration of diagnostic laboratory analyzers.",
+                        "Laboratory biosafety, infection prevention, sterilization protocols, and accurate diagnostic record reporting."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Hospital pathology departments and inpatient diagnostic laboratories.",
+                        "Independent diagnostic networks, reference laboratories, and blood banks.",
+                        "Outpatient medical centers, community clinics, and public health screening units."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "two-year-diploma-in-medical-laboratory-technology-mlt-lab-technician",
+                "one-year-icu-technician-certification",
+                "one-year-operation-theater-ot-technician-course"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 10
+    },
+    {
+        "section": "custom_pages",
+        "slug": "one-year-icu-technician-certification",
+        "title": "One-Year ICU Technician Certification",
+        "content": {
+            "pageType": "course",
+            "code": "ICU · 1-YR",
+            "duration": "1-Year Certification",
+            "track": "One Year Technician Certification",
+            "clinicalFocus": "Critical Care & Life-Support Monitoring",
+            "summary": "The One-Year ICU Technician Certification (Intensive Care Unit / Critical Care Technician program) is a specialized, fast-track qualification that trains you to work alongside physicians and critical care nurses in high-dependency and life-support hospital environments. Students learn to prepare, monitor, and maintain essential bedside equipment for acutely ill patients.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Fast Entry into High-Demand Critical Care",
+                    "description": "Develop focused intensive-care technical readiness within one year to support busy medical, surgical, and cardiac ICUs."
+                },
+                {
+                    "title": "Hands-On Mastery of Life-Support Technology",
+                    "description": "Train directly with multiparameter patient monitors, infusion pumps, airway equipment, defibrillators, and ventilator circuits."
+                },
+                {
+                    "title": "Diverse Hospital & Acute Care Job Opportunities",
+                    "description": "Qualify for technical support roles across intensive care units, high-dependency units (HDUs), coronary care units, and emergency resuscitation bays."
+                },
+                {
+                    "title": "Strong Stepping Stone for Further Qualifications",
+                    "description": "Build clinical confidence in acute hospital care before advancing into two-year ICU & Anesthesia diplomas or specialized allied health degrees."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Critical Care Skills",
+                    "items": [
+                        "Continuous bedside monitoring of ECG, oxygen saturation, blood pressure, and respiratory parameters.",
+                        "Setup, circuit checks, humidification, and sterile maintenance of mechanical ventilators and oxygen delivery systems.",
+                        "Assisting critical care teams during airway management, suctioning, arterial blood gas (ABG) handling, and code responses.",
+                        "Strict ICU infection control, equipment decontamination, and emergency crash-cart readiness."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Medical, surgical, and neuro-intensive care units in tertiary hospitals.",
+                        "Coronary Care Units (CCU), High-Dependency Units (HDU), and trauma stabilization wards.",
+                        "Post-operative recovery suites and acute respiratory support teams."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "two-year-diploma-in-icu-anesthesia",
+                "one-year-operation-theater-ot-technician-course",
+                "one-year-emergency-medical-technician-emt-course"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 11
+    },
+    {
+        "section": "custom_pages",
+        "slug": "one-year-nurse-aid-nursing-assistant-course",
+        "title": "One-Year Nurse Aid / Nursing Assistant Course",
+        "content": {
+            "pageType": "course",
+            "summary": "The One-Year Nurse Aid / Nursing Assistant Course—offered in Pakistan as a hospital-based clinical certificate track—is a fast-track, practical program that trains you to provide essential, compassionate bedside care under the supervision of registered nurses and doctors across hospital wards and clinical care settings.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "code": "NA · 1-YR",
+            "duration": "1-Year Certification",
+            "track": "One Year Technician Certification",
+            "clinicalFocus": "Bedside Patient Care, Vital Monitoring & Ward Support",
+            "applyButtonLabel": "",
+            "secondaryButtonLabel": "",
+            "secondaryButtonUrl": "",
+            "highlightsEyebrow": "",
+            "highlightsHeading": "",
+            "highlights": [
+                {
+                    "title": "Fast Entry into Bedside Patient Care",
+                    "description": "Complete focused clinical training in twelve months and transition quickly into active patient-support roles across hospitals and clinics."
+                },
+                {
+                    "title": "Hands-On Core Nursing & Patient Support Skills",
+                    "description": "Build everyday confidence in vital signs monitoring, patient hygiene, safe positioning and mobility, wound-care assistance, and infection control."
+                },
+                {
+                    "title": "Wide Range of Employment Settings",
+                    "description": "Work across general and specialty hospital wards, maternity units, outpatient clinics, rehabilitation centers, and supervised home-healthcare services."
+                },
+                {
+                    "title": "Practical Stepping Stone Toward Nursing Qualifications",
+                    "description": "Gain real hospital ward experience and clinical familiarity that prepares you for advancing into two-year CNA, LHV, CMW diplomas or BSN degrees."
+                }
+            ],
+            "showAdmissionsCallout": true,
+            "admissionsHeading": "",
+            "admissionsText": "",
+            "admissionsButtonLabel": "",
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "18-months-health-technician",
+                "one-year-pediatric-technician-course",
+                "one-year-icu-technician-certification"
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Bedside Care Skills",
+                    "body": "",
+                    "items": [
+                        "Accurate measurement and charting of temperature, pulse, respiration, blood pressure, oxygen saturation, and fluid intake/output.",
+                        "Daily bedside patient care including safe transfer and ambulation, positioning, pressure-sore prevention, feeding assistance, and personal hygiene.",
+                        "Ward infection prevention, hand-hygiene compliance, linen and equipment sanitization, and clean dressing-tray preparation.",
+                        "Assisting registered nurses and physicians during ward rounds, patient admissions, specimen transport, and basic first-aid response."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Inpatient medical, surgical, and maternity wards in public and private hospitals.",
+                        "Outpatient polyclinics, day-care procedure units, and physical rehabilitation centers.",
+                        "Supervised elderly and home-health nursing support, with a clear foundation for formal nursing diplomas."
+                    ]
+                }
+            ]
+        },
+        "is_published": true,
+        "sort_order": 11
+    },
+    {
+        "section": "custom_pages",
+        "slug": "one-year-pediatric-technician-course",
+        "title": "One-Year Pediatric Technician Course",
+        "content": {
+            "pageType": "course",
+            "code": "PED · 1-YR",
+            "duration": "1-Year Certification",
+            "track": "One Year Technician Certification",
+            "clinicalFocus": "Child, Infant & Adolescent Clinical Care",
+            "summary": "The One-Year Pediatric Technician Course—affiliated with provincial bodies such as the Sindh Medical Faculty or offered as a specialized certification in pediatric healthcare—is a fast-track program designed to train allied health professionals in the attentive clinical care of newborns, infants, children, and adolescents across outpatient and inpatient settings.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Fast Entry into a Specialized Field",
+                    "description": "Gain targeted pediatric care training in twelve months, preparing you for child-focused clinical teams right after completion."
+                },
+                {
+                    "title": "Strong Job Opportunities in Dedicated Child-Care Settings",
+                    "description": "Meet the steady staffing needs of children’s hospitals, pediatric wards, maternity-child centers, and immunization clinics."
+                },
+                {
+                    "title": "Hands-On Pediatric Clinical Skills",
+                    "description": "Learn age-specific vital sign assessment, growth monitoring, gentle clinical assistance, and family-centered patient communication."
+                },
+                {
+                    "title": "High Demand & Career Stability",
+                    "description": "Maternal and child healthcare remains a top clinical priority across both public healthcare networks and private specialty hospitals."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Pediatric Competencies",
+                    "items": [
+                        "Age-appropriate vital sign measurement, anthropometric growth tracking, and nutritional screening for infants and children.",
+                        "Assisting pediatricians and nurses with nebulization, oxygen therapy, immunization schedules, and gentle specimen collection.",
+                        "Preparation and maintenance of pediatric ward equipment, phototherapy units, and emergency resuscitation supplies.",
+                        "Infection prevention, child safety protocols, and compassionate support for parents and caregivers."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Dedicated children’s hospitals and general hospital pediatric wards.",
+                        "Pediatric emergency departments, outpatient child-health clinics, and vaccination centers.",
+                        "Maternal and child health (MCH) programs and community healthcare organizations."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "one-year-nicu-neonatal-intensive-care-unit-technician-course",
+                "18-months-health-technician",
+                "one-year-icu-technician-certification"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 12
+    },
+    {
+        "section": "custom_pages",
+        "slug": "one-year-operation-theater-ot-technician-course",
+        "title": "One-Year Operation Theater (OT) Technician Course",
+        "content": {
+            "pageType": "course",
+            "code": "OT · 1-YR",
+            "duration": "1-Year Certification",
+            "track": "One Year Technician Certification",
+            "clinicalFocus": "Surgical Suite Preparation & Sterile Assistance",
+            "summary": "The One-Year Operation Theater (OT) Technician Course—typically offered as a one-year program affiliated with provincial bodies such as the Sindh Medical Faculty—is a fast-track, hands-on qualification that trains you to work inside surgical suites alongside surgeons, anesthesiologists, and perioperative nurses throughout pre-, intra-, and post-operative procedures.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Essential Hands-On Surgical & Technical Skills",
+                    "description": "Master surgical instrument handling, autoclave sterilization, operating table positioning, and aseptic theater preparation."
+                },
+                {
+                    "title": "Strong Job Opportunities Across Healthcare Settings",
+                    "description": "Every surgical hospital, day-surgery center, and maternity theater relies on trained OT technicians to keep procedures running safely."
+                },
+                {
+                    "title": "High Career Value & Abroad Prospects",
+                    "description": "Build practical perioperative experience valued by major private hospitals locally and healthcare employers internationally."
+                },
+                {
+                    "title": "Strong Stepping Stone for Further Studies",
+                    "description": "Establish a solid surgical foundation for advanced diplomas in anesthesia, surgical technology, or critical care."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Perioperative Skills",
+                    "items": [
+                        "Aseptic technique, surgical scrubbing, gowning, gloving, and sterile field maintenance inside the operating room.",
+                        "Identification, counting, autoclave sterilization, and layout of general and specialty surgical instruments.",
+                        "Operation and routine checks of OT lights, suction apparatus, electrocautery units, and anesthesia support equipment.",
+                        "Safe patient transfer, surgical positioning, specimen labeling, and post-operative theater turnover protocols."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "General, orthopedic, cardiac, and obstetric operating theaters in multi-specialty hospitals.",
+                        "Outpatient surgical centers, endoscopy suites, and trauma operating rooms.",
+                        "Central Sterile Services Departments (CSSD) and surgical supply units."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "two-year-diploma-in-icu-anesthesia",
+                "one-year-icu-technician-certification",
+                "one-year-emergency-medical-technician-emt-course"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 13
+    },
+    {
+        "section": "custom_pages",
+        "slug": "one-year-nicu-neonatal-intensive-care-unit-technician-course",
+        "title": "One-Year NICU (Neonatal Intensive Care Unit) Technician Course",
+        "content": {
+            "pageType": "course",
+            "code": "NICU · 1-YR",
+            "duration": "1-Year Certification",
+            "track": "One Year Technician Certification",
+            "clinicalFocus": "Neonatal Life-Support & Incubator Care",
+            "summary": "The One-Year NICU (Neonatal Intensive Care Unit) Technician Course is a specialized, fast-track program designed to train healthcare technicians in the life-support environment and delicate clinical care required for premature, low-birth-weight, and critically ill newborns. Students learn precise equipment handling and strict infection-control standards essential to neonatal wards.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Mastery of Specialized Neonatal Equipment",
+                    "description": "Gain practical proficiency with infant incubators, radiant warmers, phototherapy lamps, neonatal monitors, and CPAP circuits."
+                },
+                {
+                    "title": "Strong Job Opportunities in Dedicated Units",
+                    "description": "Maternity hospitals, tertiary medical centers, and specialized children’s units actively seek technicians trained specifically for neonatal care."
+                },
+                {
+                    "title": "High Career Value & Niche Demand",
+                    "description": "Stand out in the allied health job market with focused technical expertise in one of hospital medicine’s most delicate specialties."
+                },
+                {
+                    "title": "Strong Stepping Stone for Further Qualifications",
+                    "description": "Create a strong clinical base for continuing into advanced pediatric, critical care, or nursing qualifications."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Neonatal Care Skills",
+                    "items": [
+                        "Thermal regulation, humidity control, and sterile cleaning of neonatal incubators and radiant warmers.",
+                        "Continuous monitoring of neonatal heart rate, respiratory effort, temperature, and pulse oximetry.",
+                        "Technical setup and maintenance of phototherapy units, syringe infusion pumps, and non-invasive neonatal respiratory support.",
+                        "Strict neonatal hand-hygiene, isolation protocols, and assisting clinicians during newborn stabilization."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Level II and Level III Neonatal Intensive Care Units (NICUs) in tertiary hospitals.",
+                        "Maternity and obstetric hospitals, special-care baby units, and labor-room resuscitation bays.",
+                        "Dedicated children’s hospitals and perinatal referral centers."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "one-year-pediatric-technician-course",
+                "one-year-icu-technician-certification",
+                "two-year-diploma-in-icu-anesthesia"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 14
+    },
+    {
+        "section": "custom_pages",
+        "slug": "one-year-emergency-medical-technician-emt-course",
+        "title": "One-Year Emergency Medical Technician (EMT) Course",
+        "content": {
+            "pageType": "course",
+            "code": "EMT · 1-YR",
+            "duration": "1-Year Certification",
+            "track": "One Year Technician Certification",
+            "clinicalFocus": "Pre-Hospital Trauma, Triage & Emergency Response",
+            "summary": "The One-Year Emergency Medical Technician (EMT) Course—typically offered under SBTE-aligned curricula or recognized allied health institutes—is a fast-track, skills-focused program designed to train frontline responders in pre-hospital emergency care, rapid patient assessment, trauma stabilization, and ambulance operations.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Fast Entry into Frontline Healthcare",
+                    "description": "Move directly into active emergency response and hospital triage roles within one year of intensive, scenario-based training."
+                },
+                {
+                    "title": "Hands-On Life-Saving & Trauma Skills",
+                    "description": "Practice Basic Life Support (BLS), CPR, airway management, hemorrhage control, fracture splinting, and spinal immobilization."
+                },
+                {
+                    "title": "Diverse Employment Opportunities",
+                    "description": "Work across rescue and ambulance services, hospital emergency departments, industrial medical posts, and disaster-response teams."
+                },
+                {
+                    "title": "High Practical Value & Readiness",
+                    "description": "Develop calm decision-making, structured patient handover skills, and operational readiness under real-world emergency pressure."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Emergency Competencies",
+                    "items": [
+                        "Primary and secondary patient assessment, vital sign triage, and rapid recognition of medical and cardiac emergencies.",
+                        "Cardiopulmonary resuscitation (CPR), automated external defibrillator (AED) use, oxygen administration, and basic airway adjuncts.",
+                        "Trauma care including bleeding control, wound dressing, burn management, splinting, and safe stretcher extrication.",
+                        "Ambulance equipment readiness, emergency radio/handover communication, and mass-casualty triage principles."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Public and private emergency ambulance networks and rescue services.",
+                        "Hospital Accident & Emergency (A&E) departments and trauma reception units.",
+                        "Corporate, airport, industrial, and Remote-Site occupational health teams."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "one-year-icu-technician-certification",
+                "one-year-operation-theater-ot-technician-course",
+                "18-months-health-technician"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 15
+    },
+    {
+        "section": "custom_pages",
+        "slug": "18-months-health-technician",
+        "title": "18-Months Health Technician",
+        "content": {
+            "pageType": "course",
+            "code": "HT · 18-MO",
+            "duration": "18-Month Diploma",
+            "track": "One Year Technician Certification",
+            "clinicalFocus": "Primary Healthcare, Clinical Support & Community Medicine",
+            "summary": "The 18-Months Health Technician program—commonly affiliated with regulatory bodies such as the Sindh Medical Faculty and provincial medical faculties—is one of the most practical and comprehensive pathways into Pakistan’s primary and clinical healthcare sector. It combines classroom medical sciences with broad outpatient, ward, and community-health training.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Fast-Track Entry into the Workforce",
+                    "description": "Graduate job-ready in eighteen months with versatile clinical competencies suited to both urban hospitals and community clinics."
+                },
+                {
+                    "title": "Broad Government & Primary Healthcare Scope",
+                    "description": "Aligns with allied health staffing needs across Basic Health Units (BHUs), Rural Health Centers (RHCs), dispensaries, and public health initiatives."
+                },
+                {
+                    "title": "Private Hospitals, Clinics & NGOs",
+                    "description": "Qualify for clinical assistant, outpatient coordinator, and field health worker positions across private healthcare networks and non-profits."
+                },
+                {
+                    "title": "Well-Rounded Clinical Skills",
+                    "description": "Gain balanced practical training across first aid, vital assessments, safe medication dispensing support, wound care, and immunization."
+                },
+                {
+                    "title": "Stepping Stone for Higher Qualifications",
+                    "description": "Build a recognized allied health foundation that supports ongoing specialization in nursing, public health, or medical technologies."
+                },
+                {
+                    "title": "Self-Employment & Community Impact",
+                    "description": "Serve local neighborhoods through preventive health education, maternal-child outreach, and supervised primary-care support."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Clinical Competencies",
+                    "items": [
+                        "Patient intake, medical history recording, vital signs assessment, and basic outpatient triage.",
+                        "First aid, aseptic wound dressing, IV/injection assistance under clinical supervision, and emergency stabilization.",
+                        "Community immunization support, maternal-child health promotion, and infectious disease prevention.",
+                        "Basic pharmacy/dispensary organization, sterilization procedures, and clinic record management."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Primary healthcare centers, Basic Health Units (BHUs), and community dispensaries.",
+                        "Private hospitals, polyclinics, and general-practice medical centers.",
+                        "NGO public-health outreach programs, vaccination drives, and relief clinics."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "one-year-emergency-medical-technician-emt-course",
+                "one-year-lab-technician-certification",
+                "one-year-pediatric-technician-course"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 16
+    },
+    {
+        "section": "custom_pages",
+        "slug": "two-year-imaging-radiology-course",
+        "title": "Two-Year Imaging & Radiology Course",
+        "content": {
+            "pageType": "course",
+            "code": "RAD · 2-YR",
+            "duration": "2-Year Diploma",
+            "track": "2 Years Technician Certification",
+            "clinicalFocus": "Diagnostic Radiography & Multi-Modality Imaging",
+            "summary": "The Two-Year Imaging & Radiology Course—offered as a Diploma in Radiography & Imaging Technology through provincial bodies such as the Sindh Medical Faculty and structured at the F.Sc Medical Technology level—is a comprehensive, career-oriented program that trains you to operate diagnostic imaging equipment safely and support radiologists across hospital imaging departments.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Training Across Multiple Imaging Modalities",
+                    "description": "Build strong foundations in conventional digital X-ray positioning while gaining exposure to fluoroscopy, CT, MRI, and ultrasound workflows."
+                },
+                {
+                    "title": "Strong & Stable Job Opportunities",
+                    "description": "Diagnostic imaging is indispensable to emergency trauma, orthopedics, internal medicine, and surgery across every hospital and diagnostic center."
+                },
+                {
+                    "title": "High Demand Locally & Abroad",
+                    "description": "Two-year radiography diplomas carry strong employability in major healthcare networks in Pakistan as well as Gulf and international markets."
+                },
+                {
+                    "title": "Clear Pathway to Higher Degrees",
+                    "description": "Provides academic and technical preparation for advancing into BS Medical Imaging Technology (MIT) or specialized modality certifications."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Imaging Competencies",
+                    "items": [
+                        "Radiographic anatomy, accurate patient positioning, and exposure selection for chest, skeletal, and abdominal X-ray studies.",
+                        "Digital radiography (DR/CR) image acquisition, PACS archiving, and image-quality evaluation.",
+                        "Radiation physics, ALARA radiation protection standards, lead shielding, and personal dosimetry compliance.",
+                        "Patient preparation, contrast-study assistance, and workflow coordination in CT and MRI suites."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Hospital radiology and diagnostic imaging departments.",
+                        "Standalone diagnostic centers, trauma imaging units, and orthopedic clinics.",
+                        "Mobile radiography services and specialized interventional suites."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "one-year-ultrasound-course",
+                "two-year-diploma-in-medical-laboratory-technology-mlt-lab-technician",
+                "two-year-diploma-in-icu-anesthesia"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 20
+    },
+    {
+        "section": "custom_pages",
+        "slug": "two-year-diploma-in-icu-anesthesia",
+        "title": "Two-Year Diploma in ICU & Anesthesia",
+        "content": {
+            "pageType": "course",
+            "code": "ICU-ANES · 2-YR",
+            "duration": "2-Year Diploma",
+            "track": "2 Years Technician Certification",
+            "clinicalFocus": "Anesthesia Technology & Critical Care Life Support",
+            "summary": "The Two-Year Diploma in ICU & Anesthesia—affiliated with provincial medical faculties such as the Sindh Medical Faculty or Punjab Medical Faculty—is an advanced, dual-track allied health program. It trains you to manage high-acuity life-support and monitoring systems both inside the operating theater during surgery and in intensive care units during post-operative recovery and critical illness.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Dual Specialization & Wider Job Eligibility",
+                    "description": "Qualify simultaneously for anesthesia technician roles in surgical suites and critical care technician roles in hospital ICUs."
+                },
+                {
+                    "title": "Deep Technical Mastery of High-Acuity Equipment",
+                    "description": "Gain two years of structured training on anesthesia workstations, vaporizers, mechanical ventilators, invasive monitors, and airway carts."
+                },
+                {
+                    "title": "Stronger Career Standing & Earning Potential",
+                    "description": "A full two-year dual diploma commands greater clinical responsibility and stronger compensation than single-area short certificates."
+                },
+                {
+                    "title": "Academic Equivalence & Clear Progression",
+                    "description": "Establishes a respected allied-health qualification for career progression into BS Anesthesia, Critical Care Sciences, or senior technologist posts."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Dual-Track Competencies",
+                    "items": [
+                        "Pre-anesthesia machine checkout, gas-line verification, breathing circuit assembly, and anesthetic workstation maintenance.",
+                        "Assisting anesthesiologists with airway intubation equipment, spinal/epidural trays, and intraoperative hemodynamic monitoring.",
+                        "Advanced ICU ventilator management, arterial blood gas interpretation support, infusion titration checks, and post-anesthesia recovery care.",
+                        "Emergency resuscitation readiness, difficult-airway cart organization, and strict perioperative infection control."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Hospital operating theaters and Post-Anesthesia Care Units (PACU).",
+                        "Surgical, Cardiac, and Medical Intensive Care Units (SICU / CICU / MICU).",
+                        "Trauma centers, pain-management clinics, and emergency resuscitation departments."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "one-year-icu-technician-certification",
+                "one-year-operation-theater-ot-technician-course",
+                "two-year-imaging-radiology-course"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 21
+    },
+    {
+        "section": "custom_pages",
+        "slug": "two-year-diploma-in-dental-hygiene",
+        "title": "Two-Year Diploma in Dental Hygiene",
+        "content": {
+            "pageType": "course",
+            "code": "DH · 2-YR",
+            "duration": "2-Year Diploma",
+            "track": "2 Years Technician Certification",
+            "clinicalFocus": "Preventive Oral Healthcare & Clinical Dental Support",
+            "summary": "The Two-Year Diploma in Dental Hygiene—offered as an F.Sc Dental Hygiene / Dental Hygienic Technology equivalent track under recognized boards and provincial medical faculties—trains you to become a preventive oral healthcare specialist working directly alongside dental surgeons. Students combine chairside clinical assistance with patient-focused periodontal and preventive dental care.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Fast Entry into Dentistry Without a Full BDS Degree",
+                    "description": "Begin practicing in modern dental clinics and hospital maxillofacial units within two years of focused clinical education."
+                },
+                {
+                    "title": "Hands-On Preventive & Clinical Skills",
+                    "description": "Develop practical competency in ultrasonic scaling, polishing, dental radiography, chairside instrumentation, and cross-infection control."
+                },
+                {
+                    "title": "Growing Demand & Low Competition in Pakistan",
+                    "description": "Modern private dental practices and hospital dental departments increasingly seek formally trained dental hygienists rather than untrained assistants."
+                },
+                {
+                    "title": "Strong Pathway to Higher Education & Abroad Prospects",
+                    "description": "Creates a strong foundation for advancing into undergraduate dental technology/hygiene degrees and allied dental roles internationally."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Dental Hygiene Skills",
+                    "items": [
+                        "Oral health assessment, plaque and calculus charting, ultrasonic scaling, tooth polishing, and fluoride/sealant application.",
+                        "Dental chairside assistance, four-handed dentistry workflows, impression mixing, and dental material preparation.",
+                        "Intraoral and panoramic dental X-ray positioning, sensor handling, and radiation safety.",
+                        "Autoclave sterilization of dental handpieces and instruments, operatory disinfection, and patient oral-hygiene education."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Private dental practices, orthodontic clinics, and cosmetic dentistry centers.",
+                        "Hospital dental and oral-maxillofacial surgery departments.",
+                        "School and community preventive oral-health programs."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "two-year-diploma-in-medical-laboratory-technology-mlt-lab-technician",
+                "two-year-imaging-radiology-course",
+                "18-months-health-technician"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 22
+    },
+    {
+        "section": "custom_pages",
+        "slug": "two-year-diploma-in-medical-laboratory-technology-mlt-lab-technician",
+        "title": "Two-Year Diploma in Medical Laboratory Technology (MLT / Lab Technician)",
+        "content": {
+            "pageType": "course",
+            "code": "MLT · 2-YR",
+            "duration": "2-Year Diploma",
+            "track": "2 Years Technician Certification",
+            "clinicalFocus": "Comprehensive Clinical Pathology, Microbiology & Blood Banking",
+            "summary": "The Two-Year Diploma in Medical Laboratory Technology (MLT / Lab Technician)—affiliated with provincial bodies such as the Sindh Medical Faculty—is one of the most versatile and respected allied health qualifications. Across two years of deeper laboratory rotations, it trains you to perform and quality-check the diagnostic investigations physicians rely on to detect, diagnose, and monitor disease.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Broad, Hands-On Diagnostic Training",
+                    "description": "Cover full multi-department rotations across hematology, clinical biochemistry, microbiology, histopathology, serology, and blood banking."
+                },
+                {
+                    "title": "Wide & Stable Job Opportunities",
+                    "description": "Two-year MLT diploma holders qualify for established technologist and senior technician posts in public and private healthcare institutions."
+                },
+                {
+                    "title": "High Demand & Strong Scope for Growth",
+                    "description": "Expanding diagnostic networks, molecular testing labs, and hospital pathology services offer steady long-term career advancement."
+                },
+                {
+                    "title": "Clear Pathway to Higher Degrees",
+                    "description": "Provides a strong academic bridge toward BS Medical Laboratory Technology (BS MLT) and specialized diagnostic certifications."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Multi-Lab Competencies",
+                    "items": [
+                        "Hematology, coagulation studies, blood grouping, cross-matching, and safe blood-bank transfusion procedures.",
+                        "Clinical chemistry assays, electrolyte/enzyme profiling, immunoassay operation, and internal quality-control tracking.",
+                        "Bacteriological culture media preparation, staining techniques, microscopy, and antimicrobial sensitivity workflows.",
+                        "Histopathology tissue processing basics, laboratory information system (LIS) reporting, and biosafety compliance."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Tertiary hospital pathology laboratories and regional blood banks.",
+                        "National diagnostic laboratory chains and specialized molecular/PCR testing centers.",
+                        "Research laboratories, public-health surveillance units, and diagnostic equipment firms."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "one-year-lab-technician-certification",
+                "two-year-imaging-radiology-course",
+                "two-year-diploma-in-icu-anesthesia"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 23
+    },
+    {
+        "section": "custom_pages",
+        "slug": "six-month-ultrasound-course",
+        "title": "Six-Month Ultrasound Course",
+        "content": {
+            "pageType": "course",
+            "code": "USG · 6-MO",
+            "duration": "6-Month Certificate",
+            "track": "Ultrasound Courses",
+            "clinicalFocus": "Foundational Sonography & Scanning Protocols",
+            "summary": "The Six-Month Ultrasound Course—offered as a focused certificate in Basic Medical Ultrasound and Sonography—is a practical short training program that introduces healthcare workers and allied health students to diagnostic ultrasound physics, machine knobology, probe handling, and standard abdominal and pelvic scanning protocols.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Very Fast Skill Acquisition",
+                    "description": "Build practical familiarity with ultrasound systems, image optimization, and patient preparation in just six months."
+                },
+                {
+                    "title": "Hands-On Mastery of Diagnostic Imaging Basics",
+                    "description": "Learn transducer selection, acoustic window orientation, depth/gain tuning, and recognition of normal sonographic anatomy."
+                },
+                {
+                    "title": "Strong Career & Clinical Value",
+                    "description": "Adds an immediately useful diagnostic-support skill set for nurses, midwives, clinical technicians, and diagnostic clinic staff."
+                },
+                {
+                    "title": "Stepping Stone to Advanced Imaging",
+                    "description": "Serves as an ideal entry point before progressing into the full One-Year Ultrasound Course or two-year imaging diplomas."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Sonography Fundamentals",
+                    "items": [
+                        "Ultrasound physics basics, transducer types, gain/depth/focus controls (\"knobology\"), and artifact recognition.",
+                        "Standard scanning planes and normal sonographic anatomy of the liver, gallbladder, kidneys, and pelvic organs.",
+                        "Patient positioning, preparation guidelines, gel/probe hygiene, and accurate image freeze, measurement, and archiving.",
+                        "Assisting radiologists and sonologists with procedure workflow, documentation, and compassionate patient care."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Diagnostic ultrasound clinics and outpatient imaging centers.",
+                        "Maternity clinics, OB/GYN practices, and community healthcare centers.",
+                        "Hospital radiology support teams and progression to 1-year sonography programs."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "one-year-ultrasound-course",
+                "two-year-imaging-radiology-course",
+                "one-year-lab-technician-certification"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 30
+    },
+    {
+        "section": "custom_pages",
+        "slug": "one-year-ultrasound-course",
+        "title": "One-Year Ultrasound Course",
+        "content": {
+            "pageType": "course",
+            "code": "USG · 1-YR",
+            "duration": "1-Year Diploma",
+            "track": "Ultrasound Courses",
+            "clinicalFocus": "Comprehensive Diagnostic Sonography & Clinical Practice",
+            "summary": "The One-Year Ultrasound Course—offered as a comprehensive Diploma in Medical Ultrasound / Sonography Technician program—provides deeper clinical exposure, broader multi-system scanning competency, and stronger workplace readiness than a six-month introductory certificate. Students complete extended supervised scanning sessions across routine and specialized ultrasound examinations.",
+            "showInDirectory": false,
+            "showInNavigation": false,
+            "navigationLabel": "",
+            "heroImage": "",
+            "videoUrl": "",
+            "highlights": [
+                {
+                    "title": "Deeper Practical & Clinical Mastery",
+                    "description": "Extended clinical hours allow thorough practice across hepatobiliary, renal, pelvic, obstetric, and small-parts ultrasound protocols."
+                },
+                {
+                    "title": "Stronger Job Market Competitiveness",
+                    "description": "Employers at busy diagnostic centers and hospitals prefer one-year trained sonography technicians capable of managing full daily scan lists."
+                },
+                {
+                    "title": "Fast Entry Into a High-Demand Diagnostic Field",
+                    "description": "Radiation-free ultrasound imaging is one of the most frequently ordered investigations in modern medicine, creating consistent demand."
+                },
+                {
+                    "title": "Better Foundation for Career Growth & Earnings",
+                    "description": "Supports long-term growth into senior sonography technologist roles, Doppler imaging assistance, and advanced medical imaging studies."
+                }
+            ],
+            "blocks": [
+                {
+                    "type": "checklist",
+                    "heading": "Core Practical Training & Advanced Scanning Modules",
+                    "items": [
+                        "Comprehensive abdominal, hepatobiliary, renal, urinary tract, and pelvic sonographic scanning protocols.",
+                        "Obstetric and gynecological ultrasound fundamentals, fetal biometry measurement support, and maternal comfort protocols.",
+                        "Introduction to small-parts scanning (thyroid, soft tissue) and basic color/spectral Doppler machine operation.",
+                        "Structured preliminary image documentation, PACS reporting workflow, probe care, and clinical quality assurance."
+                    ]
+                },
+                {
+                    "type": "numbered_cards",
+                    "heading": "Clinical Settings & Career Pathways",
+                    "items": [
+                        "Hospital radiology departments and high-volume diagnostic imaging centers.",
+                        "Maternal-fetal health centers, OB/GYN hospitals, and specialty polyclinics.",
+                        "Private ultrasound suites and multi-modality medical diagnostic networks."
+                    ]
+                }
+            ],
+            "showRelatedCourses": true,
+            "relatedCourses": [
+                "six-month-ultrasound-course",
+                "two-year-imaging-radiology-course",
+                "two-year-diploma-in-medical-laboratory-technology-mlt-lab-technician"
+            ]
+        },
+        "is_published": true,
+        "sort_order": 31
     },
     {
         "section": "eligibility",
@@ -1041,16 +2413,12 @@
     {
         "section": "faculty",
         "slug": "eleanor-vance",
-        "title": "Sir Rahim test",
+        "title": "Nazar Afridi",
         "content": {
             "id": "eleanor-vance",
-            "name": "Sir Rahim test",
-            "credentials": "PhD, RN",
-            "role": "Dean of Clinical Studies & Professor of Maternal Health",
-            "experience": "18+ Yrs Clinical Leadership",
-            "quote": "At British College of Nursing, we train nurses who never have to choose between clinical speed and human presence — every bedside decision is anchored in science and empathy.",
-            "focus": "Oversees GBSN curriculum accreditation, hospital preceptorships, and maternal-fetal clinical research.",
-            "image": "/stitch/british_college_of_nursing/images/image_11.png",
+            "name": "Nazar Afridi",
+            "role": "Chairman British College of Nursing",
+            "image": "media/qNCHD9JVOaPcP2t7g1R4uNHg7pRx5hoiLgKT9IXD.jpg",
             "specialties": [
                 "Maternal-Fetal Health",
                 "Curriculum Accreditation",
@@ -1064,21 +2432,12 @@
     {
         "section": "faculty",
         "slug": "tariq-al-mansoor",
-        "title": "Sir Muhammad Ullah",
+        "title": "Sir Muhammad Imran",
         "content": {
             "id": "tariq-al-mansoor",
-            "name": "Sir Muhammad Ullah",
-            "credentials": "MSN, CCRN",
-            "role": "Chair of Critical Care & Acute Simulation",
-            "experience": "15+ Yrs ICU & Trauma Practice",
-            "quote": "Calm under pressure is not a personality trait — it is built through hundreds of structured, debriefed simulation hours where every second counts.",
-            "focus": "Leads the Critical Care Telemetry Lab, ICU triage protocols, and Post-RN acute-care clinical residencies.",
-            "image": "/stitch/british_college_of_nursing/images/image_12.png",
-            "specialties": [
-                "Critical Care Triage",
-                "Telemetry Simulation",
-                "Acute Trauma"
-            ],
+            "name": "Sir Muhammad Imran",
+            "role": "Principal British College of Nursing",
+            "image": "media/uivl866umMU49Mr3OdHhJyCZgY5NUqI5VPaXssbo.jpg",
             "accent": "#D8E4E4"
         },
         "is_published": true,
@@ -1087,25 +2446,61 @@
     {
         "section": "faculty",
         "slug": "hannah-sterling",
-        "title": "Dr. Hannah Sterling",
+        "title": "Sir F. Rahim Khan",
         "content": {
             "id": "hannah-sterling",
-            "name": "Dr. Hannah Sterling",
-            "credentials": "DNP, CNM",
-            "role": "Director of Community Midwifery & Neonatal Care",
-            "experience": "14+ Yrs Maternal Outreach",
-            "quote": "A skilled midwife transforms an entire community. Our students learn to bring hospital-grade neonatal vigilance into every family clinic.",
-            "focus": "Directs the CMW and LHV pathways, rural teaching clinic partnerships, and neonatal sepsis screening research.",
-            "image": "/stitch/british_college_of_nursing/images/image_13.png",
-            "specialties": [
-                "Community Midwifery",
-                "Neonatal Resuscitation",
-                "Rural Outreach"
-            ],
+            "name": "Sir F. Rahim Khan",
+            "role": "Academic Directory British College of Nursing",
+            "image": "media/nFk3cQnukqr2pZBoWgVxPyXy4dU7BQWq91RmOgvq.jpg",
             "accent": "#E8E2D6"
         },
         "is_published": true,
         "sort_order": 3
+    },
+    {
+        "section": "faculty",
+        "slug": "faculty-placeholder",
+        "title": "Sir Muhammad Ullah Khan Afridi",
+        "content": {
+            "id": "faculty-placeholder",
+            "name": "Sir Muhammad Ullah Khan Afridi",
+            "role": "QEC Director British College of Nursing",
+            "image": "media/0vDHXmlzHulK4VNGNgSRcy72bMjWsfmmAW9Krn0r.jpg",
+            "accent": "#DED7E8"
+        },
+        "is_published": true,
+        "sort_order": 4
+    },
+    {
+        "section": "faculty",
+        "slug": "sir-kamran-khan",
+        "title": "Sir Kamran Khan",
+        "content": {
+            "id": "sir-kamran-khan",
+            "name": "Sir Kamran Khan",
+            "role": "Vice Principal British College of Nursing",
+            "image": "media/M5tgHrJo9LkJcZU501dkivy0luJpl7FVVusrVJrm.jpg",
+            "accent": ""
+        },
+        "is_published": true,
+        "sort_order": 6
+    },
+    {
+        "section": "faculty",
+        "slug": "sir-muhammad-usman",
+        "title": "Sir Muhammad Usman",
+        "content": {
+            "id": "sir-muhammad-usman",
+            "name": "Sir Muhammad Usman",
+            "role": "Program Co-Ordinator (GBSN)  British College of Nursing ",
+            "image": "media/YE7mWNnR4icAWOaXPmxREVAi701g8rNneKW4STJ2.jpg",
+            "specialties": [
+                ""
+            ],
+            "accent": ""
+        },
+        "is_published": true,
+        "sort_order": 7
     },
     {
         "section": "footer",
@@ -1114,7 +2509,7 @@
         "content": {
             "admissionsLabel": "Admissions Desk · 2027 Academic Year",
             "headline": "Ready to step into clinical excellence?",
-            "primaryAction": "WhatsApp Admissions",
+            "primaryAction": "Start Application",
             "secondaryAction": "Visit Open House",
             "description": "Accredited nursing, midwifery, and clinical faculty education dedicated to compassionate bedside care and medical excellence.",
             "approvalBadge": "PNMC Approved & DUHS Affiliated",
@@ -1179,8 +2574,8 @@
             "heading": "Top Ranked Nusring College in",
             "highlightedHeading": "the City of Lights.",
             "description": "British College of Nursing prepares the next generation of registered nurses, midwives, and clinical educators through high-fidelity simulation and unhurried bedside mentorship.",
-            "applyLabel": "Ask About Courses",
-            "applyProgram": "",
+            "applyLabel": "Apply for 2027 Intake",
+            "applyProgram": "GBSN",
             "exploreLabel": "Explore 5 Programs",
             "exploreHref": "#courses",
             "proofPoints": [
@@ -1314,6 +2709,20 @@
         "sort_order": 1000000
     },
     {
+        "section": "homepage_popup",
+        "slug": "admission-open",
+        "title": "Admission Open",
+        "content": {
+            "image": "media/53LwGAFAUvXSdDdfwaBYMIirQZFTqu2I31dRfcob.jpg",
+            "headline": "",
+            "description": "",
+            "buttonLabel": "",
+            "buttonUrl": ""
+        },
+        "is_published": true,
+        "sort_order": 1
+    },
+    {
         "section": "location",
         "slug": "settings",
         "title": "Campus location details",
@@ -1324,7 +2733,7 @@
             "description": "Located in the heart of the Medical District, steps away from our affiliated teaching hospitals and Nightingale Metro Station.",
             "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d226.15226795453003!2d66.9683985!3d24.917203!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb315eddc92fa4f%3A0xd3fc425a6db1a41f!2sBritish%20college%20of%20nursing%20official!5e0!3m2!1sen!2s!4v1797937839070!5m2!1sen!2s",
             "mapTitle": "Map showing British College of Nursing",
-            "tourButtonLabel": "Ask About a Campus Tour"
+            "tourButtonLabel": "Book Campus Tour"
         },
         "is_published": true,
         "sort_order": 0
@@ -1332,12 +2741,11 @@
     {
         "section": "location",
         "slug": "metro",
-        "title": "Nightingale Metro",
+        "title": "Muhammadi Masjid",
         "content": {
             "id": "metro",
-            "name": "Nightingale Metro",
-            "distance": "5 min walk · Gate A",
-            "detail": "Direct rapid transit access via Medical District Line, Exit 2."
+            "name": "Muhammadi Masjid",
+            "distance": "1  min walk ·"
         },
         "is_published": true,
         "sort_order": 1
@@ -1345,12 +2753,11 @@
     {
         "section": "location",
         "slug": "hospital",
-        "title": "City Teaching Hospital",
+        "title": "Saeedabad Post Office",
         "content": {
             "id": "hospital",
-            "name": "City Teaching Hospital",
-            "distance": "3 min walk · Skybridge",
-            "detail": "Climate-controlled clinical skybridge linking Simulation Wing B directly to inpatient wards."
+            "name": "Saeedabad Post Office",
+            "distance": "3 min walk "
         },
         "is_published": true,
         "sort_order": 2
@@ -1358,15 +2765,14 @@
     {
         "section": "location",
         "slug": "parking",
-        "title": "Clinical Visitor Parking",
+        "title": "19-D Chowk",
         "content": {
             "id": "parking",
-            "name": "Clinical Visitor Parking",
-            "distance": "240 bays · Gate B",
-            "detail": "Complimentary 3-hour parking for prospective applicants, families, and visiting preceptors."
+            "name": "19-D Chowk",
+            "distance": "2 Min Walk"
         },
         "is_published": true,
-        "sort_order": 3
+        "sort_order": 2
     },
     {
         "section": "navigation",
@@ -1375,18 +2781,11 @@
         "content": {
             "directLinks": [
                 {
-                    "label": "Gallery",
-                    "href": "/#events"
-                },
-                {
                     "label": "Articles Published",
                     "href": "/news"
-                },
-                {
-                    "label": "E-Library",
-                    "href": "/#courses"
                 }
-            ]
+            ],
+            "showAllPagesInNavbar": false
         },
         "is_published": true,
         "sort_order": 0
@@ -1432,7 +2831,7 @@
                     ]
                 },
                 {
-                    "title": "Short Courses",
+                    "title": "Diploma & Short Courses",
                     "href": "/#courses",
                     "items": [],
                     "sections": [
@@ -1440,31 +2839,36 @@
                             "title": "One Year Technician Certification",
                             "items": [
                                 {
-                                    "label": "Lab Technician"
+                                    "label": "Lab Technician",
+                                    "href": "/pages/one-year-lab-technician-certification"
                                 },
                                 {
-                                    "label": "Dispenser"
+                                    "label": "AID Nurse Certification",
+                                    "href": "/pages/one-year-nurse-aid-nursing-assistant-course"
                                 },
                                 {
-                                    "label": "OT Technician"
+                                    "label": "OT Technician",
+                                    "href": "/pages/one-year-operation-theater-ot-technician-course"
                                 },
                                 {
-                                    "label": "ICU Technician"
+                                    "label": "ICU Technician",
+                                    "href": "/pages/one-year-icu-technician-certification"
                                 },
                                 {
-                                    "label": "Pediatric Technician"
+                                    "label": "Pediatric Technician",
+                                    "href": "/pages/one-year-pediatric-technician-course"
                                 },
                                 {
-                                    "label": "NICU Technician"
+                                    "label": "NICU Technician",
+                                    "href": "/pages/one-year-nicu-neonatal-intensive-care-unit-technician-course"
                                 },
                                 {
-                                    "label": "Ultrasound Technician"
+                                    "label": "Emergency Medical Technician",
+                                    "href": "/pages/one-year-emergency-medical-technician-emt-course"
                                 },
                                 {
-                                    "label": "Emergency Medical Technician"
-                                },
-                                {
-                                    "label": "Health Technician (18 Months)"
+                                    "label": "Health Technician (18 Months)",
+                                    "href": "/pages/18-months-health-technician"
                                 }
                             ]
                         },
@@ -1472,16 +2876,20 @@
                             "title": "2 Years Technician Certification",
                             "items": [
                                 {
-                                    "label": "Imaging Radiology"
+                                    "label": "Imaging Radiology",
+                                    "href": "/pages/two-year-imaging-radiology-course"
                                 },
                                 {
-                                    "label": "Diploma in ICU & Anesthesia"
+                                    "label": "Diploma in ICU & Anesthesia",
+                                    "href": "/pages/two-year-diploma-in-icu-anesthesia"
                                 },
                                 {
-                                    "label": "Diploma in Dental Hygiene"
+                                    "label": "Diploma in Dental Hygiene",
+                                    "href": "/pages/two-year-diploma-in-dental-hygiene"
                                 },
                                 {
-                                    "label": "Diploma in Lab"
+                                    "label": "Diploma in Lab",
+                                    "href": "/pages/two-year-diploma-in-medical-laboratory-technology-mlt-lab-technician"
                                 }
                             ]
                         },
@@ -1489,14 +2897,17 @@
                             "title": "Ultrasound Courses",
                             "items": [
                                 {
-                                    "label": "Ultrasound Course 6 Months"
+                                    "label": "Ultrasound Course 6 Months",
+                                    "href": "/pages/six-month-ultrasound-course"
                                 },
                                 {
-                                    "label": "Ultrasound Course 1 Years"
+                                    "label": "Ultrasound Course 1 Year",
+                                    "href": "/pages/one-year-ultrasound-course"
                                 }
                             ]
                         }
-                    ]
+                    ],
+                    "key": "shortCourses"
                 }
             ]
         },
@@ -1516,19 +2927,19 @@
                     "items": [
                         {
                             "label": "Programs & Curricula",
-                            "href": "/#courses"
+                            "href": "/pages/programs-curricula"
                         },
                         {
                             "label": "Sponsor Student",
-                            "href": "/#admissions-counter"
+                            "href": "/pages/sponsor-student"
                         },
                         {
                             "label": "Student Counseling",
-                            "href": "/#faculty"
+                            "href": "/pages/student-counseling"
                         },
                         {
                             "label": "What Is Student Affairs",
-                            "href": "/#about"
+                            "href": "/pages/student-affair-massage"
                         }
                     ]
                 }
@@ -1550,19 +2961,19 @@
                     "items": [
                         {
                             "label": "Committees",
-                            "href": "/#accreditation"
+                            "href": "/pages/committees"
                         },
                         {
                             "label": "QEC Mission Statement",
-                            "href": "/#accreditation"
+                            "href": "/pages/mission-statement"
                         },
                         {
                             "label": "QEC Objectives",
-                            "href": "/#accreditation"
+                            "href": "/pages/qec-objectives"
                         },
                         {
                             "label": "QEC Quality Policy",
-                            "href": "/#accreditation"
+                            "href": "/pages/qec-quility-policy"
                         }
                     ]
                 }
@@ -1643,295 +3054,6 @@
         "sort_order": 0
     },
     {
-        "section": "news",
-        "slug": "simulation-wing-2027",
-        "title": "New Maternal & Neonatal Simulation Wing Opens Ahead of 2027 Intake",
-        "content": {
-            "id": "1",
-            "slug": "simulation-wing-2027",
-            "category": "Infrastructure",
-            "date": "December 15, 2026",
-            "author": "Dr. Claire Vance",
-            "authorRole": "Dean of Clinical Studies",
-            "authorImage": "/stitch/british_college_of_nursing/images/image_11.png",
-            "readTime": "4 min read",
-            "title": "New Maternal & Neonatal Simulation Wing Opens Ahead of 2027 Intake",
-            "excerpt": "British College of Nursing has officially commissioned its three-story Nightingale Simulation Annex, adding twelve high-fidelity delivery suites, pediatric triage bays, and telemetry debriefing rooms for GBSN and CMW cohorts.",
-            "leadStory": true,
-            "archiveGroup": "latest",
-            "image": "/stitch/british_college_of_nursing/images/image_2.png",
-            "photoCount": 4,
-            "gallery": [
-                {
-                    "image": "/stitch/british_college_of_nursing/images/image_2.png",
-                    "caption": "Main clinical simulation bay inside the newly commissioned three-story Nightingale Annex.",
-                    "label": "1. Simulation Suites"
-                },
-                {
-                    "image": "/stitch/british_college_of_nursing/images/image_3.png",
-                    "caption": "Dedicated maternal and neonatal care bays designed for realistic clinical handoffs.",
-                    "label": "2. Maternal Care Bay"
-                },
-                {
-                    "image": "/stitch/british_college_of_nursing_events/images/image_1.png",
-                    "caption": "Glass-walled telemetry debriefing rooms for real-time faculty coaching.",
-                    "label": "3. Telemetry Debrief"
-                },
-                {
-                    "image": "/stitch/british_college_of_nursing/images/image_1.png",
-                    "caption": "Incoming GBSN and CMW cohorts outside the sunlit Health Sciences entrance.",
-                    "label": "4. GBSN & CMW Cohort"
-                }
-            ],
-            "body": [
-                "British College of Nursing has officially commissioned its three-story Nightingale Simulation Annex, marking the largest clinical infrastructure expansion in the college's history. Designed in collaboration with senior obstetricians, neonatal intensive care specialists, and nursing preceptors, the wing adds twelve high-fidelity delivery suites, six pediatric triage bays, and dedicated telemetry debriefing rooms.",
-                "Built with natural daylighting, acoustic isolation, and hospital-grade central oxygen and suction lines, the facility mirrors the exact layout of our affiliated regional teaching hospitals. Every incoming GBSN, CMW, and Post-RN student will now complete more than 400 supervised simulation hours before stepping onto live inpatient wards.",
-                "Each simulation suite is equipped with wireless vital-sign mannequins capable of replicating postpartum hemorrhage, neonatal resuscitation, and acute respiratory distress in real time. Faculty instructors observe from adjacent glass-walled control rooms, pausing scenarios for structured bedside debriefings.",
-                "Tours of the Nightingale Simulation Annex are open to prospective Spring 2027 applicants every Tuesday and Thursday afternoon through the Admissions Desk."
-            ],
-            "pullQuote": "When students practice complex neonatal and maternal emergencies in a calm, realistic setting, they enter hospital wards with steady hands and unshakeable clinical judgment.",
-            "highlights": [
-                "12 high-fidelity maternal & neonatal delivery suites",
-                "400+ supervised simulation hours per student",
-                "Operational for Spring 2027 GBSN & CMW intake"
-            ]
-        },
-        "is_published": true,
-        "sort_order": 1
-    },
-    {
-        "section": "news",
-        "slug": "rural-hospital-network",
-        "title": "College Expands Rural Teaching Hospital Network to 18 Partner Clinics",
-        "content": {
-            "id": "2",
-            "slug": "rural-hospital-network",
-            "category": "Clinical Network",
-            "date": "December 08, 2026",
-            "author": "Office of Clinical Placements",
-            "authorRole": "Hospital Partnerships Division",
-            "authorImage": "/stitch/british_college_of_nursing/images/image_13.png",
-            "readTime": "3 min read",
-            "title": "College Expands Rural Teaching Hospital Network to 18 Partner Clinics",
-            "excerpt": "Four regional community health centers have joined the college's clinical rotation roster, creating dedicated maternity, primary-care, and preventive outreach placements for LHV, CMW, and Nursing Diploma students.",
-            "archiveGroup": "latest",
-            "image": "/stitch/british_college_of_nursing/images/image_3.png",
-            "photoCount": 3,
-            "gallery": [
-                {
-                    "image": "/stitch/british_college_of_nursing/images/image_3.png",
-                    "caption": "Bedside clinical rounds with hospital preceptors across partner clinics.",
-                    "label": "1. Partner Rounds"
-                },
-                {
-                    "image": "/stitch/british_college_of_nursing_events/images/image_3.png",
-                    "caption": "Community maternal and preventive outreach rotations.",
-                    "label": "2. Community Outreach"
-                },
-                {
-                    "image": "/stitch/british_college_of_nursing/images/image_1.png",
-                    "caption": "Students preparing for regional teaching placements.",
-                    "label": "3. Clinical Cohorts"
-                }
-            ],
-            "body": [
-                "British College of Nursing has signed formal clinical training memoranda with four additional regional community health centers, expanding its affiliated clinical network to 18 hospitals and teaching clinics.",
-                "The expansion creates dedicated semester placements in rural maternity care, immunization outreach, and family primary care for Community Midwifery (CMW), Lady Health Visitor (LHV), and General Nursing Diploma cohorts.",
-                "Students placed at rural partner clinics receive full transport support, on-site preceptor supervision, and structured clinical logbooks aligned with national regulatory competencies."
-            ],
-            "pullQuote": "True nursing excellence belongs in every community — not only in metropolitan tertiary centers, but in the regional clinics where families need skilled care most.",
-            "highlights": [
-                "18 total affiliated teaching hospitals & clinics",
-                "Dedicated maternal & preventive care placements",
-                "Full preceptor supervision & student transport"
-            ]
-        },
-        "is_published": true,
-        "sort_order": 2
-    },
-    {
-        "section": "news",
-        "slug": "merit-scholarship-endowment",
-        "title": "£2.4M Merit Scholarship Fund Established for Post-RN & Faculty Fellows",
-        "content": {
-            "id": "3",
-            "slug": "merit-scholarship-endowment",
-            "category": "Endowment",
-            "date": "November 29, 2026",
-            "author": "Board of Trustees Dispatch",
-            "authorRole": "Institutional Advancement",
-            "authorImage": "/stitch/british_college_of_nursing/images/image_11.png",
-            "readTime": "3 min read",
-            "title": "£2.4M Merit Scholarship Fund Established for Post-RN & Faculty Fellows",
-            "excerpt": "Supported by alumni healthcare leaders, the new endowment will underwrite 60% of semester tuition for licensed nurses pursuing Post-RN degree completion or joining the one-year Nursing Faculty Fellowship.",
-            "archiveGroup": "latest",
-            "image": "/stitch/british_college_of_nursing_events/images/image_5.png",
-            "photoCount": 3,
-            "gallery": [
-                {
-                    "image": "/stitch/british_college_of_nursing_events/images/image_5.png",
-                    "caption": "Alumni leaders and graduating fellows celebrating the new scholarship endowment.",
-                    "label": "1. Scholarship Launch"
-                },
-                {
-                    "image": "/stitch/british_college_of_nursing/images/image_10.png",
-                    "caption": "Merit awardees recognized during the annual academic ceremony.",
-                    "label": "2. Academic Honors"
-                },
-                {
-                    "image": "/stitch/british_college_of_nursing/images/image_1.png",
-                    "caption": "BCN Health Sciences Center campus.",
-                    "label": "3. BCN Campus"
-                }
-            ],
-            "body": [
-                "A coalition of alumni chief nursing officers and healthcare philanthropists has established a £2.4 million Merit Scholarship Endowment at British College of Nursing.",
-                "Beginning with the Spring 2027 intake, the fund will underwrite up to 60% of semester tuition for practicing diploma nurses enrolling in the Post-RN BSN track and experienced clinicians entering the one-year Nursing Faculty Fellowship.",
-                "By removing financial barriers for bedside nurses transitioning into leadership and teaching, the endowment directly strengthens the next decade of clinical instruction."
-            ],
-            "pullQuote": "Investing in nurse educators multiplies compassionate care across thousands of future patients.",
-            "highlights": [
-                "£2.4M permanent merit scholarship endowment",
-                "Covers up to 60% of Post-RN & Fellowship tuition",
-                "Automatic consideration for priority 2027 applicants"
-            ]
-        },
-        "is_published": true,
-        "sort_order": 3
-    },
-    {
-        "section": "news",
-        "slug": "neonatal-sepsis-grant",
-        "title": "GBSN Scholars Awarded National Grant for Neonatal Sepsis Screening Protocol",
-        "content": {
-            "id": "4",
-            "slug": "neonatal-sepsis-grant",
-            "category": "Research",
-            "date": "September 14, 2026",
-            "author": "Dr. Hannah Sterling",
-            "authorRole": "Director of Midwifery",
-            "authorImage": "/stitch/british_college_of_nursing/images/image_13.png",
-            "readTime": "4 min read",
-            "title": "GBSN Scholars Awarded National Grant for Neonatal Sepsis Screening Protocol",
-            "excerpt": "A student-faculty research team published bedside triage guidelines now adopted across six regional maternity wards.",
-            "archiveGroup": "previous",
-            "image": "/stitch/british_college_of_nursing_events/images/image_6.png",
-            "photoCount": 3,
-            "gallery": [
-                {
-                    "image": "/stitch/british_college_of_nursing_events/images/image_6.png",
-                    "caption": "GBSN scholars presenting the neonatal triage protocol at Innovation Hall.",
-                    "label": "1. Research Presentation"
-                },
-                {
-                    "image": "/stitch/british_college_of_nursing/images/image_2.png",
-                    "caption": "Simulation validation of early-warning neonatal checklists.",
-                    "label": "2. Lab Validation"
-                }
-            ],
-            "body": [
-                "A collaborative team of fourth-year GBSN scholars and midwifery faculty has been awarded a national clinical research grant for their rapid bedside neonatal sepsis screening checklist.",
-                "Validated across more than 1,200 simulated and supervised maternity assessments, the protocol reduces early-warning recognition time by 38% and has already been adopted by six partner maternity wards."
-            ],
-            "pullQuote": "Undergraduate nurses who learn to question, measure, and refine bedside checklists save lives from their very first shift.",
-            "highlights": [
-                "38% faster early-warning neonatal recognition",
-                "Adopted across 6 regional maternity wards",
-                "Co-authored by 5 final-year GBSN scholars"
-            ]
-        },
-        "is_published": true,
-        "sort_order": 4
-    },
-    {
-        "section": "news",
-        "slug": "icu-telemetry-upgrade",
-        "title": "Critical Care Telemetry Lab Upgraded with 16 Real-Time ICU Patient Monitors",
-        "content": {
-            "id": "5",
-            "slug": "icu-telemetry-upgrade",
-            "category": "Infrastructure",
-            "date": "June 22, 2026",
-            "author": "Prof. Tariq Al-Mansoor",
-            "authorRole": "Chair of Critical Care",
-            "authorImage": "/stitch/british_college_of_nursing/images/image_12.png",
-            "readTime": "3 min read",
-            "title": "Critical Care Telemetry Lab Upgraded with 16 Real-Time ICU Patient Monitors",
-            "excerpt": "Students in Post-RN and GBSN acute-care tracks now practice emergency arrhythmia response on live hospital-grade consoles.",
-            "archiveGroup": "previous",
-            "image": "/stitch/british_college_of_nursing_events/images/image_1.png",
-            "photoCount": 3,
-            "gallery": [
-                {
-                    "image": "/stitch/british_college_of_nursing_events/images/image_1.png",
-                    "caption": "Students training on newly installed hospital-grade ICU telemetry consoles.",
-                    "label": "1. ICU Telemetry Bay"
-                },
-                {
-                    "image": "/stitch/british_college_of_nursing/images/image_2.png",
-                    "caption": "Faculty debriefing arrhythmia response drills.",
-                    "label": "2. Faculty Coaching"
-                }
-            ],
-            "body": [
-                "Simulation Wing B has completed a major technology upgrade, installing sixteen hospital-grade multi-parameter ICU patient monitors synchronized with central nursing station displays.",
-                "Students in acute-care and Post-RN rotations now manage simultaneous patient alarms, waveform interpretation, and rapid escalation protocols identical to tertiary intensive care units."
-            ],
-            "pullQuote": "Familiarity with real ICU telemetry eliminates hesitation when seconds matter most at the bedside.",
-            "highlights": [
-                "16 synchronized hospital-grade ICU consoles",
-                "Central station alarm & waveform simulation",
-                "Integrated into GBSN Year 3–4 & Post-RN labs"
-            ]
-        },
-        "is_published": true,
-        "sort_order": 5
-    },
-    {
-        "section": "news",
-        "slug": "licensure-pass-record",
-        "title": "Class of 2025 Achieves Record 98.4% First-Attempt Licensure Pass Rate",
-        "content": {
-            "id": "6",
-            "slug": "licensure-pass-record",
-            "category": "Campus Life",
-            "date": "February 11, 2026",
-            "author": "Office of the Registrar",
-            "authorRole": "Academic Outcomes",
-            "authorImage": "/stitch/british_college_of_nursing/images/image_11.png",
-            "readTime": "3 min read",
-            "title": "Class of 2025 Achieves Record 98.4% First-Attempt Licensure Pass Rate",
-            "excerpt": "Every graduating GBSN and CMW cohort surpassed national clinical benchmarks, with 94% placed in partner hospitals within 30 days.",
-            "archiveGroup": "previous",
-            "image": "/stitch/british_college_of_nursing/images/image_1.png",
-            "photoCount": 3,
-            "gallery": [
-                {
-                    "image": "/stitch/british_college_of_nursing/images/image_1.png",
-                    "caption": "Class of 2025 graduates walking outside the Health Sciences Center.",
-                    "label": "1. Graduating Cohort"
-                },
-                {
-                    "image": "/stitch/british_college_of_nursing_events/images/image_5.png",
-                    "caption": "Celebrating record licensure outcomes at Convocation.",
-                    "label": "2. Honors Ceremony"
-                }
-            ],
-            "body": [
-                "British College of Nursing has recorded an institutional milestone: 98.4% of Class of 2025 GBSN and CMW graduates passed their national nursing and midwifery licensure examinations on the first attempt.",
-                "Within 30 days of licensure, 94% of graduates accepted full-time clinical appointments across our affiliated tertiary hospitals, maternal health clinics, and international healthcare networks."
-            ],
-            "pullQuote": "Consistent clinical mentorship and early simulation mastery are the quiet engines behind every board exam success.",
-            "highlights": [
-                "98.4% first-attempt licensure pass rate",
-                "94% hospital placement within 30 days",
-                "Top decile across national clinical benchmarks"
-            ]
-        },
-        "is_published": true,
-        "sort_order": 6
-    },
-    {
         "section": "programs",
         "slug": "settings",
         "title": "Program section copy & filters",
@@ -1939,14 +3061,14 @@
             "eyebrow": "Academic Programs · 5 Accredited Tracks",
             "heading": "Offered Nursing",
             "highlightedHeading": "Courses",
-            "description": "Transparent course fees, accredited clinical hours, and clear pathways from foundational bedside care to advanced nursing leadership.",
+            "description": "Transparent semester tuition, accredited clinical hours, and clear pathways from foundational bedside care to advanced nursing leadership.",
             "categories": [
                 "All Programs",
                 "Degree",
                 "Diploma",
                 "Certificate & Fellowship"
             ],
-            "applyButtonPrefix": "Inquire about",
+            "applyButtonPrefix": "Apply for",
             "eligibilityLinkLabel": "View PNMC eligibility criteria"
         },
         "is_published": true,
@@ -1988,7 +3110,7 @@
             "subtitle": "Advancing licensed diploma nurses to BSN leadership",
             "duration": "2-Year Degree",
             "category": "Degree",
-            "tuition": "$3,900",
+            "tuition": "PKR 50000",
             "tuitionUnit": "Admission Fee",
             "clinicalHours": "800 leadership hours",
             "description": "Degree completion track for licensed diploma nurses advancing into clinical leadership, nursing management, and evidence-based research.",
@@ -2012,13 +3134,13 @@
             "subtitle": "Essential bedside & patient care foundation",
             "duration": "6-Month Certificate",
             "category": "Certificate & Fellowship",
-            "tuition": "$1,450",
-            "tuitionUnit": "Admission Fee",
+            "tuition": "PKR 6,000",
+            "tuitionUnit": "Monthly Fee",
             "clinicalHours": "240 ward hours",
             "description": "An accelerated, hands-on clinical foundation designed for rapid entry into hospital wards and assisted care environments.",
             "highlights": [
-                "240 supervised clinical ward hours",
-                "Vital signs, mobility & patient hygiene labs",
+                "High-Volume Teaching Hospitals",
+                "Structured Supervision: Dedicated clinical instructors",
                 "Direct hospital placement assistance"
             ]
         },
@@ -2036,8 +3158,8 @@
             "subtitle": "Maternal, newborn & family wellness",
             "duration": "2-Year Diploma",
             "category": "Diploma",
-            "tuition": "$2,600",
-            "tuitionUnit": "Admission Fee",
+            "tuition": "PKR 6,000",
+            "tuitionUnit": "Monthly Fee",
             "clinicalHours": "960 maternity hours",
             "description": "Specialized maternal-fetal and neonatal training empowering compassionate midwives to lead urban and rural family wellness clinics.",
             "highlights": [
@@ -2060,8 +3182,8 @@
             "subtitle": "Preventive maternal, child & community healthcare",
             "duration": "2-Year Diploma",
             "category": "Diploma",
-            "tuition": "$2,100",
-            "tuitionUnit": "Admission Fee",
+            "tuition": "PKR 7,000",
+            "tuitionUnit": "Monthly Fee",
             "clinicalHours": "720 community hours",
             "description": "Lady Health Visitor program focused on maternal, child, immunization, and preventive community healthcare across regional clinics.",
             "highlights": [
@@ -2084,10 +3206,8 @@
             "crest": "/brand/bcn-crest.png",
             "address": "Mursaleen Complex, Tipu Sultan Rd, A3 Sector 3 (Saeedabad, Baldia Town), Karachi, 75760",
             "coordinates": "51.5074° N, 0.1278° W",
-            "email": "britishcon3@gmail.com",
-            "phone": "+92-333-2112575",
-            "whatsappNumber2": "+92-342-1436177",
-            "whatsappNumber3": "+92-336-9338888",
+            "email": "admissions@britishnursing.edu",
+            "phone": "+1 (555) 234-8910",
             "hours": "Mon–Fri, 8:30 AM – 4:30 PM",
             "intake": "Fall 2027 Nursing Admissions Closed",
             "priorityDeadline": "January 15, 2027"
